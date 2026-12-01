@@ -1,0 +1,11 @@
+=== QY framework validator v1.0  root=C:\Users\lenovo\Documents\deepseek-harness\default-workspace\qiankun-64gua ===
+CHECK required_files         OK  23 个文件齐全
+CHECK frontmatter            OK  21/21 通过（键/状态/日期/doc_id 唯一）
+CHECK signature_changelog    OK  11 份文档均有签署行与变更记录
+CHECK docs_index             OK  11 份文档全部登记于 docs/README.md
+CHECK state_machine          OK  8 个状态在 02/05 中完整出现
+CHECK task_registry          OK  登记簿 + 1 份任务单字段齐全
+CHECK write_scope            OK  write_scope 均为项目根相对路径（未出现盘符绝对路径）
+CHECK secrets                OK  未发现明文凭据特征（sk-/shpat_/ghp_/AKIA/私钥/password=）
+CHECK baseline_json          OK  基线可解析：6 个文件 + git HEAD
+RESULT: PASS (0 failures, 9 checks)
