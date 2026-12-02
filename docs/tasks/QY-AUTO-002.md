@@ -94,4 +94,4 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 | `reports/12_漏审风险与状态模型_2026-12-02.md` | v1.0.0 → v1.1.0：迁移判定、固定 HEAD 分页、reviewed 历史、T11–T14、R1 对照 |
 | `docs/tasks/QY-AUTO-002.md` | 记录 GPT R1 意见与修订范围 |
 
-本次提交 SHA：`待回填（推送后补）`
+本次提交 SHA：`baccd4cb367d41bc93775cffcafb46e5eeeac15b`（本任务单回填提交为其后续提交）
