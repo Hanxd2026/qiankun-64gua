@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.1
+version: 1.0.2
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -18,6 +18,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 |---|---|---|---|---|---|
 | QY-FRM-001 | 2026-12-01 | `0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9` | https://github.com/Hanxd2026/qiankun-64gua/commit/0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9 | `reports/01`、`reports/02`、`reports/03b` | 待 GPT L2 |
 | QY-FRM-002 | 2026-12-02 | `1c79116dd8510e20555baecc6eacf93c88abc0fd` | https://github.com/Hanxd2026/qiankun-64gua/commit/1c79116dd8510e20555baecc6eacf93c88abc0fd | `reports/05`–`09`；`reports/manifests/` | 待 GPT L2（修复已提交） |
+| QY-AUTO-002 | 2026-12-02 | `3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3` | https://github.com/Hanxd2026/qiankun-64gua/commit/3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3 | 实质修订 `baccd4cb367d41bc93775cffcafb46e5eeeac15b`；`reports/12` v1.1.1；`docs/tasks/QY-AUTO-002.md` | **GPT L2 HOLD** |
 
 ## 使用规则
 
@@ -32,5 +33,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 |---|---|---|---|
 | 1.0.0 | 2026-12-02 | 首版；登记 QY-FRM-001 锚点 `0c9570c…` | DSH-8138cdf7 |
 | 1.0.1 | 2026-12-02 | 登记 QY-FRM-002 修复提交 `1c79116…` | DSH-8138cdf7 |
+| 1.0.2 | 2026-12-02 | 登记 QY-AUTO-002（基线 3d20f0b，修订 baccd4c，GPT L2 HOLD） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02

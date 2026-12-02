@@ -1,7 +1,7 @@
 ---
 doc_id: QY-DOC-08
 title: 当前项目状态与待办
-version: 1.0.10
+version: 1.0.11
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -45,6 +45,7 @@ scope: 状态快照、未决决策、风险、待办
 | GPT 修复令 QY-FRM-002 | REVIEW_PENDING（待 GPT 复审） | `docs/gpt/CMD-2026-12-02-002.md`；任务单 `docs/tasks/QY-FRM-002.md`；证据 `reports/05`–`09` |
 | GPT 自动化令 QY-AUTO-001 | REVIEW_PENDING（Phase A 已交付） | `docs/gpt/CMD-2026-12-02-003.md`；任务单 `docs/tasks/QY-AUTO-001.md`；证据 `reports/10` |
 | GPT 可靠性补强令 QY-AUTO-002 | REVIEW_PENDING（第一阶段：调查/设计） | `docs/gpt/CMD-2026-12-02-004.md`；任务单 `docs/tasks/QY-AUTO-002.md`；证据 `reports/11`–`13` |
+| GPT L2 审查 QY-AUTO-002 | **HOLD**（F-AUTO002-01/02/03，均 P1） | 审查编号 `QY-AUTO-002-R1-GPT-L2`；锚点 `3d20f0b…`；`reports/12` v1.1.1 已补三项 Finding；v2 代码实施 NOT APPROVED |
 
 ## 3. 环境事实（2026-11-30 审计）
 
@@ -131,5 +132,6 @@ scope: 状态快照、未决决策、风险、待办
 | 1.0.8 | 2026-12-02 | 框架版本统一为 1.0.5；登记 CMD-002 与 QY-FRM-002 修复状态 | DSH-8138cdf7 |
 | 1.0.9 | 2026-12-02 | QY-AUTO-001 Phase A：框架 1.0.6、监控工作流与状态登记 | DSH-8138cdf7 |
 | 1.0.10 | 2026-12-02 | QY-AUTO-002 第一阶段：框架 1.0.7；schedule 记 UNKNOWN，漏审模型/测试设计提交 | DSH-8138cdf7 |
+| 1.0.11 | 2026-12-02 | 登记 QY-AUTO-002 GPT L2 HOLD；补 F-01/02/03 的设计回应 | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30
