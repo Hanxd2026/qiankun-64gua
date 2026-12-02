@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.0.3
+version: 1.0.4
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -43,7 +43,7 @@ depends_on: QY-AUTO-001
 | 路径 | 内容 |
 |---|---|
 | `reports/11_schedule根因调查_2026-12-02.md` | 任务 A：证据、根因分类、cron 建议 |
-| `reports/12_漏审风险与状态模型_2026-12-02.md` | 任务 B：现状风险、新状态模型、测试设计、拟改文件（**v1.1.2，按 GPT L2 两轮 Finding 修订**） |
+| `reports/12_漏审风险与状态模型_2026-12-02.md` | 任务 B：现状风险、新状态模型、测试设计、拟改文件（**v1.1.3，按 GPT L2 三轮 Finding 修订**） |
 | `reports/13_报告10修订方案_2026-12-02.md` | 任务 C：报告 10 修订清单与结果 |
 | `reports/10_自动化监控PhaseA_2026-12-02.md` | 按任务 C 修订（仅文档） |
 
@@ -54,7 +54,7 @@ depends_on: QY-AUTO-001
 ## 7. 执行结果
 
 - 三份报告与报告 10 修订已完成；脚本/工作流零改动（`git diff --name-only` 可核）。
-- **R1 修订**：重写 `reports/12`（v1.1.0）；**GPT L2 两轮修订**：v1.1.1（F-01/02/03 首轮）、v1.1.2（第二轮补充完整性/阻断/恢复/迁移/排序）；两轮均只改文档，未改脚本/workflow/state。
+- **R1 修订**：重写 `reports/12`（v1.1.0）；**GPT L2 三轮修订**：v1.1.1（首轮）、v1.1.2（第二轮）、v1.1.3（第三轮 C7/认证/Schema/原子写/Kahn）；均只改文档，未改脚本/workflow/state。
 - schedule 结论：**UNKNOWN**（未观察到真实 schedule 运行）；cron 调整仅建议，未实施。
 - 新状态模型与测试设计已提交；GPT L2 裁定 **HOLD**（F-AUTO002-01/02/03），本版已按三项 Finding 补足文档，等待再次复审。
 
@@ -107,6 +107,27 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 锚点同步：`reports/REVIEW-ANCHORS.md` 增最新交付 `aaea4da…`/实质修订 `48b0981…`，保留历史 `3d20f0b…`、`baccd4c…`。
 任务状态保持 `REVIEW_PENDING`；仍不改脚本/workflow/state，不迁移，不启用 Phase B/C。
 
+## 8.5 GPT L2 第三轮复审（QY-AUTO-002-R1-GPT-L2-ROUND3，2026-12-02）
+
+**裁定：HOLD；状态模型 v2：NOT APPROVED。**
+
+已确认：5 份文档变更；脚本/workflow/state 未改；未迁移/未改 cron/未启用 B/C；N1–N8 已补；v1 `last_check_at` 可作为迁移时间来源。
+
+仍 OPEN 的 P1 及本版回应：
+
+| Finding | 要求 | 落实 |
+|---|---|---|
+| F-01.6 | C7 无 txn 时 SHA 来源矛盾 | `reports/12` §2.4.11：有 txn 用 txn.sha；无 txn 用 queue 唯一匹配；无/多匹配/冲突→HOLD；C7 完整校验 |
+| F-01.7 | 结构校验≠身份认证 | §2.4.12：STRUCTURE_VALID / REVIEW_AUTHENTICATED 分离；`auth_gate` 未实现→不写 reviewed、退出 3；人工闸门+审计；A1–A4 |
+| F-01.8 | recovery_hold/disputed/WITHDRAWN 未入 Schema | §2.1 补 `recovery_hold`/`reviewed.status`/`auth`/`auth_gate`；§2.4.13 转换/权限/审计/R1–R6 |
+| F-01.9 | 原子写失败“保留旧文件”不成立 | §2.4.9 六阶段表：replace 后 fsync 失败→DURABILITY_UNCERTAIN；main 损坏→prev+HOLD；不再笼统声明 |
+| F-02.5 | §3.2 不可达规则未删 | 已删“status 表明已审查”行；保留 §3.8 UNREACHABLE |
+| F-02.6 | `deferred_at_source` 未入 Schema | §2.1 定义枚举；§3.6 来源说明 |
+| F-03.6 | 父索引不能作兄弟排序键 | §2.5.4 改 Kahn + 全序键 `(committer_unix, sha)`；first-parent 非需求；重写 O2/O3 |
+
+锚点：最终交付 `f767977…`；实质修订 `35de9f0…`；历史 `aaea4da…`、`3d20f0b…`、`baccd4c…` 保留。
+任务状态 `REVIEW_PENDING`；仍不改脚本/workflow/state。
+
 ## 9. GPT 审查意见
 
 `UNKNOWN（尚未审查）`
@@ -122,16 +143,16 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 
 > 签署：DSH-8138cdf7 · 2026-12-02
 
-## 12. 本次实际修改文件（GPT L2 第二轮修订）
+## 12. 本次实际修改文件（GPT L2 第三轮修订）
 
 | 文件 | 说明 |
 |---|---|
-| `reports/12_漏审风险与状态模型_2026-12-02.md` | v1.1.1 → v1.1.2：§2.4.6–2.4.10（完整性/阻断/前置/原子写/X1–X6）、§2.5.4（拓扑排序+O1–O6）、§3.6–3.8（deferred_at/N1–N8/不可达分支）、§9 逐项回应 |
-| `docs/tasks/QY-AUTO-002.md` | v1.0.3：记录第二轮 HOLD、三项 Finding 回应、v1.1.2 同步 |
-| `reports/REVIEW-ANCHORS.md` | v1.0.3：新增最新交付 `aaea4da…`（实质修订 `48b0981…`），保留历史锚点 |
-| `reports/README.md` | 报告 12 索引更新为 v1.1.2 |
-| `docs/08_CURRENT_STATUS.md` | v1.0.12：登记第二轮 HOLD |
+| `reports/12_漏审风险与状态模型_2026-12-02.md` | v1.1.2 → v1.1.3：§2.4.11–2.4.13（C7 SHA 来源/认证闸门/Schema+WITHDRAWN）、§2.4.9 分阶段原子写、§2.5.4 Kahn 排序、§3.2/§3.6 迁移规则、§4.7–4.9、§10 第三轮对照 |
+| `docs/tasks/QY-AUTO-002.md` | v1.0.4：记录第三轮 HOLD 与逐项回应 |
+| `reports/REVIEW-ANCHORS.md` | v1.0.5：新增最终交付 `f767977…`（实质修订 `35de9f0…`），保留历史锚点 |
+| `reports/README.md` | 报告 12 索引更新为 v1.1.3 |
+| `docs/08_CURRENT_STATUS.md` | v1.0.13：第二轮锚点更新为 `f767977…` |
 
 **未修改**：`scripts/github_monitor.py`、`.github/workflows/repository-monitor.yml`、`reports/automation/monitor_state.json`；未改 cron、未迁移、未启用 Phase B/C。
 
-本次提交 SHA：`35de9f0718cdfbfe0ce09224f6427c55167f48d1`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
