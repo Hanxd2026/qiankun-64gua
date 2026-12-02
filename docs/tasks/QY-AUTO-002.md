@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.0.2
+version: 1.0.3
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -43,7 +43,7 @@ depends_on: QY-AUTO-001
 | 路径 | 内容 |
 |---|---|
 | `reports/11_schedule根因调查_2026-12-02.md` | 任务 A：证据、根因分类、cron 建议 |
-| `reports/12_漏审风险与状态模型_2026-12-02.md` | 任务 B：现状风险、新状态模型、测试设计、拟改文件（**v1.1.0，按 GPT R1 修订**） |
+| `reports/12_漏审风险与状态模型_2026-12-02.md` | 任务 B：现状风险、新状态模型、测试设计、拟改文件（**v1.1.2，按 GPT L2 两轮 Finding 修订**） |
 | `reports/13_报告10修订方案_2026-12-02.md` | 任务 C：报告 10 修订清单与结果 |
 | `reports/10_自动化监控PhaseA_2026-12-02.md` | 按任务 C 修订（仅文档） |
 
@@ -54,7 +54,7 @@ depends_on: QY-AUTO-001
 ## 7. 执行结果
 
 - 三份报告与报告 10 修订已完成；脚本/工作流零改动（`git diff --name-only` 可核）。
-- **R1 修订（本次）**：仅重写 `reports/12`（v1.1.0）并更新本任务单；未改 `scripts/github_monitor.py`、`.github/workflows/repository-monitor.yml`、`reports/automation/monitor_state.json`。
+- **R1 修订**：重写 `reports/12`（v1.1.0）；**GPT L2 两轮修订**：v1.1.1（F-01/02/03 首轮）、v1.1.2（第二轮补充完整性/阻断/恢复/迁移/排序）；两轮均只改文档，未改脚本/workflow/state。
 - schedule 结论：**UNKNOWN**（未观察到真实 schedule 运行）；cron 调整仅建议，未实施。
 - 新状态模型与测试设计已提交；GPT L2 裁定 **HOLD**（F-AUTO002-01/02/03），本版已按三项 Finding 补足文档，等待再次复审。
 
@@ -92,6 +92,21 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 
 本版只做上述文档修订，等待 GPT 再次独立复审。
 
+## 8.4 GPT L2 第二轮复审（2026-12-02）
+
+**裁定：HOLD（状态模型 v2：NOT APPROVED，无代码实施授权）。**
+
+确认通过：`review_txn`+C1–C8、M1–M8、Q1–Q5、QY-AUTO-002 锚点、仅文档变更。仍 OPEN 的三项 P1 已在本版回应：
+
+| Finding | 第二轮要求 | 落实 |
+|---|---|---|
+| F-AUTO002-01 | 报告完整性规则；C2 全局阻断；PREPARED 前置；原子写步骤；不一致负向测试 | `reports/12` §2.4.6–§2.4.10（X1–X6） |
+| F-AUTO002-02 | M3 `deferred_at` 缺失；迁移负向测试；已审查分支合法性；不破坏 v1 | §3.6–§3.8（N1–N8）；明确 v1“已审查”分支不可达 |
+| F-AUTO002-03 | 不只用 committed_at；拓扑顺序；committed_at 用途；确定性；测试 | §2.5.4（DAG+拓扑+确定性）+ O1–O6 |
+
+锚点同步：`reports/REVIEW-ANCHORS.md` 增最新交付 `aaea4da…`/实质修订 `48b0981…`，保留历史 `3d20f0b…`、`baccd4c…`。
+任务状态保持 `REVIEW_PENDING`；仍不改脚本/workflow/state，不迁移，不启用 Phase B/C。
+
 ## 9. GPT 审查意见
 
 `UNKNOWN（尚未审查）`
@@ -107,16 +122,16 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 
 > 签署：DSH-8138cdf7 · 2026-12-02
 
-## 12. 本次实际修改文件（GPT L2 Finding 修订）
+## 12. 本次实际修改文件（GPT L2 第二轮修订）
 
 | 文件 | 说明 |
 |---|---|
-| `reports/12_漏审风险与状态模型_2026-12-02.md` | v1.1.0 → v1.1.1：新增 §2.4 跨文件事务/崩溃恢复 C1–C8、§2.5 队列状态机 Q1–Q5、§3.2 矛盾输入 MIGRATION_HOLD、§3.4 迁移矩阵 M1–M8、§8 L2 对照 |
-| `docs/tasks/QY-AUTO-002.md` | v1.0.2：记录 GPT L2 HOLD、三项 Finding 与回应、授权边界 |
-| `reports/REVIEW-ANCHORS.md` | v1.0.2：登记 QY-AUTO-002（基线 `3d20f0b…`、实质修订 `baccd4c…`、状态 HOLD） |
-| `reports/README.md` | 更新报告 12 索引说明（v1.1.1） |
-| `docs/08_CURRENT_STATUS.md` | v1.0.11：登记 QY-AUTO-002 GPT L2 HOLD 与 v2 NOT APPROVED |
+| `reports/12_漏审风险与状态模型_2026-12-02.md` | v1.1.1 → v1.1.2：§2.4.6–2.4.10（完整性/阻断/前置/原子写/X1–X6）、§2.5.4（拓扑排序+O1–O6）、§3.6–3.8（deferred_at/N1–N8/不可达分支）、§9 逐项回应 |
+| `docs/tasks/QY-AUTO-002.md` | v1.0.3：记录第二轮 HOLD、三项 Finding 回应、v1.1.2 同步 |
+| `reports/REVIEW-ANCHORS.md` | v1.0.3：新增最新交付 `aaea4da…`（实质修订 `48b0981…`），保留历史锚点 |
+| `reports/README.md` | 报告 12 索引更新为 v1.1.2 |
+| `docs/08_CURRENT_STATUS.md` | v1.0.12：登记第二轮 HOLD |
 
 **未修改**：`scripts/github_monitor.py`、`.github/workflows/repository-monitor.yml`、`reports/automation/monitor_state.json`；未改 cron、未迁移、未启用 Phase B/C。
 
-本次提交 SHA：`48b09818a8cd5d9ef480835251f906944f4327bb`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
