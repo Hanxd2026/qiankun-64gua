@@ -1,0 +1,371 @@
+{
+  "repository": "Hanxd2026/qiankun-64gua",
+  "branch": "main",
+  "commit_sha": "0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9",
+  "framework_version": "1.0.4",
+  "generated_at": "2026-12-02T12:40:00+08:00",
+  "file_count": 36,
+  "total_bytes": 264713,
+  "files": [
+    {
+      "path": "README.md",
+      "blob_sha1": "fa817bee4e350823c7bda5d4268e1b3e2e15e513",
+      "bytes": 4067,
+      "sha256": "eca3044c5216e341c8909fcf95037e40bc2fe41d50f65df724975fc010bb9aee",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "目录说明"
+    },
+    {
+      "path": "animation/README.md",
+      "blob_sha1": "5effaeae33f3fe76798cbcfae0c0ffd16f4222e9",
+      "bytes": 1293,
+      "sha256": "5b8ceb0feea4a8d7ea2f1b09a47bef05622afb3592f79a41724f5282a3f8b58d",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "目录说明"
+    },
+    {
+      "path": "data/README.md",
+      "blob_sha1": "c78dd8411338d8e45dd24892b4394ce1a9ed1953",
+      "bytes": 1977,
+      "sha256": "9cde2c29c9dd0f0ae0b3b728ff47a081b27de36a51bd13b2d0d1114120ec3e8f",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "目录说明"
+    },
+    {
+      "path": "design/README.md",
+      "blob_sha1": "046223414314d56e69bd7b45d3e71a0c7eda278c",
+      "bytes": 1376,
+      "sha256": "2d7cf8fe625804c1ee45aee17b765e1b30bae14e9f2ac96f7b76031deff9591c",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "目录说明"
+    },
+    {
+      "path": "docs/00_PROJECT_CHARTER.md",
+      "blob_sha1": "b743511b06ac88c6bb919612c5ad4d32804036c7",
+      "bytes": 8428,
+      "sha256": "818a493aca5c52a8b08f386533ce4468ed0feae7c5b2b0d9443cb5a62ac9908f",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/01_TEAM_ROLES.md",
+      "blob_sha1": "635501a4d2207618902d726dd97efe4a16bc7a6b",
+      "bytes": 6944,
+      "sha256": "f4a2403a074a674c366e5d5d7d2cfa208247689b5e1e6685ef02126e3575a1d3",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/02_WORKFLOW.md",
+      "blob_sha1": "a4a1d11c1b2427d3c2d6d1f2bbb817c51856c217",
+      "bytes": 9096,
+      "sha256": "2c0b3b53d18f9bddcc1274ba60eb300ecf4cf8c1000ba1dce26ca0656e648d7e",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/03_PERMISSION_POLICY.md",
+      "blob_sha1": "50901420d0e447eb4d7d0a75800e8555844b55a2",
+      "bytes": 7619,
+      "sha256": "7cbd32ac3231bf18e6cc543573b8819d50c99b7227fbff7d8d5d9821fd85e8c8",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/04_PRODUCT_ROADMAP.md",
+      "blob_sha1": "862add5e6eda4ebaccd75c4559a7fe39345ae4ce",
+      "bytes": 7280,
+      "sha256": "82b8000f4c81713b4ec19b80f1c1d8c9be114d436911ebc8cfe5e4a947bc6843",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/05_TASK_TEMPLATE.md",
+      "blob_sha1": "b2fb6e4b5dffa3205b038c6fa7f961c5599117af",
+      "bytes": 14772,
+      "sha256": "6b8eb5d8a95be0b46960dd495fb58df25b1dbd37c31f500d5ed72e7bf964c136",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/06_REVIEW_TEMPLATE.md",
+      "blob_sha1": "201abed2d02bba9669246c4cac9b116b357669eb",
+      "bytes": 10489,
+      "sha256": "f5d9ef2a8241096e8736474f20845b361497f44ab253bc37b56ad177e7c3b428",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/07_ACCEPTANCE_POLICY.md",
+      "blob_sha1": "eef065ab2a029f70a1970934dcb912ce7f5ee8d7",
+      "bytes": 6064,
+      "sha256": "9f29cb08604df7a37f441b6474e3d5bd090641c415ca1880c60d6d4f49cc7b97",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/08_CURRENT_STATUS.md",
+      "blob_sha1": "81a7c6594caf24672e90463dc679b9496089efac",
+      "bytes": 8388,
+      "sha256": "87884d2ba56f72c61809747710bfa7f712543cb3d3cbd635783bb93c65b3e84b",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/09_DESIGN_PRINCIPLES.md",
+      "blob_sha1": "2148d7a3a0e62e4a1c54dfbbdf492e6ec8ef5729",
+      "bytes": 8411,
+      "sha256": "939d97ae64ba1ab82e1ddd37549563451a3b67543b038c076ee82a7a97f0b36d",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/10_DATA_STANDARD.md",
+      "blob_sha1": "cecf62e2ffc509ec6b4f54952e4f4c562b2af5c9",
+      "bytes": 8670,
+      "sha256": "0f8a5e483ec3ca88ef69feebf560902899963023b048a7d73e30aae440ae131e",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/README.md",
+      "blob_sha1": "31203253ce0c190679899c4d3fb53c08a03419b0",
+      "bytes": 1966,
+      "sha256": "e42517dc161ac5b3667ca3d0a3c595f4119ae07e4747e2005d1f4ae4682b360c",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架规则文档（QY-TEAM-001）"
+    },
+    {
+      "path": "docs/gpt/QY-COLLAB-001.md",
+      "blob_sha1": "10cf30b182b8ac92198f16cef76601c2b20383a8",
+      "bytes": 2593,
+      "sha256": "65be02c9519d162408b8ef018cbe067562c39421c69bb16e43b586b261289972",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "QY-COLLAB-001 接入：GPT 正式文件/收件规则登记"
+    },
+    {
+      "path": "docs/gpt/README.md",
+      "blob_sha1": "4ccaf9f8afc62fc7974798baa4239cdccaa046fd",
+      "bytes": 2456,
+      "sha256": "ce1fd4ed56d1e741264360b099a33c4113d10db67123c4f5e23d85780191c585",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "QY-COLLAB-001 接入：GPT 正式文件/收件规则登记"
+    },
+    {
+      "path": "docs/gpt/REGISTRY.md",
+      "blob_sha1": "ba131ae7ed0a4df1919e2642189f01800d2aa236",
+      "bytes": 1472,
+      "sha256": "2752e03ec8c9aa22379fed28cd560fade4ad79ef5f884567882dcc1107863b99",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "QY-COLLAB-001 接入：GPT 正式文件/收件规则登记"
+    },
+    {
+      "path": "docs/tasks/QY-FRM-001.md",
+      "blob_sha1": "3549fadcbc34dc7a9591e368ebdd2fd31e82dc61",
+      "bytes": 5035,
+      "sha256": "c9fe3f160702fc1f3374202e7ff73443037a444a300a903707fad003e3c1911e",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "任务登记与任务单"
+    },
+    {
+      "path": "docs/tasks/REGISTRY.md",
+      "blob_sha1": "ef43dc866e102d22f9eafffceffd0cafe4e197d0",
+      "bytes": 2000,
+      "sha256": "f8d9d08a0eea476d7ecab0ba5a2e3302a25563256da2617d641a77007880b14c",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "任务登记与任务单"
+    },
+    {
+      "path": "game/README.md",
+      "blob_sha1": "4489c3ed5cdd4fe8f9643b1be0ce3526b0aff873",
+      "bytes": 1471,
+      "sha256": "cabc0993219e332db350f18277a256097d694a47e38caefd67596821eac8362b",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "目录说明"
+    },
+    {
+      "path": "reports/00_环境审计报告_2026-11-30.md",
+      "blob_sha1": "c21bd0839e6c83822a7dcc2fcde24545b9cda0d3",
+      "bytes": 9637,
+      "sha256": "f2719c792bab856997ac7f3349eee2b01f3e7d22181800832a8c0b946a1249e6",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/00b_现有资产盘点_2026-11-30.md",
+      "blob_sha1": "40aca385dfb049c559db0a36018b44bedf727b25",
+      "bytes": 30157,
+      "sha256": "b3b5f7ef72fbd82629d5355281eac896be724d0a27f07134d6ac1e20922469c9",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/01_框架验收包_2026-11-30.md",
+      "blob_sha1": "dd3efc8259373667c3133e695f075c839af79f3e",
+      "bytes": 13872,
+      "sha256": "5f63b8acbe036d5482d3fd6546eee04cc423a4c57f8e0c3bec29f714f7fb9451",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/02_文件清单与基线_2026-11-30.md",
+      "blob_sha1": "1a13fca3c312df4b212e2a3e4430ecaa485f355b",
+      "bytes": 11450,
+      "sha256": "2e0e9ee98852a9178d4b7b0da9a41e4f7f1640cdf821fd66cb6f2ba151ff5ae2",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/03_独立复核_2026-11-30.md",
+      "blob_sha1": "6017dfdfb55a1d8cf85af450503dcce783ed94fd",
+      "bytes": 22299,
+      "sha256": "7c670c0a1ceb0f9fbc3b4b28f6ec63b6d1192b784c90a400ce9ce110096976f1",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/03b_独立复核-复审_2026-11-30.md",
+      "blob_sha1": "ba16ff1743006206c4ff3c9bf7ec0bab38b14e6d",
+      "bytes": 14710,
+      "sha256": "4e9fa7170652652702b662d2f3c93c752245c37037c0e33b1ed9ecefc189df5b",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/04_网站源码Git接入就绪审计_2026-11-30.md",
+      "blob_sha1": "f53b16b029590ac0809387c043d8205925e660bb",
+      "bytes": 12571,
+      "sha256": "fb161f836976f70b84b321a9c4b7d9a4344ccb2813a718bf2a1063ca87dd8a61",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/README.md",
+      "blob_sha1": "b886e9dfdccc5e4c1d6fdecd1f2cbe018d8e0308",
+      "bytes": 2009,
+      "sha256": "d3b71be8e95e4208236c50d0fe23bf19051f71ec7cd06d51270f4779b8a1ccd7",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/_baseline.json",
+      "blob_sha1": "198c684636df72ac200a64f8a83bdf3d794d5153",
+      "bytes": 2092,
+      "sha256": "cb085f23fd24241fe2048f32494bfefb4bd363e4363c376888fe9f21ca451bfa",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "reports/validate_framework_2026-11-30.log",
+      "blob_sha1": "fc176d9e4758103832499acb39c2bad3687ab240",
+      "bytes": 866,
+      "sha256": "58382f3508d3cc58a171442aa04abbff3fcbbc5981e1618caeebfc46c2972577",
+      "category": "报告",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "审计、验收、复核或基线证据"
+    },
+    {
+      "path": "tests/README.md",
+      "blob_sha1": "b606cec680c5be708e91cc9bc6722498db4608d4",
+      "bytes": 1305,
+      "sha256": "ada6cf488b2686a65d05a1e99527b2b5a8bebe8f8802f74193e133002a298e65",
+      "category": "脚本",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架自检/只读审计脚本"
+    },
+    {
+      "path": "tests/audit_site_git_readiness.py",
+      "blob_sha1": "bb393670c0ffe47b34a9a4b5c9a5a0bafbf67ca6",
+      "bytes": 9419,
+      "sha256": "6e42ed2e66611a8bb49aa5cd7b4de8ac4be0ab099544bf0ca15791df0fb7631e",
+      "category": "脚本",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架自检/只读审计脚本"
+    },
+    {
+      "path": "tests/validate_framework.py",
+      "blob_sha1": "9e757eabd76e3d62a8e95d179cd9cbd1c6a0c2de",
+      "bytes": 11299,
+      "sha256": "2c1aeb5110b32da0ba8389c2e7325c5ae0b4b74f3dcdddc3e83e1efbc9bd42f4",
+      "category": "脚本",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "框架自检/只读审计脚本"
+    },
+    {
+      "path": "video/README.md",
+      "blob_sha1": "c10e941e676c33125a3a7fd42a7d89b91811d446",
+      "bytes": 1160,
+      "sha256": "9f2af7ae603d7762694a869c016d38f5cdb7d8b42e2a13e794bd57bfd1c0da8c",
+      "category": "文档",
+      "write_scope": "是（QY-FRM-001 write_scope 内）",
+      "origin": "新增（QY-TEAM-001，2026-11-30~12-01）",
+      "reason": "目录说明"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 ---
 task_id: QY-FRM-001
 title: 项目框架搭建（QY-TEAM-001 交付）
-version: 1.0.1
+version: 1.0.2
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -87,6 +87,21 @@ depends_on: 无
 ## 10. 用户批准状态
 
 `未提交`（—）
+
+## 12. 版本绑定（QY-FRM-002 R3 补全，2026-12-02）
+
+| 字段 | 值 |
+|---|---|
+| repository | `Hanxd2026/qiankun-64gua` |
+| branch | `main` |
+| full_commit_sha | `0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9` |
+| framework_version | `1.0.4` |
+| manifest_path | `reports/manifests/QY-FRM-001_0c9570c_manifest.json` |
+| manifest_sha256 | `406567bd8dc7b4b7ead5bbd03de461798a8bf6c4d126ae0303947ea92e013eab` |
+| write_scope | 见 §3（`README.md; docs/**; tests/**; reports/**; ...`） |
+| actual_write_inventory | 36 文件 / 264,713 字节（逐项见 `reports/06`） |
+
+> 说明：R3 要求的绑定字段由 QY-FRM-002 补全；本任务单内容/状态不变。
 
 ## 11. 风险与回滚
 

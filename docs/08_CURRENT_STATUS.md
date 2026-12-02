@@ -1,7 +1,7 @@
 ---
 doc_id: QY-DOC-08
 title: 当前项目状态与待办
-version: 1.0.6
+version: 1.0.8
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -19,7 +19,7 @@ scope: 状态快照、未决决策、风险、待办
 | 项 | 值 |
 |---|---|
 | 快照时间 | 2026-12-01 08:15（周二，Asia/Shanghai） |
-| 框架版本 | 1.0.2 |
+| 框架版本 | **1.0.5**（根 `VERSION`；被审基线 1.0.4 = `0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9`） |
 | 状态 | `REVIEW_PENDING`（等 GPT L2 审查 + 用户 L3 批准） |
 | 项目根 | `D:\qiankun-64gua\`（独立顶层目录，与既有乾坤有数项目分离；**QY-D-01 关闭**） |
 | 当前阶段 | P0 框架搭建（QY-TEAM-001） |
@@ -41,6 +41,8 @@ scope: 状态快照、未决决策、风险、待办
 | 独立复核复审（子代理） | 已落盘 | `reports/03b_独立复核-复审_2026-11-30.md`（R-01 CLOSED；PASS_WITH_FINDINGS） |
 | 附属任务 QY-GIT-001 审计 | 已落盘 | `reports/04_网站源码Git接入就绪审计_2026-11-30.md` |
 | GPT 合作规则 QY-COLLAB-001 | 已收件并接入 | `docs/gpt/QY-COLLAB-001.md`（2026-12-01 生效；登记 `docs/gpt/REGISTRY.md`；已改 00/01/02/03/05/06） |
+| GPT 交付约定 CMD-2026-12-02-001 | 已收件并接入 | `docs/gpt/CMD-2026-12-02-001.md`；审查锚点=完整 commit SHA；台账 `reports/REVIEW-ANCHORS.md` |
+| GPT 修复令 QY-FRM-002 | REVIEW_PENDING（待 GPT 复审） | `docs/gpt/CMD-2026-12-02-002.md`；任务单 `docs/tasks/QY-FRM-002.md`；证据 `reports/05`–`09` |
 
 ## 3. 环境事实（2026-11-30 审计）
 
@@ -123,5 +125,7 @@ scope: 状态快照、未决决策、风险、待办
 | 1.0.4 | 2026-12-01 | QY-D-01 关闭：按用户指示整体搬迁至 `D:\AI 易经大数据决策系统\09_64卦视觉互动\`；快照更新 | DSH-8138cdf7 |
 | 1.0.5 | 2026-12-01 | 按「不与既有乾坤有数内容混在一起」迁至独立根 `D:\qiankun-64gua\` | DSH-8138cdf7 |
 | 1.0.6 | 2026-12-01 | 接入 QY-COLLAB-001：GPT 直收信道与信息同步落地 | DSH-8138cdf7 |
+| 1.0.7 | 2026-12-02 | 接入 CMD-2026-12-02-001：commit SHA 锚点、停发 ZIP、自测≠验收 | DSH-8138cdf7 |
+| 1.0.8 | 2026-12-02 | 框架版本统一为 1.0.5；登记 CMD-002 与 QY-FRM-002 修复状态 | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30

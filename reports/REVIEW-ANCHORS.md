@@ -1,0 +1,35 @@
+---
+doc_id: QY-REPORT-ANCHORS
+title: 审查锚点台账（task → commit SHA）
+version: 1.0.0
+date: 2026-12-02
+status: REVIEW_PENDING
+owner: DSH
+reviewer: GPT
+approver: 用户
+scope: DSH→GPT 交付的 commit 锚点登记
+---
+
+# REVIEW-ANCHORS · 审查锚点台账
+
+> 规则（`docs/gpt/CMD-2026-12-02-001.md`）：每次交付只认**完整 40 位 commit SHA**；`git ls-tree -r --full-tree <sha>` 为权威文件清单；短 SHA 不作锚点；历史不删。
+
+| task_id | 交付日期 | 完整 commit SHA（40） | commit URL | 证据入口 | 状态 |
+|---|---|---|---|---|---|
+| QY-FRM-001 | 2026-12-01 | `0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9` | https://github.com/Hanxd2026/qiankun-64gua/commit/0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9 | `reports/01`、`reports/02`、`reports/03b` | 待 GPT L2 |
+| QY-FRM-002 | — | — | — | — | BACKLOG：待 GPT 下发任务单 |
+
+## 使用规则
+
+1. 交付时：`git push` → 记录完整 SHA → 登记本表 → 把 SHA + commit URL 发给 GPT。
+2. GPT 复审：以该 SHA 的树为准；若有后续提交，以新 SHA 为新锚点，旧锚点保留。
+3. DSH 自测（L1）只作为证据附件，不构成独立验收。
+4. 本表不记录 ZIP、附件或临时链接。
+
+## 变更记录
+
+| 版本 | 日期 | 变更 | 签署 |
+|---|---|---|---|
+| 1.0.0 | 2026-12-02 | 首版；登记 QY-FRM-001 锚点 `0c9570c…` | DSH-8138cdf7 |
+
+> 签署：DSH-8138cdf7 · 2026-12-02

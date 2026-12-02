@@ -1,7 +1,7 @@
 ---
 doc_id: QY-TASKS-REGISTRY
 title: 任务登记簿
-version: 1.0.0
+version: 1.1.0
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -21,8 +21,9 @@ scope: 任务索引
 | task_id | 标题 | 状态 | 责任人 | 审查人 | write_scope | 依赖 | 更新时间 |
 |---|---|---|---|---|---|---|---|
 | QY-FRM-001 | 项目框架搭建（QY-TEAM-001 交付） | REVIEW_PENDING | DSH | GPT | `README.md; docs/**; tests/**; reports/**; data/README.md; design/README.md; animation/README.md; video/README.md; game/README.md` | 无 | 2026-11-30 |
+| QY-FRM-002 | GPT 独立审查前置条件修复（R1–R6） | REVIEW_PENDING | DSH | GPT | `README.md; VERSION; docs/**; reports/**; tests/**` | QY-FRM-001 + CMD-2026-12-02-002 | 2026-12-02 |
 
-## 状态统计（截至 2026-11-30）
+## 状态统计（截至 2026-12-02）
 
 | 状态 | 数量 |
 |---|---|
@@ -30,7 +31,7 @@ scope: 任务索引
 | SPEC_READY | 0 |
 | APPROVAL_PENDING | 0 |
 | IMPLEMENTING | 0 |
-| REVIEW_PENDING | 1 |
+| REVIEW_PENDING | 2 |
 | ACCEPTED | 0 |
 | HOLD | 0 |
 | REJECTED | 0 |
@@ -51,5 +52,6 @@ scope: 任务索引
 | 版本 | 日期 | 变更 | 签署 |
 |---|---|---|---|
 | 1.0.0 | 2026-11-30 | 首版登记（含 QY-FRM-001） | DSH-8138cdf7 |
+| 1.1.0 | 2026-12-02 | 登记 QY-FRM-002（REVIEW_PENDING）；交付锚点改为 commit SHA | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30

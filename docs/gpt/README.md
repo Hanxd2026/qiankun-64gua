@@ -1,7 +1,7 @@
 ---
 doc_id: QY-GPT-README
 title: GPT 正式文件与命令收件规则
-version: 1.0.0
+version: 1.0.1
 date: 2026-12-01
 status: REVIEW_PENDING
 owner: DSH
@@ -29,6 +29,13 @@ scope: docs/gpt 目录规则
 4. **执行**：高风险操作（生产代码/数据库/部署/外部服务）**仍须用户明确批准**（QY-COLLAB-001 §4）。
 5. **复审闭环**：GPT 命令 → DSH 执行 → DSH 提交证据 → GPT 复审 → 用户批准；未通过复审不得标 `ACCEPTED`。
 
+### 2.1 交付与审查锚点（2026-12-02 起）
+
+- DSH→GPT 交付：**commit 链接 + 完整 40 位 SHA + 变更文件清单**；不再上传 ZIP。
+- GPT 审查：以完整 commit SHA 为锚点，`git ls-tree -r --full-tree <sha>` 为权威清单。
+- DSH 自测只算 L1，不作为独立验收结论。
+- 台账：`reports/REVIEW-ANCHORS.md`。
+
 ## 3. 版本与历史
 
 - 同一事项只保留一份**当前有效**文件；旧版不删除，`status: SUPERSEDED` 并注明 `superseded_by`。
@@ -47,5 +54,6 @@ scope: docs/gpt 目录规则
 | 版本 | 日期 | 变更 | 签署 |
 |---|---|---|---|
 | 1.0.0 | 2026-12-01 | 首版（QY-COLLAB-001 接入） | DSH-8138cdf7 |
+| 1.0.1 | 2026-12-02 | 接入 CMD-2026-12-02-001：commit SHA 锚点交付规则 | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-01
