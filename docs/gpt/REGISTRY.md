@@ -1,7 +1,7 @@
 ---
 doc_id: QY-GPT-REGISTRY
 title: GPT 正式文件与命令登记簿
-version: 1.0.2
+version: 1.0.3
 date: 2026-12-01
 status: REVIEW_PENDING
 owner: DSH
@@ -22,6 +22,7 @@ scope: GPT 文件/命令台账
 | QY-COLLAB-001 | 正式文件 | GPT—DSH 直接交办与信息同步规则 | 2026-12-01 | 2026-12-01 | 已收件（生效） | —（流程规则，覆盖所有任务） | `docs/gpt/QY-COLLAB-001.md`；已接入 00/01/02/03/05/06/08 | 用户 2026-12-01 转发；DSH 已按 §5 纳入版本管理 |
 | CMD-2026-12-02-001 | 命令/约定 | 审查锚点与交付通道改为完整 commit SHA | 2026-12-02 | 2026-12-02 | 已收件（生效） | 全部 DSH→GPT 交付 | `docs/gpt/CMD-2026-12-02-001.md`；`reports/REVIEW-ANCHORS.md` | 不再上传 ZIP；自测≠独立验收 |
 | CMD-2026-12-02-002 | 执行命令 | QY-FRM-002 前置条件修复令 | 2026-12-02 | 2026-12-02 | 已入任务 | QY-FRM-002 | `docs/gpt/CMD-2026-12-02-002.md`；`docs/tasks/QY-FRM-002.md` | 修复证据 `reports/05`–`09` |
+| CMD-2026-12-02-003 | 执行命令 | QY-AUTO-001 自动监控令（Phase A） | 2026-12-02 | 2026-12-02 | 已入任务 | QY-AUTO-001 | `docs/gpt/CMD-2026-12-02-003.md`；`docs/tasks/QY-AUTO-001.md` | Phase B/C 未实现 |
 
 ## 使用规则
 
@@ -37,5 +38,6 @@ scope: GPT 文件/命令台账
 | 1.0.0 | 2026-12-01 | 首版；登记 QY-COLLAB-001 | DSH-8138cdf7 |
 | 1.0.1 | 2026-12-02 | 登记 CMD-2026-12-02-001 | DSH-8138cdf7 |
 | 1.0.2 | 2026-12-02 | 登记 CMD-2026-12-02-002（QY-FRM-002） | DSH-8138cdf7 |
+| 1.0.3 | 2026-12-02 | 登记 CMD-2026-12-02-003（QY-AUTO-001） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-01

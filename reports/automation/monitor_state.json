@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "repo": "Hanxd2026/qiankun-64gua",
+  "branch": "main",
+  "last_seen_sha": null,
+  "last_processed_sha": null,
+  "last_check_at": null,
+  "last_result": "NEVER_RUN",
+  "pending_review_sha": null,
+  "pending_review_status": "NONE",
+  "gpt_trigger": "NOT_IMPLEMENTED",
+  "last_commit": null
+}

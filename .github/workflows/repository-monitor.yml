@@ -1,0 +1,61 @@
+name: repository-monitor
+
+# QY-AUTO-001 Phase A：只读轮询 + 状态登记（不做 GPT 触发、不做审查、不改产品）
+# 时区：Asia/Taipei（UTC+8，无夏令时）。schedule 只接受 UTC，故用 */30 覆盖全天，
+# 再由脚本做本地时间窗口二次校验：08:00–22:29 正常检查，22:30–22:59 只收尾，
+# 23:00–07:59 不写入。GitHub Actions 定时任务可能延迟，不保证准点。
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repository-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Poll latest commit (Asia/Taipei window)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python scripts/github_monitor.py --state reports/automation/monitor_state.json
+
+      - name: Commit state if changed
+        run: |
+          set -eu
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- reports/automation/monitor_state.json; then
+            echo "monitor state unchanged; nothing to commit"
+            exit 0
+          fi
+          git add reports/automation/monitor_state.json
+          git commit -m "chore(monitor): update state [skip-monitor]"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push attempt ${attempt} failed; retrying"
+            sleep 5
+          done
+          echo "ERROR: unable to push monitor state" >&2
+          exit 1

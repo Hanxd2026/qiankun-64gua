@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORTS-README
 title: reports 目录说明
-version: 1.0.2
+version: 1.0.3
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -39,6 +39,8 @@ scope: 报告目录
 | `07_write_scope审计_2026-12-02.md` | QY-FRM-002 R4：36 文件授权范围逐项核验 | 2026-12-02 |
 | `08_索引修复与未决事项_2026-12-02.md` | QY-FRM-002 R5/R6：索引修复 + 未决事项保留 | 2026-12-02 |
 | `09_修复差异与校验_2026-12-02.md` | QY-FRM-002 交付证据 4–9：差异、校验、负向测试、commit | 2026-12-02 |
+| `10_自动化监控PhaseA_2026-12-02.md` | QY-AUTO-001 Phase A 证据（12 项） | 2026-12-02 |
+| `automation/` | 监控状态 `monitor_state.json` + 设计说明 | 2026-12-02 |
 | `REVIEW-ANCHORS.md` | 审查锚点台账（task → 完整 commit SHA → URL） | 2026-12-02 |
 | `manifests/QY-FRM-001_0c9570c_manifest.json` + `.sha256` + 表 | 基线 36 文件机器可核清单 | 2026-12-02 |
 
@@ -55,5 +57,6 @@ scope: 报告目录
 | 1.0.0 | 2026-11-30 | 首版本目录说明 | DSH-8138cdf7 |
 | 1.0.1 | 2026-11-30 | 补 02/03/03b/04 索引行 | DSH-8138cdf7 |
 | 1.0.2 | 2026-12-02 | 补 03/03b 状态说明、manifests、05–09 与锚点台账索引 | DSH-8138cdf7 |
+| 1.0.3 | 2026-12-02 | 补 QY-AUTO-001 证据与 automation 目录索引 | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30
