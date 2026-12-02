@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.0.0
+version: 1.0.1
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -43,7 +43,7 @@ depends_on: QY-AUTO-001
 | 路径 | 内容 |
 |---|---|
 | `reports/11_schedule根因调查_2026-12-02.md` | 任务 A：证据、根因分类、cron 建议 |
-| `reports/12_漏审风险与状态模型_2026-12-02.md` | 任务 B：现状风险、新状态模型、测试设计、拟改文件 |
+| `reports/12_漏审风险与状态模型_2026-12-02.md` | 任务 B：现状风险、新状态模型、测试设计、拟改文件（**v1.1.0，按 GPT R1 修订**） |
 | `reports/13_报告10修订方案_2026-12-02.md` | 任务 C：报告 10 修订清单与结果 |
 | `reports/10_自动化监控PhaseA_2026-12-02.md` | 按任务 C 修订（仅文档） |
 
@@ -54,12 +54,23 @@ depends_on: QY-AUTO-001
 ## 7. 执行结果
 
 - 三份报告与报告 10 修订已完成；脚本/工作流零改动（`git diff --name-only` 可核）。
+- **R1 修订（本次）**：仅重写 `reports/12`（v1.1.0）并更新本任务单；未改 `scripts/github_monitor.py`、`.github/workflows/repository-monitor.yml`、`reports/automation/monitor_state.json`。
 - schedule 结论：**UNKNOWN**（未观察到真实 schedule 运行）；cron 调整仅建议，未实施。
 - 新状态模型与测试设计已提交，等待 GPT 审查后再实施。
 
 ## 8. 测试证据
 
 见 `reports/12` §4 的测试设计与预期；本阶段不改代码，故未新增运行测试。
+
+## 8.2 GPT R1 审查与本次修订（2026-12-02）
+
+GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成，但**新状态模型暂不批准实施**；本次只修订设计，不改脚本/workflow/状态文件。三项修正：
+
+1. **R1 迁移不得丢失现有待审**：按 `pending_review_status` 判断，`GPT_REVIEW_PENDING` 必须迁入队列，即使 `pending_review_sha == last_processed_sha`；无法判定 → `MIGRATION_HOLD`；补真实状态迁移测试。
+2. **R2 分页固定 HEAD 快照**：扫描开始取一次 main HEAD，后续分页固定 `sha=<head_sha>`；找不到 anchor → `GAP_DETECTED`；扫描期间新提交留待下一轮；补对应测试。
+3. **R3 已审查历史持久化**：定义 `reviewed.items`（SHA + review_id + reviewed_at + verdict），完成后移出 queue，防重复入队，历史上限 2000，达到上限 `HISTORY_CAP_HOLD` 不静默删除。
+
+落实位置：`reports/12` §2.3/§2.4/§3/§4（T11–T14）/§7。
 
 ## 9. GPT 审查意见
 
@@ -75,3 +86,12 @@ depends_on: QY-AUTO-001
 - 若 GPT 否决方案，按 `reports/13` 回退清单处理。
 
 > 签署：DSH-8138cdf7 · 2026-12-02
+
+## 12. 本次实际修改文件（R1 修订）
+
+| 文件 | 说明 |
+|---|---|
+| `reports/12_漏审风险与状态模型_2026-12-02.md` | v1.0.0 → v1.1.0：迁移判定、固定 HEAD 分页、reviewed 历史、T11–T14、R1 对照 |
+| `docs/tasks/QY-AUTO-002.md` | 记录 GPT R1 意见与修订范围 |
+
+本次提交 SHA：`待回填（推送后补）`
