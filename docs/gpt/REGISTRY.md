@@ -1,7 +1,7 @@
 ---
 doc_id: QY-GPT-REGISTRY
 title: GPT 正式文件与命令登记簿
-version: 1.0.3
+version: 1.0.4
 date: 2026-12-01
 status: REVIEW_PENDING
 owner: DSH
@@ -23,6 +23,7 @@ scope: GPT 文件/命令台账
 | CMD-2026-12-02-001 | 命令/约定 | 审查锚点与交付通道改为完整 commit SHA | 2026-12-02 | 2026-12-02 | 已收件（生效） | 全部 DSH→GPT 交付 | `docs/gpt/CMD-2026-12-02-001.md`；`reports/REVIEW-ANCHORS.md` | 不再上传 ZIP；自测≠独立验收 |
 | CMD-2026-12-02-002 | 执行命令 | QY-FRM-002 前置条件修复令 | 2026-12-02 | 2026-12-02 | 已入任务 | QY-FRM-002 | `docs/gpt/CMD-2026-12-02-002.md`；`docs/tasks/QY-FRM-002.md` | 修复证据 `reports/05`–`09` |
 | CMD-2026-12-02-003 | 执行命令 | QY-AUTO-001 自动监控令（Phase A） | 2026-12-02 | 2026-12-02 | 已入任务 | QY-AUTO-001 | `docs/gpt/CMD-2026-12-02-003.md`；`docs/tasks/QY-AUTO-001.md` | Phase B/C 未实现 |
+| CMD-2026-12-02-004 | 执行命令 | QY-AUTO-002 可靠性补强与漏审排查令（第一阶段） | 2026-12-02 | 2026-12-02 | 已入任务 | QY-AUTO-002 | `docs/gpt/CMD-2026-12-02-004.md`；`docs/tasks/QY-AUTO-002.md` | 只调查/设计，不改脚本/workflow |
 
 ## 使用规则
 
@@ -39,5 +40,6 @@ scope: GPT 文件/命令台账
 | 1.0.1 | 2026-12-02 | 登记 CMD-2026-12-02-001 | DSH-8138cdf7 |
 | 1.0.2 | 2026-12-02 | 登记 CMD-2026-12-02-002（QY-FRM-002） | DSH-8138cdf7 |
 | 1.0.3 | 2026-12-02 | 登记 CMD-2026-12-02-003（QY-AUTO-001） | DSH-8138cdf7 |
+| 1.0.4 | 2026-12-02 | 登记 CMD-2026-12-02-004（QY-AUTO-002） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-01

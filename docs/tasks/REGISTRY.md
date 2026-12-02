@@ -1,7 +1,7 @@
 ---
 doc_id: QY-TASKS-REGISTRY
 title: 任务登记簿
-version: 1.2.0
+version: 1.3.0
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -23,6 +23,7 @@ scope: 任务索引
 | QY-FRM-001 | 项目框架搭建（QY-TEAM-001 交付） | REVIEW_PENDING | DSH | GPT | `README.md; docs/**; tests/**; reports/**; data/README.md; design/README.md; animation/README.md; video/README.md; game/README.md` | 无 | 2026-11-30 |
 | QY-FRM-002 | GPT 独立审查前置条件修复（R1–R6） | REVIEW_PENDING | DSH | GPT | `README.md; VERSION; docs/**; reports/**; tests/**` | QY-FRM-001 + CMD-2026-12-02-002 | 2026-12-02 |
 | QY-AUTO-001 | GitHub 白天自动监控（Phase A） | REVIEW_PENDING | DSH | GPT | `.github/workflows/**; scripts/**; tests/**; reports/automation/**; reports/10；docs/gpt/CMD-2026-12-02-003.md; docs/tasks/QY-AUTO-001.md; docs/tasks/REGISTRY.md; docs/gpt/REGISTRY.md; VERSION; README.md; docs/08_CURRENT_STATUS.md` | QY-FRM-002 + CMD-2026-12-02-003 | 2026-12-02 |
+| QY-AUTO-002 | Phase A 可靠性补强与漏审风险排查（第一阶段） | REVIEW_PENDING | DSH | GPT | `docs/gpt/CMD-2026-12-02-004.md; docs/tasks/QY-AUTO-002.md; docs/tasks/REGISTRY.md; docs/gpt/REGISTRY.md; reports/11; reports/12; reports/13; reports/10; reports/README.md; VERSION; README.md; docs/08_CURRENT_STATUS.md` | QY-AUTO-001 + CMD-2026-12-02-004 | 2026-12-02 |
 
 ## 状态统计（截至 2026-12-02）
 
@@ -55,5 +56,6 @@ scope: 任务索引
 | 1.0.0 | 2026-11-30 | 首版登记（含 QY-FRM-001） | DSH-8138cdf7 |
 | 1.1.0 | 2026-12-02 | 登记 QY-FRM-002（REVIEW_PENDING）；交付锚点改为 commit SHA | DSH-8138cdf7 |
 | 1.2.0 | 2026-12-02 | 登记 QY-AUTO-001（Phase A，REVIEW_PENDING） | DSH-8138cdf7 |
+| 1.3.0 | 2026-12-02 | 登记 QY-AUTO-002（第一阶段，REVIEW_PENDING） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30
