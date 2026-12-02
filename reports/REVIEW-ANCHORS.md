@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.0
+version: 1.0.1
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -17,7 +17,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | task_id | 交付日期 | 完整 commit SHA（40） | commit URL | 证据入口 | 状态 |
 |---|---|---|---|---|---|
 | QY-FRM-001 | 2026-12-01 | `0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9` | https://github.com/Hanxd2026/qiankun-64gua/commit/0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9 | `reports/01`、`reports/02`、`reports/03b` | 待 GPT L2 |
-| QY-FRM-002 | — | — | — | — | BACKLOG：待 GPT 下发任务单 |
+| QY-FRM-002 | 2026-12-02 | `1c79116dd8510e20555baecc6eacf93c88abc0fd` | https://github.com/Hanxd2026/qiankun-64gua/commit/1c79116dd8510e20555baecc6eacf93c88abc0fd | `reports/05`–`09`；`reports/manifests/` | 待 GPT L2（修复已提交） |
 
 ## 使用规则
 
@@ -31,5 +31,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 版本 | 日期 | 变更 | 签署 |
 |---|---|---|---|
 | 1.0.0 | 2026-12-02 | 首版；登记 QY-FRM-001 锚点 `0c9570c…` | DSH-8138cdf7 |
+| 1.0.1 | 2026-12-02 | 登记 QY-FRM-002 修复提交 `1c79116…` | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02

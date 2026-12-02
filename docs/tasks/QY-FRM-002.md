@@ -68,6 +68,7 @@ depends_on: QY-FRM-001
 - 产出：`VERSION`；`reports/05`–`09`；`reports/manifests/` 3 件；`docs/gpt/CMD-2026-12-02-002.md`；本任务单；并修订 `README.md`、`docs/05`、`docs/07`、`docs/08`、`docs/gpt/README.md`、`docs/gpt/REGISTRY.md`、`docs/tasks/REGISTRY.md`、`docs/tasks/QY-FRM-001.md`、`reports/01`、`reports/02`、`reports/README.md`（另含 `docs/01` 的交付锚点条款）。
 - 与预期差异：无；R1–R6 全部覆盖（见 `reports/05`–`08`）。
 - 文件数：基线 `0c9570c` = 36；修复工作区 = 50（含本任务新增证据与 `validate_framework_2026-12-02.log`，不含 `.git`）。
+- 修复提交：`1c79116dd8510e20555baecc6eacf93c88abc0fd`（https://github.com/Hanxd2026/qiankun-64gua/commit/1c79116dd8510e20555baecc6eacf93c88abc0fd）；本任务单在证据回填提交中同步该 SHA。
 - 未做：未改网站源码/生产数据；未创建任何产品内容；未改仓库可见性。
 
 ## 8. 测试证据
