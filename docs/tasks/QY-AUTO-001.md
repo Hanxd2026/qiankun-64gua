@@ -66,6 +66,12 @@ depends_on: QY-FRM-002
 
 见 `reports/10` §4–§10 与 `reports/10` 附录；命令、退出码、输出摘要、路径均在其中。
 
+### 8.1 已知缺口（2026-12-02 16:03）
+
+- **真实 `schedule` 运行未观察到**：12:48–16:03 期间 `event=schedule` 运行数为 0；`5a8d3cd…` 尚未被 schedule 识别。
+- 结论记 `UNKNOWN`（不是 PASS）；Phase B/C 继续冻结。
+- 证据：`reports/10` §6.3。
+
 ## 9. GPT 审查意见
 
 `UNKNOWN（尚未审查）`
