@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.1.5
+version: 1.1.6
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -264,19 +264,25 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 本次提交 SHA：`31c927d133002e6f1f358e1ca48b23ceae0b3adb`（本任务单回填提交为其后续提交）
 
 
-## 18. D2/D6/D8/D9 设计方案（2026-12-03）
+## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.1 定点补正）
 
-报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.0）。
+报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.1）。
 
-- D2：提议 `review_txn.auth_snapshot`（按 SHA 绑定、快照+当前双重校验）；作用域/有效期/撤销均标 `PROPOSED_PENDING_GPT_REVIEW`。
-- D6：提议 queue 增加 `reopened_from/reopened_from_review_id/reopen_at/reopen_reason`；补充 WITHDRAWN→PENDING、重复 reopen、审计失败 HOLD。
-- D8：补完整输入矩阵/优先级/回滚；last_seen≠last_processed、last_* 缺失、空+未知、额外字段、多 pending 等提案待批。
-- D9：提议固定 HEAD + GraphQL history（REST 备选）、1000 commits/10 pages、父缺失/分页中断/首次扫描上限 → GAP；DAG 获取与 Kahn 排序明确分开。
-- 四项仍 **OPEN（P1）**；本轮不修改 `reports/12`；0 执行/0 独立验证；v2 NOT APPROVED。
+按 GPT HOLD 意见补正：
+
+- D2：`approved_by` 仅记录、不构成认证；新增 `auth_record`（来源/完整性/SHA+review_id+binding_nonce 绑定）；明确 GPT verdict ≠ 用户写授权；修正“预先授权被误阻止”规则，区分预授权/事务中/过期/撤销。
+- D6：audit 先 append（带 `event_id`）再更新 queue；新增 A1–A6 崩溃矩阵、幂等重放、audit 缺/queue 缺的恢复；审计失败具体 `AUDIT_WRITE_FAILED`，不泛化 HOLD。
+- D8：明确 **T1 迁移**与 **T2 补扫**为两个独立事务；T1 失败 v1 不变/无 v2；T2 失败 v2 保留、`post_migration_scan_required=true`、anchor 不推进；严格拒绝大小写/空白/未知；额外字段 preserved `legacy_extra`，不得猜“疑似 pending”。
+- D9：修正 GraphQL `Commit.history` 只是线性历史、不是完整 DAG；改为固定 HEAD 下父边递归/队列遍历 + parents 分页 + 图完整性校验（节点去重/父边/边界/环/可达）；1000 commits/10 pages 仍为待审提案；DAG 获取与 Kahn 排序分离。
+
+测试规格：A5–A9、R7–R12、M15–M20/N10–N13、O11–O17，均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，**0 执行**。
+
+四项仍 **OPEN（P1）**；不修改 `reports/12`；0 独立验证；v2 NOT APPROVED。
 
 修改文件：`reports/16`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
-本次提交 SHA：`1c6b788bd176c8ec5a13d0df4073d4cc52cd9c5c`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
+
 
 > 签署：DSH-8138cdf7 · 2026-12-03
