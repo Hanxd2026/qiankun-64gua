@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.6
+version: 1.0.7
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -18,11 +18,12 @@ scope: DSH→GPT 交付的 commit 锚点登记
 |---|---|---|---|---|---|
 | QY-FRM-001 | 2026-12-01 | `0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9` | https://github.com/Hanxd2026/qiankun-64gua/commit/0c9570cac08551b94f9f8a8551bb2dc44f4fa5b9 | `reports/01`、`reports/02`、`reports/03b` | 待 GPT L2 |
 | QY-FRM-002 | 2026-12-02 | `1c79116dd8510e20555baecc6eacf93c88abc0fd` | https://github.com/Hanxd2026/qiankun-64gua/commit/1c79116dd8510e20555baecc6eacf93c88abc0fd | `reports/05`–`09`；`reports/manifests/` | 待 GPT L2（修复已提交） |
-| QY-AUTO-002 | 2026-12-02 | `3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3` | https://github.com/Hanxd2026/qiankun-64gua/commit/3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3 | 实质修订 `baccd4cb367d41bc93775cffcafb46e5eeeac15b`；`reports/12` v1.1.1；`docs/tasks/QY-AUTO-002.md` | **GPT L2 HOLD** |
-| QY-AUTO-002（L2 第二轮修订） | 2026-12-02 | `aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143` | https://github.com/Hanxd2026/qiankun-64gua/commit/aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143 | 实质修订 `48b09818a8cd5d9ef480835251f906944f4327bb`；历史基线 `3d20f0b…`；R1 `baccd4c…`；`reports/12` v1.1.2 | **GPT L2 HOLD（待复审）** |
-| QY-AUTO-002（L2 第二轮交付） | 2026-12-02 | `35de9f0718cdfbfe0ce09224f6427c55167f48d1` | https://github.com/Hanxd2026/qiankun-64gua/commit/35de9f0718cdfbfe0ce09224f6427c55167f48d1 | `reports/12` v1.1.2；`docs/tasks/QY-AUTO-002.md` v1.0.3；历史锚点 `aaea4da…`、`3d20f0b…`、`baccd4c…` | **GPT L2 HOLD（待复审）** |
-| QY-AUTO-002（L2 第三轮） | 2026-12-02 | `f7679776c1335d8d1033167187da5af34174f1eb` | https://github.com/Hanxd2026/qiankun-64gua/commit/f7679776c1335d8d1033167187da5af34174f1eb | 实质修订 `35de9f0718cdfbfe0ce09224f6427c55167f48d1`；`reports/12` v1.1.3；历史 `aaea4da…`、`3d20f0b…`、`baccd4c…` | **GPT L2 HOLD（待复审）** |
-| QY-AUTO-002（L2 第三轮交付） | 2026-12-02 | `e804ed1ca90bc738ad285ae99bbefb51720e756d` | https://github.com/Hanxd2026/qiankun-64gua/commit/e804ed1ca90bc738ad285ae99bbefb51720e756d | 实质修订 `35de9f0…`；`reports/12` v1.1.3；`docs/tasks/QY-AUTO-002.md` v1.0.4；历史 `f767977…`、`aaea4da…`、`3d20f0b…`、`baccd4c…` | **GPT L2 HOLD（待复审）** |
+| QY-AUTO-002 | 2026-12-02 | `3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3` | https://github.com/Hanxd2026/qiankun-64gua/commit/3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3 | 实质修订 `baccd4cb367d41bc93775cffcafb46e5eeeac15b`；`reports/12` v1.1.1；`docs/tasks/QY-AUTO-002.md` | **GPT L2 HOLD（历史）** |
+| QY-AUTO-002（第二轮修订） | 2026-12-02 | `aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143` | https://github.com/Hanxd2026/qiankun-64gua/commit/aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143 | 实质修订 `48b09818a8cd5d9ef480835251f906944f4327bb`；历史基线 `3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3`；R1 `baccd4cb367d41bc93775cffcafb46e5eeeac15b`；`reports/12` v1.1.2 | **GPT L2 HOLD（历史）** |
+| QY-AUTO-002（第二轮交付） | 2026-12-02 | `35de9f0718cdfbfe0ce09224f6427c55167f48d1` | https://github.com/Hanxd2026/qiankun-64gua/commit/35de9f0718cdfbfe0ce09224f6427c55167f48d1 | 第二轮实质修订（父 `aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143`）；`reports/12` v1.1.2；`docs/tasks/QY-AUTO-002.md` v1.0.3 | **GPT L2 HOLD（历史）** |
+| QY-AUTO-002（第三轮审查基线） | 2026-12-02 | `f7679776c1335d8d1033167187da5af34174f1eb` | https://github.com/Hanxd2026/qiankun-64gua/commit/f7679776c1335d8d1033167187da5af34174f1eb | 第二轮回填提交（父 `35de9f0718cdfbfe0ce09224f6427c55167f48d1`）；**不是第三轮实质修订**；`reports/12` v1.1.3 审查基线 | **GPT L2 HOLD（历史）** |
+| QY-AUTO-002（第三轮实质修订） | 2026-12-02 | `e804ed1ca90bc738ad285ae99bbefb51720e756d` | https://github.com/Hanxd2026/qiankun-64gua/commit/e804ed1ca90bc738ad285ae99bbefb51720e756d | 第三轮实质修订（父 `f7679776c1335d8d1033167187da5af34174f1eb`）；5 文档；`reports/12` v1.1.3；`docs/tasks/QY-AUTO-002.md` v1.0.4 | **GPT L2 HOLD（待复审）** |
+| QY-AUTO-002（第三轮交付锚点） | 2026-12-02 | `a86df1990308a97be0ef782f0c58e3e585471932` | https://github.com/Hanxd2026/qiankun-64gua/commit/a86df1990308a97be0ef782f0c58e3e585471932 | 第三轮回填 SHA（父 `e804ed1ca90bc738ad285ae99bbefb51720e756d`）；`docs/tasks/QY-AUTO-002.md`、`reports/REVIEW-ANCHORS.md` | **GPT L2 HOLD（待复审）** |
 
 ## 使用规则
 
@@ -37,10 +38,11 @@ scope: DSH→GPT 交付的 commit 锚点登记
 |---|---|---|---|
 | 1.0.0 | 2026-12-02 | 首版；登记 QY-FRM-001 锚点 `0c9570c…` | DSH-8138cdf7 |
 | 1.0.1 | 2026-12-02 | 登记 QY-FRM-002 修复提交 `1c79116…` | DSH-8138cdf7 |
-| 1.0.2 | 2026-12-02 | 登记 QY-AUTO-002（基线 3d20f0b，修订 baccd4c，GPT L2 HOLD） | DSH-8138cdf7 |
-| 1.0.3 | 2026-12-02 | 登记 QY-AUTO-002 最新交付 aaea4da / 实质修订 48b0981（保留历史） | DSH-8138cdf7 |
-| 1.0.4 | 2026-12-02 | 登记第二轮交付 35de9f0（reports/12 v1.1.2）；保留 aaea4da/3d20f0b/baccd4c | DSH-8138cdf7 |
-| 1.0.5 | 2026-12-02 | 登记第三轮最终交付 f767977（reports/12 v1.1.3）；保留 35de9f0 等历史 | DSH-8138cdf7 |
-| 1.0.6 | 2026-12-02 | 登记第三轮交付 e804ed1；保留 f767977 等历史 | DSH-8138cdf7 |
+| 1.0.2 | 2026-12-02 | 登记 QY-AUTO-002（基线 3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3，修订 baccd4cb367d41bc93775cffcafb46e5eeeac15b，GPT L2 HOLD） | DSH-8138cdf7 |
+| 1.0.3 | 2026-12-02 | 登记 QY-AUTO-002 最新交付 aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143 / 实质修订 48b09818a8cd5d9ef480835251f906944f4327bb（保留历史） | DSH-8138cdf7 |
+| 1.0.4 | 2026-12-02 | 登记第二轮交付 35de9f0718cdfbfe0ce09224f6427c55167f48d1（reports/12 v1.1.2）；保留 aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143/3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3/baccd4cb367d41bc93775cffcafb46e5eeeac15b | DSH-8138cdf7 |
+| 1.0.5 | 2026-12-02 | 登记第三轮最终交付 f7679776c1335d8d1033167187da5af34174f1eb（reports/12 v1.1.3）；保留 35de9f0718cdfbfe0ce09224f6427c55167f48d1 等历史 | DSH-8138cdf7 |
+| 1.0.6 | 2026-12-02 | 登记第三轮交付 e804ed1ca90bc738ad285ae99bbefb51720e756d；保留 f7679776c1335d8d1033167187da5af34174f1eb 等历史 | DSH-8138cdf7 |
+| 1.0.7 | 2026-12-03 | C2 锚点角色修正：f7679776c1335d8d1033167187da5af34174f1eb=第三轮审查基线、e804ed1ca90bc738ad285ae99bbefb51720e756d=第三轮实质修订、a86df1990308a97be0ef782f0c58e3e585471932=第三轮交付锚点；历史保留 | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02

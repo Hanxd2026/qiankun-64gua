@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.0.4
+version: 1.0.5
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -125,7 +125,7 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 | F-02.6 | `deferred_at_source` 未入 Schema | §2.1 定义枚举；§3.6 来源说明 |
 | F-03.6 | 父索引不能作兄弟排序键 | §2.5.4 改 Kahn + 全序键 `(committer_unix, sha)`；first-parent 非需求；重写 O2/O3 |
 
-锚点：最终交付 `f767977…`；实质修订 `35de9f0…`；历史 `aaea4da…`、`3d20f0b…`、`baccd4c…` 保留。
+锚点关系（完整 SHA）：第三轮审查基线 `f7679776c1335d8d1033167187da5af34174f1eb`（第二轮回填提交，父 `35de9f0718cdfbfe0ce09224f6427c55167f48d1`）；第三轮实质修订 `e804ed1ca90bc738ad285ae99bbefb51720e756d`（父 `f767977…`）；第三轮交付锚点 `a86df1990308a97be0ef782f0c58e3e585471932`（父 `e804ed1…`，回填 SHA）；历史 `aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143`、`3d20f0b3e2bb67f5fc7a349b79bda7619174a1d3`、`baccd4cb367d41bc93775cffcafb46e5eeeac15b` 保留。
 任务状态 `REVIEW_PENDING`；仍不改脚本/workflow/state。
 
 ## 9. GPT 审查意见
@@ -143,16 +143,43 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 
 > 签署：DSH-8138cdf7 · 2026-12-02
 
-## 12. 本次实际修改文件（GPT L2 第三轮修订）
+## 12. 本次实际修改文件（第三轮后 C1/C2 文档一致性修正）
 
 | 文件 | 说明 |
 |---|---|
-| `reports/12_漏审风险与状态模型_2026-12-02.md` | v1.1.2 → v1.1.3：§2.4.11–2.4.13（C7 SHA 来源/认证闸门/Schema+WITHDRAWN）、§2.4.9 分阶段原子写、§2.5.4 Kahn 排序、§3.2/§3.6 迁移规则、§4.7–4.9、§10 第三轮对照 |
-| `docs/tasks/QY-AUTO-002.md` | v1.0.4：记录第三轮 HOLD 与逐项回应 |
-| `reports/REVIEW-ANCHORS.md` | v1.0.5：新增最终交付 `f767977…`（实质修订 `35de9f0…`），保留历史锚点 |
-| `reports/README.md` | 报告 12 索引更新为 v1.1.3 |
-| `docs/08_CURRENT_STATUS.md` | v1.0.13：第二轮锚点更新为 `f767977…` |
+| `reports/12_漏审风险与状态模型_2026-12-02.md` | v1.1.3 → v1.1.4：C1 统一 `reviewed.items[].status`、报告完整性改 `REPORT_*`、§11 一致性检查 |
+| `docs/tasks/QY-AUTO-002.md` | v1.0.5：本 §8.6/§13 记录 C2 锚点核验与修正 |
+| `reports/REVIEW-ANCHORS.md` | v1.0.7：修正第三轮角色（f767977 基线 / e804ed1 实质 / a86df19 交付锚点），历史保留 |
+| `reports/README.md` | 报告 12 索引更新为 v1.1.4 |
+| `docs/08_CURRENT_STATUS.md` | v1.0.14：第三轮锚点关系修正 |
 
 **未修改**：`scripts/github_monitor.py`、`.github/workflows/repository-monitor.yml`、`reports/automation/monitor_state.json`；未改 cron、未迁移、未启用 Phase B/C。
 
-本次提交 SHA：`e804ed1ca90bc738ad285ae99bbefb51720e756d`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
+
+## 13. C1/C2 文档一致性修正（2026-12-03）
+
+### 13.1 C1 字段一致性
+
+- 全文检索 `disputed`/`DISPUTED`/`COMPLETE`/`WITHDRAWN`；旧字段 `disputed=true/false` 已统一为 `reviewed.items[].status=DISPUTED/COMPLETE`（正文无字段用法，仅检查表引用旧名）。
+- 报告完整性枚举 `COMPLETE/INCOMPLETE/CONFLICT/MISSING` 改为 `REPORT_OK/REPORT_INCOMPLETE/REPORT_CONFLICT/REPORT_MISSING`，与 `reviewed.status` 分离。
+- 明确 `verdict`（PASS/HOLD/FAIL/UNKNOWN）与 `status`（COMPLETE/DISPUTED/WITHDRAWN）正交；`WITHDRAWN` 是 status 不是 verdict。
+- 恢复前置、状态转换、负向测试同步；`reports/12` §11 有检查表。
+
+### 13.2 C2 锚点核验表
+
+| 完整 SHA | 角色 | 父提交 | 实际变更文件 | 登记位置 |
+|---|---|---|---|---|
+| `35de9f0718cdfbfe0ce09224f6427c55167f48d1` | 第二轮实质修订 | `aaea4da9ce7cb687d8a41ba2c5b68a8ed6f3b143` | 5 文档（含 `reports/12` v1.1.2） | `REVIEW-ANCHORS` 第二轮交付行 |
+| `f7679776c1335d8d1033167187da5af34174f1eb` | 第二轮交付回填；第三轮**审查基线**（非实质修订） | `35de9f0718cdfbfe0ce09224f6427c55167f48d1` | `docs/tasks/QY-AUTO-002.md`、`reports/REVIEW-ANCHORS.md` | `REVIEW-ANCHORS` 第三轮基线程；`08` 行 |
+| `e804ed1ca90bc738ad285ae99bbefb51720e756d` | 第三轮**实质修订** | `f7679776c1335d8d1033167187da5af34174f1eb` | 5 文档（`reports/12` v1.1.3 等） | `REVIEW-ANCHORS` 第三轮实质修订行 |
+| `a86df1990308a97be0ef782f0c58e3e585471932` | 第三轮**交付锚点（回填 SHA）** | `e804ed1ca90bc738ad285ae99bbefb51720e756d` | `docs/tasks/QY-AUTO-002.md`、`reports/REVIEW-ANCHORS.md` | `REVIEW-ANCHORS` 第三轮交付锚点行；`08` 行 |
+
+- 以上父子关系已用 `git show -s --format=%P` 核实；`65…` 等短 SHA 已替换为完整 40 位。
+- 历史锚点全部保留，不删除。
+
+### 13.3 未解决事项
+
+- 状态模型 v2 实施：**NOT APPROVED（OPEN）**。
+- schedule：**UNKNOWN（OPEN）**。
+- 本轮文档修正不代表 GPT PASS。

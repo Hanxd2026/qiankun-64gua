@@ -1,7 +1,7 @@
 ---
 doc_id: QY-DOC-08
 title: 当前项目状态与待办
-version: 1.0.13
+version: 1.0.14
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -45,7 +45,7 @@ scope: 状态快照、未决决策、风险、待办
 | GPT 修复令 QY-FRM-002 | REVIEW_PENDING（待 GPT 复审） | `docs/gpt/CMD-2026-12-02-002.md`；任务单 `docs/tasks/QY-FRM-002.md`；证据 `reports/05`–`09` |
 | GPT 自动化令 QY-AUTO-001 | REVIEW_PENDING（Phase A 已交付） | `docs/gpt/CMD-2026-12-02-003.md`；任务单 `docs/tasks/QY-AUTO-001.md`；证据 `reports/10` |
 | GPT 可靠性补强令 QY-AUTO-002 | REVIEW_PENDING（第一阶段：调查/设计） | `docs/gpt/CMD-2026-12-02-004.md`；任务单 `docs/tasks/QY-AUTO-002.md`；证据 `reports/11`–`13` |
-| GPT L2 审查 QY-AUTO-002 | **HOLD**（三轮；F-AUTO002-01/02/03，均 P1） | 第三轮锚点 `f767977…`；`reports/12` v1.1.3 已补 C7 SHA 来源/认证闸门/Schema/原子写阶段/Kahn 排序；v2 代码实施 NOT APPROVED |
+| GPT L2 审查 QY-AUTO-002 | **HOLD**（三轮；F-AUTO002-01/02/03，均 P1） | 第三轮实质修订 `e804ed1ca90bc738ad285ae99bbefb51720e756d`；第三轮交付锚点 `a86df1990308a97be0ef782f0c58e3e585471932`；审查基线 `f7679776c1335d8d1033167187da5af34174f1eb`（第二轮回填）；`reports/12` v1.1.4；v2 代码实施 NOT APPROVED |
 
 ## 3. 环境事实（2026-11-30 审计）
 
@@ -135,5 +135,6 @@ scope: 状态快照、未决决策、风险、待办
 | 1.0.11 | 2026-12-02 | 登记 QY-AUTO-002 GPT L2 HOLD；补 F-01/02/03 的设计回应 | DSH-8138cdf7 |
 | 1.0.12 | 2026-12-02 | QY-AUTO-002 第二轮 L2 HOLD：补 F-01/02/03 第二轮要求，锚点 aaea4da | DSH-8138cdf7 |
 | 1.0.13 | 2026-12-02 | QY-AUTO-002 第三轮 L2 HOLD：F-01.6–01.9/F-02.5–02.6/F-03.6 文档修订 | DSH-8138cdf7 |
+| 1.0.14 | 2026-12-03 | C1/C2 一致性修正：统一 reviewed.status；修正第三轮锚点角色（f767977/e804ed1/a86df19） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30
