@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.13
+version: 1.0.14
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -30,6 +30,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-AUTO-002（报告14 锚点/C3 补正） | 2026-12-03 | `4863d9524ad684156ee4ac482a955db694fe7ba5` | https://github.com/Hanxd2026/qiankun-64gua/commit/4863d9524ad684156ee4ac482a955db694fe7ba5 | `reports/14` v1.0.2（锚点三分、C3 措辞）；`docs/tasks/QY-AUTO-002.md` v1.0.8 | **OPEN（P1，未关闭）** |
 | QY-AUTO-002（报告14 v1.0.2 回填） | 2026-12-03 | `63d45cff16300f135f40670f35fe1e19ae845f89` | https://github.com/Hanxd2026/qiankun-64gua/commit/63d45cff16300f135f40670f35fe1e19ae845f89 | 报告 v1.0.2 后续锚点回填提交（父 `4863d9524ad684156ee4ac482a955db694fe7ba5`）；`docs/tasks/QY-AUTO-002.md` v1.0.8 | **OPEN（P1，未关闭）** |
 | QY-AUTO-002（reports/12 P0-1/2/3） | 2026-12-03 | `4c587ea256b3f944a52d69eb6957e3a07843423d` | https://github.com/Hanxd2026/qiankun-64gua/commit/4c587ea256b3f944a52d69eb6957e3a07843423d | 报告12 v1.1.5（认证闸门/拓扑排序/迁移矛盾输入）；`docs/tasks/QY-AUTO-002.md` v1.1.0 | **P0 文档修订完成；其他 OPEN（P1）** |
+| QY-AUTO-002（reports/12 C7 测试补正） | 2026-12-03 | `50f61dbf63c57403d68e6eca1478f6c3065d000a` | https://github.com/Hanxd2026/qiankun-64gua/commit/50f61dbf63c57403d68e6eca1478f6c3065d000a | 报告12 v1.1.6（§2.4.5 C7 认证前置）；`docs/tasks/QY-AUTO-002.md` v1.1.1 | **P0-1 C7 补正完成；其他 OPEN（P1）** |
 
 ## 使用规则
 
@@ -56,5 +57,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.11 | 2026-12-03 | 登记报告14 锚点/C3 补正交付 4863d95；三项 Finding 仍 OPEN | DSH-8138cdf7 |
 | 1.0.12 | 2026-12-03 | 登记报告14 v1.0.2 后续锚点回填 63d45cf；三项 Finding 仍 OPEN | DSH-8138cdf7 |
 | 1.0.13 | 2026-12-03 | 登记 reports/12 v1.1.5 P0-1/2/3 修订 4c587ea | DSH-8138cdf7 |
+| 1.0.14 | 2026-12-03 | 登记 reports/12 v1.1.6 C7 测试认证补正 50f61db | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
