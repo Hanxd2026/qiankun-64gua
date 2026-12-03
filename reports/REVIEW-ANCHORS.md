@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.22
+version: 1.0.23
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -44,6 +44,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-AUTO-002（报告16 v1.0.3 补正） | 2026-12-03 | `8d8efdca0a8647cd716cb37e568ddb8acd77a337` | https://github.com/Hanxd2026/qiankun-64gua/commit/8d8efdca0a8647cd716cb37e568ddb8acd77a337 | 报告16 v1.0.3（txn/nonce、reopen 并发、T2 唯一状态、anchor=head 空增量）；任务单 v1.1.8 | **方案待审；四项仍 OPEN（P1）** |
 | QY-AUTO-002（报告16 v1.0.3 回填） | 2026-12-03 | `f65e888ee23708e660f5d232bceffcd199a0e5a8` | https://github.com/Hanxd2026/qiankun-64gua/commit/f65e888ee23708e660f5d232bceffcd199a0e5a8 | 报告16 v1.0.3 的后续锚点回填；任务单 v1.1.8 | **方案待审；四项仍 OPEN（P1）** |
 | QY-AUTO-002（报告16 v1.0.4 补正） | 2026-12-03 | `01cd00df6881cad6c78fbc637db7cbebc9e3f05b` | https://github.com/Hanxd2026/qiankun-64gua/commit/01cd00df6881cad6c78fbc637db7cbebc9e3f05b | 报告16 v1.0.4（C1–C5：D8 字段规则、D9 图遍历、D2 snapshot、D6 生命周期、状态范围）；任务单 v1.1.9 | **方案待审；四项仍 OPEN（P1）** |
+| QY-AUTO-002（报告16 v1.0.5 补正） | 2026-12-03 | `a1af35a4bf676dc2c5a04f7a9c1c7c438ddb5234` | https://github.com/Hanxd2026/qiankun-64gua/commit/a1af35a4bf676dc2c5a04f7a9c1c7c438ddb5234 | 报告16 v1.0.5（C6 D9 HTTP 语义、C7 四阶段、C8 D6 恢复）；任务单 v1.2.0 | **方案待审；四项仍 OPEN（P1）** |
 
 ## 使用规则
 
@@ -79,5 +80,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.20 | 2026-12-03 | 登记报告16 v1.0.2 补正 8638bc9 | DSH-8138cdf7 |
 | 1.0.21 | 2026-12-03 | 登记报告16 v1.0.3 补正 8d8efdc | DSH-8138cdf7 |
 | 1.0.22 | 2026-12-03 | 登记 v1.0.3 回填 f65e888 与 v1.0.4 补正 01cd00d | DSH-8138cdf7 |
+| 1.0.23 | 2026-12-03 | 登记报告16 v1.0.5 补正 a1af35a | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
