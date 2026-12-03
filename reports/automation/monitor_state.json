@@ -1,113 +1,35 @@
 {
   "branch": "main",
   "gpt_trigger": "NOT_IMPLEMENTED",
-  "last_check_at": "2026-12-02T12:49:01.981162+08:00",
+  "last_check_at": "2026-12-03T12:31:15.517616+08:00",
   "last_commit": {
-    "committed_at": "2026-12-02T04:40:56Z",
+    "committed_at": "2026-12-03T04:19:57Z",
     "files": [
-      {
-        "additions": 61,
-        "deletions": 0,
-        "filename": ".github/workflows/repository-monitor.yml",
-        "status": "added"
-      },
-      {
-        "additions": 3,
-        "deletions": 0,
-        "filename": ".gitignore",
-        "status": "added"
-      },
-      {
-        "additions": 3,
-        "deletions": 2,
-        "filename": "README.md",
-        "status": "modified"
-      },
       {
         "additions": 1,
         "deletions": 1,
-        "filename": "VERSION",
+        "filename": "docs/tasks/QY-AUTO-002.md",
         "status": "modified"
       },
       {
         "additions": 4,
-        "deletions": 2,
-        "filename": "docs/08_CURRENT_STATUS.md",
-        "status": "modified"
-      },
-      {
-        "additions": 162,
-        "deletions": 0,
-        "filename": "docs/gpt/CMD-2026-12-02-003.md",
-        "status": "added"
-      },
-      {
-        "additions": 3,
         "deletions": 1,
-        "filename": "docs/gpt/REGISTRY.md",
+        "filename": "reports/REVIEW-ANCHORS.md",
         "status": "modified"
-      },
-      {
-        "additions": 82,
-        "deletions": 0,
-        "filename": "docs/tasks/QY-AUTO-001.md",
-        "status": "added"
-      },
-      {
-        "additions": 3,
-        "deletions": 1,
-        "filename": "docs/tasks/REGISTRY.md",
-        "status": "modified"
-      },
-      {
-        "additions": 207,
-        "deletions": 0,
-        "filename": "reports/10_自动化监控PhaseA_2026-12-02.md",
-        "status": "added"
-      },
-      {
-        "additions": 4,
-        "deletions": 1,
-        "filename": "reports/README.md",
-        "status": "modified"
-      },
-      {
-        "additions": 35,
-        "deletions": 0,
-        "filename": "reports/automation/README.md",
-        "status": "added"
-      },
-      {
-        "additions": 13,
-        "deletions": 0,
-        "filename": "reports/automation/monitor_state.json",
-        "status": "added"
-      },
-      {
-        "additions": 369,
-        "deletions": 0,
-        "filename": "scripts/github_monitor.py",
-        "status": "added"
-      },
-      {
-        "additions": 155,
-        "deletions": 0,
-        "filename": "tests/test_monitor.py",
-        "status": "added"
       }
     ],
     "files_truncated": false,
-    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/0e5fcb03b9a54dccd7f6aea960584183e34f9032",
-    "message": "feat(QY-AUTO-001): Phase A GitHub Actions 只读监控、状态登记与测试",
+    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3",
+    "message": "docs(QY-AUTO-002): 回填设计方案 SHA 与锚点",
     "parent_shas": [
-      "3082a34acd0d5c820b64198e7b1d20fedce8a2cf"
+      "1c6b788bd176c8ec5a13d0df4073d4cc52cd9c5c"
     ],
-    "sha": "0e5fcb03b9a54dccd7f6aea960584183e34f9032"
+    "sha": "1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3"
   },
-  "last_processed_sha": "0e5fcb03b9a54dccd7f6aea960584183e34f9032",
+  "last_processed_sha": "1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3",
   "last_result": "NEW_COMMIT",
-  "last_seen_sha": "0e5fcb03b9a54dccd7f6aea960584183e34f9032",
-  "pending_review_sha": "0e5fcb03b9a54dccd7f6aea960584183e34f9032",
+  "last_seen_sha": "1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3",
+  "pending_review_sha": "1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3",
   "pending_review_status": "GPT_REVIEW_PENDING",
   "repo": "Hanxd2026/qiankun-64gua",
   "schema_version": 1
