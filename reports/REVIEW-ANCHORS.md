@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.18
+version: 1.0.19
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -39,6 +39,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-AUTO-002（D2/D6/D8/D9 待审材料） | 2026-12-03 | `31c927d133002e6f1f358e1ca48b23ceae0b3adb` | https://github.com/Hanxd2026/qiankun-64gua/commit/31c927d133002e6f1f358e1ca48b23ceae0b3adb | `reports/15_D2D6D8D9待审材料_2026-12-03.md`；任务单 v1.1.4 | **D2/D6/D8/D9 均 OPEN（P1）** |
 | QY-AUTO-002（D2/D6/D8/D9 材料回填） | 2026-12-03 | `ca979edcaa1ec3e97e14ee2118d37841f1323e02` | https://github.com/Hanxd2026/qiankun-64gua/commit/ca979edcaa1ec3e97e14ee2118d37841f1323e02 | 报告15 `31c927d…` 的后续锚点回填；任务单 v1.1.4 | **D2/D6/D8/D9 均 OPEN（P1）** |
 | QY-AUTO-002（D2/D6/D8/D9 设计方案） | 2026-12-03 | `1c6b788bd176c8ec5a13d0df4073d4cc52cd9c5c` | https://github.com/Hanxd2026/qiankun-64gua/commit/1c6b788bd176c8ec5a13d0df4073d4cc52cd9c5c | `reports/16_D2D6D8D9设计方案_2026-12-03.md`；任务单 v1.1.5 | **方案待审；四项仍 OPEN（P1）** |
+| QY-AUTO-002（报告16 v1.0.1 补正） | 2026-12-03 | `261fc9953ff8f9fb7de6ceb89f0d3f9435bc4168` | https://github.com/Hanxd2026/qiankun-64gua/commit/261fc9953ff8f9fb7de6ceb89f0d3f9435bc4168 | 报告16 v1.0.1（GPT HOLD 定点补正）；任务单 v1.1.6 | **方案待审；四项仍 OPEN（P1）** |
 
 ## 使用规则
 
@@ -70,5 +71,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.16 | 2026-12-03 | 登记数据契约回填 11ba417 与迁移排序键补正 c8eecf1 | DSH-8138cdf7 |
 | 1.0.17 | 2026-12-03 | 登记迁移键回填 e78e73b 与 D2/D6/D8/D9 待审材料 31c927d | DSH-8138cdf7 |
 | 1.0.18 | 2026-12-03 | 登记材料回填 ca979ed 与设计方案 1c6b788 | DSH-8138cdf7 |
+| 1.0.19 | 2026-12-03 | 登记报告16 v1.0.1 补正 261fc99 | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
