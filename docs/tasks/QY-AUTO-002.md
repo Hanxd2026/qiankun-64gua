@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.2.0
+version: 1.2.1
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -264,24 +264,24 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 本次提交 SHA：`31c927d133002e6f1f358e1ca48b23ceae0b3adb`（本任务单回填提交为其后续提交）
 
 
-## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.5 定点补正）
+## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.6 定点补正）
 
-报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.5）。
+报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.6）。
 
-按 GPT 第二轮 HOLD 补正：
+按 GPT 第三轮 HOLD 补正：
 
-- **C6 D9 HTTP 语义**：403 → `PERMISSION_DENIED`，不得判父不存在；404 → `FETCH_NOT_FOUND`，无法排除权限/访问 → HOLD；仅确认真实缺失且非访问控制才 `PARENT_MISSING`；403/未判明 404 不得构造 DAG；O22–O24 覆盖。
-- **C7 D9 四阶段一致**：明确 `discovered → frontier → fetched → processed → completed`；取元数据仅到 fetched；父边全部登记后才 processed；所有父 processed 或 anchor 边界才 completed；全图完成条件；新增状态转移表、O26–O28。
-- **C8 D6 PREPARED 恢复**：重启先按 request_id 查 audit；唯一匹配则不重复 append，恢复 AUDITED 并幂等应用 queue；无成功事件才同 ID 重试；重复/冲突/读取失败 → `RECOVERY_HOLD`；保留原 ID；R26–R32。
+- **C9 D9 completed 传播**：明确 processed 不代表祖先闭合；completed 需全部父 completed 或 anchor 边界；新增反向依赖索引/pending/worklist 传播算法；merge 全部父完成才可完成；终止条件不满足 → GAP，不排序/不写 queue；O29–O33。
+- **C10 D9 404 证据标准**：404 本身不能证明不存在；必须核验仓库可见性、请求身份、权限、已知有效 commit 可读性、API 语义；任一不确定 → HOLD；force-push/history 缺失/单次 404 不得单独判缺失；保留 `not_found_evidence`；O34–O37，O23/O24 同步。
+- **C11 D6 PREPARED 恢复**：必须先完整读取并验证 audit；唯一匹配 → 不重复 append、恢复 AUDITED、幂等 queue；完整读取且确认无匹配事件才允许同 ID 重试；读取失败/损坏/截断/重复/冲突 → RECOVERY_HOLD；保留原 ID；R26/R33 及 R27–R32 同步。
 
-测试：A5–A21、R7–R32、M15–M26/N10–N14、O11–O28；均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，0 执行。
+测试：A5–A21、R7–R33、M15–M26/N10–N14、O11–O37；均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，0 执行。
 
 四项仍 **OPEN（P1）**；不修改 `reports/12`；0 独立验证；v2 NOT APPROVED；auth_gate 仍 NOT_IMPLEMENTED。
 
 修改文件：`reports/16`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
-本次提交 SHA：`a1af35a4bf676dc2c5a04f7a9c1c7c438ddb5234`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
 
 
 > 签署：DSH-8138cdf7 · 2026-12-03
