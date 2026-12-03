@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.9
+version: 1.0.10
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -26,6 +26,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-AUTO-002（第三轮交付锚点） | 2026-12-02 | `a86df1990308a97be0ef782f0c58e3e585471932` | https://github.com/Hanxd2026/qiankun-64gua/commit/a86df1990308a97be0ef782f0c58e3e585471932 | 第三轮回填 SHA（父 `e804ed1ca90bc738ad285ae99bbefb51720e756d`）；`docs/tasks/QY-AUTO-002.md`、`reports/REVIEW-ANCHORS.md` | **GPT L2 HOLD（待复审）** |
 | QY-AUTO-002（C1/C2 修正） | 2026-12-03 | `dbb262b7a65eb106c7b2b1221dd23e1cfecb3807` | https://github.com/Hanxd2026/qiankun-64gua/commit/dbb262b7a65eb106c7b2b1221dd23e1cfecb3807 | `reports/12` v1.1.4（C1 字段一致性）；`docs/tasks/QY-AUTO-002.md` v1.0.5（C2 锚点角色核验） | **GPT L2 HOLD（待复审）** |
 | QY-AUTO-002（P1 证据闭环盘点） | 2026-12-03 | `61cb82962749f33d825f2b69742998e1cc770040` | https://github.com/Hanxd2026/qiankun-64gua/commit/61cb82962749f33d825f2b69742998e1cc770040 | `reports/14_三项P1_Finding证据闭环盘点_2026-12-03.md`；`reports/12` v1.1.4；`docs/tasks/QY-AUTO-002.md` v1.0.6 | **OPEN（P1，未关闭）** |
+| QY-AUTO-002（报告14 定点修正） | 2026-12-03 | `7063a4c1fb33b146e79fcce115a62bc45dc6a9b7` | https://github.com/Hanxd2026/qiankun-64gua/commit/7063a4c1fb33b146e79fcce115a62bc45dc6a9b7 | `reports/14` v1.0.1（C1–C6 修正）；`docs/tasks/QY-AUTO-002.md` v1.0.7 | **OPEN（P1，未关闭）** |
 
 ## 使用规则
 
@@ -48,5 +49,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.7 | 2026-12-03 | C2 锚点角色修正：f7679776c1335d8d1033167187da5af34174f1eb=第三轮审查基线、e804ed1ca90bc738ad285ae99bbefb51720e756d=第三轮实质修订、a86df1990308a97be0ef782f0c58e3e585471932=第三轮交付锚点；历史保留 | DSH-8138cdf7 |
 | 1.0.8 | 2026-12-03 | 登记 C1/C2 修正交付 dbb262b；保留全部历史 | DSH-8138cdf7 |
 | 1.0.9 | 2026-12-03 | 登记 P1 证据闭环盘点交付 61cb829；三项 Finding 均 OPEN | DSH-8138cdf7 |
+| 1.0.10 | 2026-12-03 | 登记报告14 C1–C6 修正交付 7063a4c；三项 Finding 仍 OPEN | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
