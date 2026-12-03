@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.29
+version: 1.0.30
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -51,6 +51,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-AUTO-002（报告16 v1.0.8 补正） | 2026-12-03 | `35b8ecfd214f41ff5fbc236fd565a21b901adb1d` | https://github.com/Hanxd2026/qiankun-64gua/commit/35b8ecfd214f41ff5fbc236fd565a21b901adb1d | 报告16 v1.0.8（C14 completed 唯一生成、C15 v1.0.7 交付锚点登记）；任务单 v1.2.3 | **方案待审；四项仍 OPEN（P1）** |
 | QY-AUTO-002（报告16 v1.0.8 交付锚点） | 2026-12-03 | `a5058c8cdcdf8e5ba4f365ad2b970764c674ac47` | https://github.com/Hanxd2026/qiankun-64gua/commit/a5058c8cdcdf8e5ba4f365ad2b970764c674ac47 | **v1.0.8 后续锚点回填提交；父提交 `35b8ecfd214f41ff5fbc236fd565a21b901adb1d`**；实质修订与交付锚点分开登记 | **方案待审；四项仍 OPEN（P1）** |
 | QY-PROD-GATE-001（产品制作启动条件核验） | 2026-12-03 | `adcdd076274bf9be9778cc0128d8b447de599d44` | https://github.com/Hanxd2026/qiankun-64gua/commit/adcdd076274bf9be9778cc0128d8b447de599d44 | `reports/产品制作启动条件核验报告_2026-12-03.md` v1.0.0（只读核验，非开工批准） | **QY-TEAM-001 UNKNOWN；数据/C-01/仓库审批 BLOCKED；不构成产品启动批准** |
+| QY-PROD-GATE-001（产品制作启动条件核验 v1.0.1） | 2026-12-03 | `f8e42912fa2ad02e3fe44e5b09f8680f134e2078` | https://github.com/Hanxd2026/qiankun-64gua/commit/f8e42912fa2ad02e3fe44e5b09f8680f134e2078 | `reports/产品制作启动条件核验报告_2026-12-03.md` v1.0.1；原始六项P1追溯+64卦差异机器输出；父提交 `1eab395ae527418493f35a3705ae8c0bc26b3c95` | **六项P1均 OPEN；QY-TEAM-001 未 PASS；不构成启动批准** |
 
 ## 使用规则
 
@@ -93,5 +94,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.27 | 2026-12-03 | 登记报告16 v1.0.8 补正 35b8ecf | DSH-8138cdf7 |
 | 1.0.28 | 2026-12-03 | 登记 v1.0.8 交付锚点 a5058c8（父 35b8ecf） | DSH-8138cdf7 |
 | 1.0.29 | 2026-12-03 | 登记产品制作启动条件核验报告 adcdd07 | DSH-8138cdf7 |
+| 1.0.30 | 2026-12-03 | 登记产品核验报告 v1.0.1 补正 f8e4291（父 1eab395） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
