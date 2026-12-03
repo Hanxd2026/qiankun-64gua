@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.27
+version: 1.0.28
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -49,6 +49,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-AUTO-002（报告16 v1.0.7 补正） | 2026-12-03 | `3f7a1c097cfb48819105f64d3bbeb1d5e6322434` | https://github.com/Hanxd2026/qiankun-64gua/commit/3f7a1c097cfb48819105f64d3bbeb1d5e6322434 | 报告16 v1.0.7（C12 completed 条件统一/传播去重、C13 404 一律 HOLD）；任务单 v1.2.2 | **方案待审；四项仍 OPEN（P1）** |
 | QY-AUTO-002（报告16 v1.0.7 交付锚点） | 2026-12-03 | `a0c1d9b9519ca42e69d8e54945e4675146e622e7` | https://github.com/Hanxd2026/qiankun-64gua/commit/a0c1d9b9519ca42e69d8e54945e4675146e622e7 | **v1.0.7 后续锚点回填提交；父提交 `3f7a1c097cfb48819105f64d3bbeb1d5e6322434`**；实质修订与交付锚点分开登记 | **方案待审；四项仍 OPEN（P1）** |
 | QY-AUTO-002（报告16 v1.0.8 补正） | 2026-12-03 | `35b8ecfd214f41ff5fbc236fd565a21b901adb1d` | https://github.com/Hanxd2026/qiankun-64gua/commit/35b8ecfd214f41ff5fbc236fd565a21b901adb1d | 报告16 v1.0.8（C14 completed 唯一生成、C15 v1.0.7 交付锚点登记）；任务单 v1.2.3 | **方案待审；四项仍 OPEN（P1）** |
+| QY-AUTO-002（报告16 v1.0.8 交付锚点） | 2026-12-03 | `a5058c8cdcdf8e5ba4f365ad2b970764c674ac47` | https://github.com/Hanxd2026/qiankun-64gua/commit/a5058c8cdcdf8e5ba4f365ad2b970764c674ac47 | **v1.0.8 后续锚点回填提交；父提交 `35b8ecfd214f41ff5fbc236fd565a21b901adb1d`**；实质修订与交付锚点分开登记 | **方案待审；四项仍 OPEN（P1）** |
 
 ## 使用规则
 
@@ -89,5 +90,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.25 | 2026-12-03 | 登记报告16 v1.0.7 补正 3f7a1c0 | DSH-8138cdf7 |
 | 1.0.26 | 2026-12-03 | 登记 v1.0.7 交付锚点 a0c1d9b（父 3f7a1c0） | DSH-8138cdf7 |
 | 1.0.27 | 2026-12-03 | 登记报告16 v1.0.8 补正 35b8ecf | DSH-8138cdf7 |
+| 1.0.28 | 2026-12-03 | 登记 v1.0.8 交付锚点 a5058c8（父 35b8ecf） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
