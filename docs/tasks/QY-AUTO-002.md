@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.1.4
+version: 1.1.5
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -262,5 +262,21 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
 本次提交 SHA：`31c927d133002e6f1f358e1ca48b23ceae0b3adb`（本任务单回填提交为其后续提交）
+
+
+## 18. D2/D6/D8/D9 设计方案（2026-12-03）
+
+报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.0）。
+
+- D2：提议 `review_txn.auth_snapshot`（按 SHA 绑定、快照+当前双重校验）；作用域/有效期/撤销均标 `PROPOSED_PENDING_GPT_REVIEW`。
+- D6：提议 queue 增加 `reopened_from/reopened_from_review_id/reopen_at/reopen_reason`；补充 WITHDRAWN→PENDING、重复 reopen、审计失败 HOLD。
+- D8：补完整输入矩阵/优先级/回滚；last_seen≠last_processed、last_* 缺失、空+未知、额外字段、多 pending 等提案待批。
+- D9：提议固定 HEAD + GraphQL history（REST 备选）、1000 commits/10 pages、父缺失/分页中断/首次扫描上限 → GAP；DAG 获取与 Kahn 排序明确分开。
+- 四项仍 **OPEN（P1）**；本轮不修改 `reports/12`；0 执行/0 独立验证；v2 NOT APPROVED。
+
+修改文件：`reports/16`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
+未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
+
+本次提交 SHA：`待回填`
 
 > 签署：DSH-8138cdf7 · 2026-12-03
