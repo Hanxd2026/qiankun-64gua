@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.0.9
+version: 1.1.0
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -43,7 +43,7 @@ depends_on: QY-AUTO-001
 | 路径 | 内容 |
 |---|---|
 | `reports/11_schedule根因调查_2026-12-02.md` | 任务 A：证据、根因分类、cron 建议 |
-| `reports/12_漏审风险与状态模型_2026-12-02.md` | 任务 B：现状风险、新状态模型、测试设计、拟改文件（**v1.1.3，按 GPT L2 三轮 Finding 修订**） |
+| `reports/12_漏审风险与状态模型_2026-12-02.md` | 任务 B：现状风险、新状态模型、测试设计、拟改文件（**v1.1.5，含 P0-1/2/3 设计修订**） |
 | `reports/13_报告10修订方案_2026-12-02.md` | 任务 C：报告 10 修订清单与结果 |
 | `reports/10_自动化监控PhaseA_2026-12-02.md` | 按任务 C 修订（仅文档） |
 
@@ -197,5 +197,23 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 - 报告 v1.0.2 定点补正提交：`4863d9524ad684156ee4ac482a955db694fe7ba5`
 - 报告 v1.0.2 后续锚点回填提交：`63d45cff16300f135f40670f35fe1e19ae845f89`
 - 本次头部补记提交：`14210ff1f01d693adff4eb0f9d0399fd84976737`
+
+
+## 15. P0 三项设计修订（2026-12-03）
+
+依据报告 14 v1.0.2 盘点，本轮只修订 `reports/12` 设计文本与测试规格：
+
+| P0 | 结论 | 修订位置 |
+|---|---|---|
+| P0-1 统一认证闸门 | **文档修订完成** | §2.4.2 COMMIT、§2.4.4 C1/C5/总结句、§2.4.8 两条 COMMIT、§2.4.11 C7 保持、§2.4.12 统一闸门+待决项 |
+| P0-2 统一队列排序 | **文档修订完成** | §2.2、§2.5.3 Q1、§2.5.4 第 7/10 条、O2/O3 规格 |
+| P0-3 迁移矛盾输入 | **文档修订完成** | §3.2 判定优先级+非空+NONE、§3.3 步骤、§3.4 M9、§3.7 N9 |
+
+**仍未解决（OPEN，不得当作已完成）**：D2（`review_txn` 授权快照/授权作用域）、D6（`reopened_from` 未入 Schema）、D8 其他迁移边界（`last_seen_sha≠last_processed_sha`、`last_*` 缺失、空+未知等）、D9（GitHub DAG 获取/分页/父缺失/merge 处理）。测试仍为 **0 执行、0 独立验证**；状态模型 v2 **NOT APPROVED**。
+
+修改文件：`reports/12`、`docs/tasks/QY-AUTO-002.md`、`docs/08_CURRENT_STATUS.md`、`reports/README.md`、`reports/REVIEW-ANCHORS.md`。
+未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
+
+本次提交 SHA：`待回填`
 
 > 签署：DSH-8138cdf7 · 2026-12-03
