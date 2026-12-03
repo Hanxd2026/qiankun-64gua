@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.1.3
+version: 1.1.4
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -247,5 +247,20 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
 本次提交 SHA：`c8eecf1512bdc7cc26f6b4ea54be5507c805a91e`（本任务单回填提交为其后续提交）
+
+
+## 17. D2/D6/D8/D9 待审材料（2026-12-03）
+
+报告：`reports/15_D2D6D8D9待审材料_2026-12-03.md`（v1.0.0）。
+
+- D2（`review_txn` 授权快照/作用域）、D6（`reopened_from`/历史）、D8（其他迁移边界）、D9（DAG 获取/分页/父缺失/merge）**均 OPEN（P1）**。
+- 四态：均为 `DESIGN_DEFINED（部分）+ TEST_SPECIFIED（部分）`；**0 TEST_EXECUTED、0 INDEPENDENTLY_VERIFIED**。
+- 依赖：D9→D5/O 测试；D2→Phase C/恢复；D6→withdraw/reopen；D8→迁移；D2↔D6 未闭合。
+- 本材料只整理证据/未决问题/依赖，不关闭任何 Finding，v2 仍 NOT APPROVED。
+
+修改文件：`reports/15`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
+未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
+
+本次提交 SHA：`待回填`
 
 > 签署：DSH-8138cdf7 · 2026-12-03
