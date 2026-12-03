@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.2.2
+version: 1.2.3
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -264,14 +264,12 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 本次提交 SHA：`31c927d133002e6f1f358e1ca48b23ceae0b3adb`（本任务单回填提交为其后续提交）
 
 
-## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.7 定点补正）
+## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.8 定点补正）
 
-报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.7）。
+报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.8）。
 
-按 GPT 第四轮 HOLD 补正：
-
-- **C12 D9 completed 一致**：`completed` 条件统一为“所有父 completed 或 anchor 边界”；processed 仅表示自身元数据/父边登记；传播算法前置要求全部非边界节点 processed、父边完整；`pending` 按去重非 anchor 父计数、每边只递减一次；worklist 仅初始化 processed+pending0；父完成后子各递减一次、processed+pending0 才 completed；merge 等全部父；结束仍有未完成/未闭合 → GAP；O29–O33 补明确输入图/预期 completed 集合/不变数据。
-- **C13 D9 404 保守规则**：任何 404 → `FETCH_NOT_FOUND` + HOLD/GAP；不得自动升级 `PARENT_MISSING`；不得自动继续 DAG/排序/queue/anchor；人工核实仅记录 `not_found_evidence`，不等于继续授权；O23/O24/O34–O37 全部改为 HOLD 预期；O36 不得以自动升级为预期。
+- **C14 completed 唯一生成机制**：删除遍历阶段直接 completed；processed 仅自身元数据/父边登记；所有非边界 processed、父边完整后才启动 6e worklist；completed 只能由 worklist 生成；anchor 是边界、不入 completed；O32 修正为前置失败不启动传播、不产生部分 completed；O33 修正为 `completed={D,B,C}`，A 不入、anchor 父边不计 pending、每条依赖边只递减一次。
+- **C15 交付锚点登记**：报告16 v1.0.7 实质修订 `3f7a1c0…` 与最终交付锚点 `a0c1d9b…` 分开登记；`a0c1d9b…` 为 v1.0.7 后续锚点回填提交，父提交 `3f7a1c0…`。
 
 测试：A5–A21、R7–R33、M15–M26/N10–N14、O11–O37；均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，0 执行。
 
@@ -280,7 +278,10 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 修改文件：`reports/16`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
-本次提交 SHA：`3f7a1c097cfb48819105f64d3bbeb1d5e6322434`（本任务单回填提交为其后续提交）
+- v1.0.7 实质修订：`3f7a1c097cfb48819105f64d3bbeb1d5e6322434`
+- v1.0.7 最终交付锚点：`a0c1d9b9519ca42e69d8e54945e4675146e622e7`（父 `3f7a1c0…`）
+- v1.0.8 实质修订：`待回填`
+- v1.0.8 最终交付锚点：`待回填`
 
 
 > 签署：DSH-8138cdf7 · 2026-12-03

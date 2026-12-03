@@ -1,7 +1,7 @@
 ---
 doc_id: QY-DOC-08
 title: 当前项目状态与待办
-version: 1.0.27
+version: 1.0.28
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -49,7 +49,7 @@ scope: 状态快照、未决决策、风险、待办
 | QY-AUTO-002 证据闭环盘点 | **OPEN（P1）** | `reports/14_三项P1_Finding证据闭环盘点_2026-12-03.md`：三项 Finding 均未关闭；0 个 v2 用例执行、0 个独立验证 |
 | QY-AUTO-002 P0 设计修订 | 文档修订完成；其余 OPEN | `reports/12` v1.1.8：P0-1 认证闸门（C7 v1.1.6 补正）、P0-2 拓扑排序+排序键契约（O7–O10）+迁移取键（§3.3.1/M10–M14）、P0-3 非空+NONE→HOLD（M9/N9）；D2/D6/D8/D9 仍 OPEN；v2 NOT APPROVED |
 | QY-AUTO-002 D2/D6/D8/D9 待审材料 | 均 OPEN（P1） | `reports/15_D2D6D8D9待审材料_2026-12-03.md`：设计部分定义、测试规格部分、0 执行/0 独立验证；D9 获取链路仍 OPEN |
-| QY-AUTO-002 D2/D6/D8/D9 设计方案 | 提案待审；均 OPEN | `reports/16` v1.0.7：C12 completed 条件统一/传播去重（O29–O33）、C13 任何 404 一律 HOLD（O23/O24/O34–O37）；安全参数 PROPOSED_PENDING_GPT_REVIEW；0 执行/0 独立验证 |
+| QY-AUTO-002 D2/D6/D8/D9 设计方案 | 提案待审；均 OPEN | `reports/16` v1.0.8：C14 completed 唯一生成（O32/O33 修正）、C15 登记 v1.0.7 交付锚点 a0c1d9b（父 3f7a1c0）；安全参数 PROPOSED_PENDING_GPT_REVIEW；0 执行/0 独立验证 |
 
 ## 3. 环境事实（2026-11-30 审计）
 
@@ -153,5 +153,6 @@ scope: 状态快照、未决决策、风险、待办
 | 1.0.25 | 2026-12-03 | 报告16 更新至 v1.0.5（C6–C8） | DSH-8138cdf7 |
 | 1.0.26 | 2026-12-03 | 报告16 更新至 v1.0.6（C9–C11） | DSH-8138cdf7 |
 | 1.0.27 | 2026-12-03 | 报告16 更新至 v1.0.7（C12–C13） | DSH-8138cdf7 |
+| 1.0.28 | 2026-12-03 | 报告16 更新至 v1.0.8（C14–C15） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30
