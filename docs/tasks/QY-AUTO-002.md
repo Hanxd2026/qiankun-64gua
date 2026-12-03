@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.1.6
+version: 1.1.7
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -264,25 +264,25 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 本次提交 SHA：`31c927d133002e6f1f358e1ca48b23ceae0b3adb`（本任务单回填提交为其后续提交）
 
 
-## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.1 定点补正）
+## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.2 定点补正）
 
-报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.1）。
+报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.2）。
 
-按 GPT HOLD 意见补正：
+本版按 GPT HOLD 补正：
 
-- D2：`approved_by` 仅记录、不构成认证；新增 `auth_record`（来源/完整性/SHA+review_id+binding_nonce 绑定）；明确 GPT verdict ≠ 用户写授权；修正“预先授权被误阻止”规则，区分预授权/事务中/过期/撤销。
-- D6：audit 先 append（带 `event_id`）再更新 queue；新增 A1–A6 崩溃矩阵、幂等重放、audit 缺/queue 缺的恢复；审计失败具体 `AUDIT_WRITE_FAILED`，不泛化 HOLD。
-- D8：明确 **T1 迁移**与 **T2 补扫**为两个独立事务；T1 失败 v1 不变/无 v2；T2 失败 v2 保留、`post_migration_scan_required=true`、anchor 不推进；严格拒绝大小写/空白/未知；额外字段 preserved `legacy_extra`，不得猜“疑似 pending”。
-- D9：修正 GraphQL `Commit.history` 只是线性历史、不是完整 DAG；改为固定 HEAD 下父边递归/队列遍历 + parents 分页 + 图完整性校验（节点去重/父边/边界/环/可达）；1000 commits/10 pages 仍为待审提案；DAG 获取与 Kahn 排序分离。
+- D2：新增**可信认证机制接口契约**（谁产生证据/来源验证/完整性/失败唯一结果）；明确 `evidence_digest` 不能单独证明来源；`auth_record` 增加 `action_scope`（WRITE_REVIEWED/MIGRATE_STATE/ENABLE_PHASE_B/ENABLE_PHASE_C）；授权必须匹配 SHA+review_id+txn+scope；未实现机制时保持 `AUTH_GATE_BLOCKED`，不得用模拟字符串。
+- D6：废弃以 `reopen_at` 生成 event_id；改为**先持久化 `pending_reopen.reopen_request_id`**，`event_id=sha256("reopen|"+request_id)`；重试复用 request_id；同 SHA 不同 request 不合并；审计同 event_id 只保留一条成功事件。
+- D8：新增补扫闸门：`post_migration_scan_required=true` 时普通扫描返回 `SCAN_BLOCKED_MIGRATION_PENDING`；T2 成功时 queue+anchor 同一原子提交；T2 失败保持 flag、无部分 queue、anchor 不推进。
+- D9：新增 `anchor != null` 必须实际命中；frontier 空未命中 → `ANCHOR_NOT_REACHABLE`；根提交不等于 anchor；不写部分 queue、不推进 anchor；`anchor=null` 首次扫描不要求命中；新增 O18。
 
-测试规格：A5–A9、R7–R12、M15–M20/N10–N13、O11–O17，均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，**0 执行**。
+测试：A5–A15、R7–R18、M15–M25/N10–N14、O11–O18；均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，**0 执行**。
 
 四项仍 **OPEN（P1）**；不修改 `reports/12`；0 独立验证；v2 NOT APPROVED。
 
 修改文件：`reports/16`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
-本次提交 SHA：`261fc9953ff8f9fb7de6ceb89f0d3f9435bc4168`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
 
 
 > 签署：DSH-8138cdf7 · 2026-12-03
