@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.1.8
+version: 1.1.9
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -264,27 +264,26 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 本次提交 SHA：`31c927d133002e6f1f358e1ca48b23ceae0b3adb`（本任务单回填提交为其后续提交）
 
 
-## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.3 定点补正）
+## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.4 定点补正）
 
-报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.3）。
+报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.4）。
 
 本版按 GPT HOLD 补正：
 
-- D2：`expires_at` 改为必填非空，缺失/null → `AUTH_GATE_BLOCKED`；`auth_record` 增加 `txn_id`，明确与具体 `review_txn` 绑定；新增一次性 nonce 规则（PREPARE 生成、txn 绑定、`consumed_nonces` 原子消费、跨事务复用 BLOCKED、恢复识别已消费）；A16 txn_id 不匹配、A17 已消费 nonce 重放；auth_gate 仍 NOT_IMPLEMENTED。
-- D6：缺失 `reopen_request_id` → `RECOVERY_HOLD`，不生成 event_id/不写 audit/不改 queue；并发用单写者锁或 CAS，原子写不等于读—改—写互斥；同 event_id 成功审计唯一；R19–R21 覆盖缺失 ID、并发 pending、同 event_id 并发。
-- D8：删除 T2 失败“仅已验证部分”备选；唯一状态：v1 备份保留、v2 保留、queue 无本轮部分新增、anchor 不推进、flag=true、`last_result=POST_MIGRATION_SCAN_REQUIRED`、退出非 0；§3.2/§3.2.1/§3.5/M/N 统一。
-- D9：初始化 `anchor != null && head_sha == anchor` → `NO_NEW_COMMITS`（不遍历、不写 queue、anchor 不变）；保留 O18；新增 O19；区分 anchor=head/祖先/不可达/null 四种情况。
+- **C1 D8 输入规则冲突**：正式字段 `pending_review_sha`/`pending_review_status` 缺失 → HOLD；仅 SHA 空且 status 明确 `NONE` 才空队列成功；空+缺失/未知/大小写/空白 → HOLD；非空+NONE → HOLD；不归一化；新增 M26。
+- **C2 D9 发现/处理逻辑**：区分 `discovered/fetched/processed/completed` 与 `frontier/missing`；父节点在 frontier 不得判 PARENT_MISSING；仅 API 404/403 或遍历结束父边未闭合才判缺失；新增 O20–O23。
+- **C3 D2 auth_snapshot Schema/时序**：补全 `review_txn.auth_snapshot` 字段（txn_id/auth_id/sha/review_id/action_scope/approval_kind/approved_at/expires_at/status/evidence_digest/binding_nonce/source_verification/snapshot_at）；PREPARE 生成 txn_id/nonce；COMMIT 前逐字段校验；approved_at 不得晚于 COMMIT；已消费 nonce 且 reviewed 未写 → RECOVERY_HOLD；新增 A18–A21。
+- **C4 D6 pending_reopen 生命周期**：定义 PREPARED→AUDITED→APPLIED、FAILED；每状态进入/持久化/下一状态/恢复；并发互斥用单写者锁或 revision CAS，不把原子替换当互斥；新增 R22–R25。
+- **C5 状态文件范围说明**：报告16 文档修订不触碰 `monitor_state.json`；但 `e78e73b…→f65e888…` 全区间包含 `d082360 chore(monitor)` 运行状态提交，不得归因于文档修订，也不得笼统称区间内无状态变化。
 
-元数据更正：报告16 v1.0.2 头部误记基线 `d082360…`；v1.0.2 实际指定基线为 `11984d8…`。`d082360…` 是 schedule 运行的 bot 状态提交，仅作运行证据，不得与 v1.0.2 评审基线混用。
+测试：A5–A21、R7–R25、M15–M26/N10–N14、O11–O23；均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，0 执行。
 
-测试：A5–A17、R7–R21、M15–M25/N10–N14、O11–O19；均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，0 执行。
-
-四项仍 **OPEN（P1）**；不修改 `reports/12`；0 独立验证；v2 NOT APPROVED。
+四项仍 **OPEN（P1）**；不修改 `reports/12`；0 独立验证；v2 NOT APPROVED；auth_gate 仍 NOT_IMPLEMENTED。
 
 修改文件：`reports/16`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
-本次提交 SHA：`8d8efdca0a8647cd716cb37e568ddb8acd77a337`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
 
 
 > 签署：DSH-8138cdf7 · 2026-12-03
