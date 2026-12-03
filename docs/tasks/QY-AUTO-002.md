@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.1.0
+version: 1.1.1
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -205,15 +205,17 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 
 | P0 | 结论 | 修订位置 |
 |---|---|---|
-| P0-1 统一认证闸门 | **文档修订完成** | §2.4.2 COMMIT、§2.4.4 C1/C5/总结句、§2.4.8 两条 COMMIT、§2.4.11 C7 保持、§2.4.12 统一闸门+待决项 |
+| P0-1 统一认证闸门 | **文档修订完成** | §2.4.2 COMMIT、§2.4.4 C1/C5/总结句、§2.4.8 两条 COMMIT、§2.4.11 C7 保持、§2.4.12 统一闸门+待决项；**v1.1.6 补 §2.4.5 C7 恢复测试认证前置** |
 | P0-2 统一队列排序 | **文档修订完成** | §2.2、§2.5.3 Q1、§2.5.4 第 7/10 条、O2/O3 规格 |
 | P0-3 迁移矛盾输入 | **文档修订完成** | §3.2 判定优先级+非空+NONE、§3.3 步骤、§3.4 M9、§3.7 N9 |
+
+**C7 补正（v1.1.6）**：§2.4.5 原写“C7：无 txn + 完整报告 + queue 有 → 恢复提交”，未写认证前置；现改为 `STRUCTURE_VALID` 后未认证 → `AUTH_GATE_BLOCKED`，不写 reviewed、不移出 queue，只有认证通过才允许幂等 COMMIT。C7 的 SHA 来源规则不变。
 
 **仍未解决（OPEN，不得当作已完成）**：D2（`review_txn` 授权快照/授权作用域）、D6（`reopened_from` 未入 Schema）、D8 其他迁移边界（`last_seen_sha≠last_processed_sha`、`last_*` 缺失、空+未知等）、D9（GitHub DAG 获取/分页/父缺失/merge 处理）。测试仍为 **0 执行、0 独立验证**；状态模型 v2 **NOT APPROVED**。
 
 修改文件：`reports/12`、`docs/tasks/QY-AUTO-002.md`、`docs/08_CURRENT_STATUS.md`、`reports/README.md`、`reports/REVIEW-ANCHORS.md`。
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
-本次提交 SHA：`4c587ea256b3f944a52d69eb6957e3a07843423d`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
 
 > 签署：DSH-8138cdf7 · 2026-12-03
