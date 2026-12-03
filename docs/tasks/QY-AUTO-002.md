@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.0.7
+version: 1.0.8
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -185,14 +185,15 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 
 ## 14. 三项 P1 Finding 证据闭环盘点（2026-12-03）
 
-报告：`reports/14_三项P1_Finding证据闭环盘点_2026-12-03.md`（v1.0.1，已按 GPT 定点修正令 C1–C6 修订）。
+报告：`reports/14_三项P1_Finding证据闭环盘点_2026-12-03.md`（v1.0.2，已按 GPT 定点修正令 C1–C6 及锚点/C3 补正）。
 
 - 盘点结论：F-AUTO002-01/02/03 均 **OPEN（P1）**；重新统计为 **8 项独立设计问题 + 1 项文档清晰度问题 + 3 项验证缺口**；**0 个 v2 用例执行、0 个独立验证**。
 - 四态标记：`DESIGN_DEFINED` / `TEST_SPECIFIED` / `TEST_EXECUTED` / `INDEPENDENTLY_VERIFIED`；本轮未把前两者写成后两者。
 - 关键待修：P0 为 C1/C5＋§2.4.8＋§2.4.4 总结句缺认证前置、FIFO 三处表述（§2.2/Q1/§2.5.4）、`pending_review_sha` 非空＋`pending_review_status=NONE`；C7 已由 §2.4.11 定义，不再是缺口；C2 属交叉引用问题。
 - 未改代码/workflow/state，未迁移，未启用 Phase B/C。
+- 锚点三分：盘点基线 `5435d26…`、报告实质修订 `7063a4c…`、后续锚点回填 `78d3d9e…`；C3 措辞已改为“建议修订方向”，`reports/12` 未修改。
 - 状态：`REVIEW_PENDING`。
 
-本次提交 SHA：`7063a4c1fb33b146e79fcce115a62bc45dc6a9b7`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
 
 > 签署：DSH-8138cdf7 · 2026-12-03
