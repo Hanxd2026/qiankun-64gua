@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORTS-README
 title: reports 目录说明
-version: 1.0.4
+version: 1.0.5
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -43,6 +43,7 @@ scope: 报告目录
 | `11_schedule根因调查_2026-12-02.md` | QY-AUTO-002 任务 A：schedule 未触发证据与根因分类 | 2026-12-02 |
 | `12_漏审风险与状态模型_2026-12-02.md` | QY-AUTO-002 任务 B：漏审风险、状态模型 v2、测试设计（v1.1.4：三轮 Finding + C1 字段一致性修正） | 2026-12-02 |
 | `13_报告10修订方案_2026-12-02.md` | QY-AUTO-002 任务 C：报告 10 修订记录 | 2026-12-02 |
+| `14_三项P1_Finding证据闭环盘点_2026-12-03.md` | QY-AUTO-002：F-01/02/03 设计-测试-执行-独立验证四态盘点（均 OPEN） | 2026-12-03 |
 | `automation/` | 监控状态 `monitor_state.json` + 设计说明 | 2026-12-02 |
 | `REVIEW-ANCHORS.md` | 审查锚点台账（task → 完整 commit SHA → URL） | 2026-12-02 |
 | `manifests/QY-FRM-001_0c9570c_manifest.json` + `.sha256` + 表 | 基线 36 文件机器可核清单 | 2026-12-02 |
@@ -62,5 +63,6 @@ scope: 报告目录
 | 1.0.2 | 2026-12-02 | 补 03/03b 状态说明、manifests、05–09 与锚点台账索引 | DSH-8138cdf7 |
 | 1.0.3 | 2026-12-02 | 补 QY-AUTO-001 证据与 automation 目录索引 | DSH-8138cdf7 |
 | 1.0.4 | 2026-12-02 | 补 QY-AUTO-002 报告 11–13 索引 | DSH-8138cdf7 |
+| 1.0.5 | 2026-12-03 | 补报告 14 索引（三项 P1 Finding 证据闭环盘点） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30

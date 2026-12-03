@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.0.5
+version: 1.0.6
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -141,7 +141,6 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 - 报告 10 仅文档修订，可 revert；代码/工作流未动，无运行风险。
 - 若 GPT 否决方案，按 `reports/13` 回退清单处理。
 
-> 签署：DSH-8138cdf7 · 2026-12-02
 
 ## 12. 本次实际修改文件（第三轮后 C1/C2 文档一致性修正）
 
@@ -183,3 +182,17 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 - 状态模型 v2 实施：**NOT APPROVED（OPEN）**。
 - schedule：**UNKNOWN（OPEN）**。
 - 本轮文档修正不代表 GPT PASS。
+
+## 14. 三项 P1 Finding 证据闭环盘点（2026-12-03）
+
+报告：`reports/14_三项P1_Finding证据闭环盘点_2026-12-03.md`（v1.0.0）。
+
+- 盘点结论：F-AUTO002-01/02/03 均 **OPEN（P1）**；设计多数已覆盖，但存在 7 处矛盾/缺口，**0 个 v2 用例执行、0 个独立验证**。
+- 四态标记：`DESIGN_DEFINED` / `TEST_SPECIFIED` / `TEST_EXECUTED` / `INDEPENDENTLY_VERIFIED`；本轮未把前两者写成后两者。
+- 关键待修（P0）：auth_gate 与 C1/C5/C7 恢复 COMMIT 冲突；`sha 非空+status=NONE` 未定义；M3 与 §3.6 冲突；Q1 与 §2.5.4 排序表述冲突；`reopened_from` 未入 Schema；DAG 获取未定义；C1–C8 术语未统一。
+- 未改代码/workflow/state，未迁移，未启用 Phase B/C。
+- 状态：`REVIEW_PENDING`。
+
+本次提交 SHA：`待回填`
+
+> 签署：DSH-8138cdf7 · 2026-12-03
