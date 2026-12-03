@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.1.2
+version: 1.1.3
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -206,7 +206,7 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 | P0 | 结论 | 修订位置 |
 |---|---|---|
 | P0-1 统一认证闸门 | **文档修订完成** | §2.4.2 COMMIT、§2.4.4 C1/C5/总结句、§2.4.8 两条 COMMIT、§2.4.11 C7 保持、§2.4.12 统一闸门+待决项；**v1.1.6 补 §2.4.5 C7 恢复测试认证前置** |
-| P0-2 统一队列排序 | **文档修订完成** | §2.2、§2.5.3 Q1、§2.5.4 第 7/10 条、O2/O3 规格；**v1.1.7 补排序键数据契约（`committer_unix_seconds`）、O7–O10** |
+| P0-2 统一队列排序 | **文档修订完成** | §2.2、§2.5.3 Q1、§2.5.4 第 7/10 条、O2/O3 规格；**v1.1.7 补排序键数据契约（`committer_unix_seconds`）、O7–O10；v1.1.8 补迁移排序键（§3.3.1）、M10–M14** |
 | P0-3 迁移矛盾输入 | **文档修订完成** | §3.2 判定优先级+非空+NONE、§3.3 步骤、§3.4 M9、§3.7 N9 |
 
 **C7 补正（v1.1.6）**：§2.4.5 原写“C7：无 txn + 完整报告 + queue 有 → 恢复提交”，未写认证前置；现改为 `STRUCTURE_VALID` 后未认证 → `AUTH_GATE_BLOCKED`，不写 reviewed、不移出 queue，只有认证通过才允许幂等 COMMIT。C7 的 SHA 来源规则不变。
@@ -232,5 +232,20 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 
 本次提交 SHA：`eb7cbd4d66a99c8af3c301b36b9d8b07a1f7c7fa`
 
+
+
+## 16. 迁移排序键补正（v1.1.8，2026-12-03）
+
+- 问题：v1 只有 `pending_review_sha`，不保证有 `committer_unix_seconds`；v2 queue 项却要求合法排序键。
+- 修订：`reports/12` §3.3.1 定义从 `GET /repos/{repo}/commits/{pending_review_sha}` 取元数据；完整 40 位 SHA 完全匹配；取 committer date 转 Unix 秒；`committed_at` 同秒一致；全部合法后才允许原子写 v2。
+- 失败：`MIGRATION_HOLD`，保留 v1 原文件字节与 SHA-256，不写 v2，不生成缺键项，不丢弃待审 SHA，退出非 0。
+- 时间戳边界：Git 以 Unix epoch 秒记录 committer date；本系统要求非负（0 允许），拒绝负值是**系统输入约束**，不声称 Git 元数据本身不允许负值。
+- 测试新增：M10（成功/SHA 匹配）、M11（获取失败）、M12（SHA 不匹配）、M13（committer date 缺失/非法/负值）、M14（无法形成合法键且 v1 不变）。
+- 全路径：普通扫描、迁移、恢复都必须满足同一排序键契约；D9（DAG 获取/分页/父缺失/merge）仍 OPEN，本修订不解决 D9。
+
+修改文件：`reports/12`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
+未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
+
+本次提交 SHA：`待回填`
 
 > 签署：DSH-8138cdf7 · 2026-12-03

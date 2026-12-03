@@ -1,7 +1,7 @@
 ---
 doc_id: QY-DOC-08
 title: 当前项目状态与待办
-version: 1.0.17
+version: 1.0.18
 date: 2026-11-30
 status: REVIEW_PENDING
 owner: DSH
@@ -47,7 +47,7 @@ scope: 状态快照、未决决策、风险、待办
 | GPT 可靠性补强令 QY-AUTO-002 | REVIEW_PENDING（第一阶段：调查/设计） | `docs/gpt/CMD-2026-12-02-004.md`；任务单 `docs/tasks/QY-AUTO-002.md`；证据 `reports/11`–`13` |
 | GPT L2 审查 QY-AUTO-002 | **HOLD**（三轮；F-AUTO002-01/02/03，均 P1） | 第三轮实质修订 `e804ed1ca90bc738ad285ae99bbefb51720e756d`；第三轮交付锚点 `a86df1990308a97be0ef782f0c58e3e585471932`；审查基线 `f7679776c1335d8d1033167187da5af34174f1eb`（第二轮回填）；`reports/12` v1.1.4；v2 代码实施 NOT APPROVED |
 | QY-AUTO-002 证据闭环盘点 | **OPEN（P1）** | `reports/14_三项P1_Finding证据闭环盘点_2026-12-03.md`：三项 Finding 均未关闭；0 个 v2 用例执行、0 个独立验证 |
-| QY-AUTO-002 P0 设计修订 | 文档修订完成；其余 OPEN | `reports/12` v1.1.7：P0-1 认证闸门（C7 v1.1.6 补正，提交 `50f61db…`）、P0-2 拓扑排序+`committer_unix_seconds` 数据契约（O7–O10）、P0-3 非空+NONE→HOLD（M9/N9）；D2/D6/D8/D9 仍 OPEN；v2 NOT APPROVED |
+| QY-AUTO-002 P0 设计修订 | 文档修订完成；其余 OPEN | `reports/12` v1.1.8：P0-1 认证闸门（C7 v1.1.6 补正）、P0-2 拓扑排序+排序键契约（O7–O10）+迁移取键（§3.3.1/M10–M14）、P0-3 非空+NONE→HOLD（M9/N9）；D2/D6/D8/D9 仍 OPEN；v2 NOT APPROVED |
 
 ## 3. 环境事实（2026-11-30 审计）
 
@@ -141,5 +141,6 @@ scope: 状态快照、未决决策、风险、待办
 | 1.0.15 | 2026-12-03 | 新增 QY-AUTO-002 三项 P1 Finding 证据闭环盘点（OPEN，未执行/未独立验证） | DSH-8138cdf7 |
 | 1.0.16 | 2026-12-03 | QY-AUTO-002 P0-1/2/3 设计修订（reports/12 v1.1.5）；未改代码/state | DSH-8138cdf7 |
 | 1.0.17 | 2026-12-03 | 同步 reports/12 v1.1.7（C7 补正 50f61db + P0-2 数据契约） | DSH-8138cdf7 |
+| 1.0.18 | 2026-12-03 | 同步 reports/12 v1.1.8（迁移排序键 §3.3.1/M10–M14） | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-11-30
