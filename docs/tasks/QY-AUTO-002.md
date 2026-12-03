@@ -1,7 +1,7 @@
 ---
 task_id: QY-AUTO-002
 title: Phase A 可靠性补强与漏审风险排查（调查/设计，第一阶段）
-version: 1.2.1
+version: 1.2.2
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -264,15 +264,14 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 本次提交 SHA：`31c927d133002e6f1f358e1ca48b23ceae0b3adb`（本任务单回填提交为其后续提交）
 
 
-## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.6 定点补正）
+## 18. D2/D6/D8/D9 设计方案（2026-12-03，v1.0.7 定点补正）
 
-报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.6）。
+报告：`reports/16_D2D6D8D9设计方案_2026-12-03.md`（v1.0.7）。
 
-按 GPT 第三轮 HOLD 补正：
+按 GPT 第四轮 HOLD 补正：
 
-- **C9 D9 completed 传播**：明确 processed 不代表祖先闭合；completed 需全部父 completed 或 anchor 边界；新增反向依赖索引/pending/worklist 传播算法；merge 全部父完成才可完成；终止条件不满足 → GAP，不排序/不写 queue；O29–O33。
-- **C10 D9 404 证据标准**：404 本身不能证明不存在；必须核验仓库可见性、请求身份、权限、已知有效 commit 可读性、API 语义；任一不确定 → HOLD；force-push/history 缺失/单次 404 不得单独判缺失；保留 `not_found_evidence`；O34–O37，O23/O24 同步。
-- **C11 D6 PREPARED 恢复**：必须先完整读取并验证 audit；唯一匹配 → 不重复 append、恢复 AUDITED、幂等 queue；完整读取且确认无匹配事件才允许同 ID 重试；读取失败/损坏/截断/重复/冲突 → RECOVERY_HOLD；保留原 ID；R26/R33 及 R27–R32 同步。
+- **C12 D9 completed 一致**：`completed` 条件统一为“所有父 completed 或 anchor 边界”；processed 仅表示自身元数据/父边登记；传播算法前置要求全部非边界节点 processed、父边完整；`pending` 按去重非 anchor 父计数、每边只递减一次；worklist 仅初始化 processed+pending0；父完成后子各递减一次、processed+pending0 才 completed；merge 等全部父；结束仍有未完成/未闭合 → GAP；O29–O33 补明确输入图/预期 completed 集合/不变数据。
+- **C13 D9 404 保守规则**：任何 404 → `FETCH_NOT_FOUND` + HOLD/GAP；不得自动升级 `PARENT_MISSING`；不得自动继续 DAG/排序/queue/anchor；人工核实仅记录 `not_found_evidence`，不等于继续授权；O23/O24/O34–O37 全部改为 HOLD 预期；O36 不得以自动升级为预期。
 
 测试：A5–A21、R7–R33、M15–M26/N10–N14、O11–O37；均含前置/输入/条件/预期/不变数据/失败断言/条款；全部 `TEST_SPECIFIED`，0 执行。
 
@@ -281,7 +280,7 @@ GPT 对第一阶段出具 `QY-AUTO-002-R1`，裁定：第一阶段基本完成�
 修改文件：`reports/16`、`docs/tasks/QY-AUTO-002.md`、`reports/README.md`、`docs/08_CURRENT_STATUS.md`、`reports/REVIEW-ANCHORS.md`。
 未改代码/Workflow/cron/monitor_state.json；未迁移；未启用 Phase B/C。
 
-本次提交 SHA：`dc3cf545b3d49e91972c2203d5c8a48c4865278e`（本任务单回填提交为其后续提交）
+本次提交 SHA：`待回填`
 
 
 > 签署：DSH-8138cdf7 · 2026-12-03
