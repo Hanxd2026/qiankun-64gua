@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.16
+version: 1.0.17
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -35,6 +35,8 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-AUTO-002（reports/12 排序键数据契约） | 2026-12-03 | `eb7cbd4d66a99c8af3c301b36b9d8b07a1f7c7fa` | https://github.com/Hanxd2026/qiankun-64gua/commit/eb7cbd4d66a99c8af3c301b36b9d8b07a1f7c7fa | 报告12 v1.1.7（`committer_unix_seconds` 数据契约/O7–O10）；`docs/tasks/QY-AUTO-002.md` v1.1.2 | **P0-2 文档修订完成；D9 等 OPEN（P1）** |
 | QY-AUTO-002（排序键数据契约回填） | 2026-12-03 | `11ba41736170b4519a846ab420e8df88c8dbb93d` | https://github.com/Hanxd2026/qiankun-64gua/commit/11ba41736170b4519a846ab420e8df88c8dbb93d | 数据契约 `eb7cbd4d66a99c8af3c301b36b9d8b07a1f7c7fa` 的后续锚点回填；任务单 v1.1.2 | **P0-2 文档修订完成；D9 等 OPEN（P1）** |
 | QY-AUTO-002（迁移排序键补正） | 2026-12-03 | `c8eecf1512bdc7cc26f6b4ea54be5507c805a91e` | https://github.com/Hanxd2026/qiankun-64gua/commit/c8eecf1512bdc7cc26f6b4ea54be5507c805a91e | 报告12 v1.1.8（§3.3.1 迁移取键/M10–M14）；任务单 v1.1.3 | **P0-2 迁移键补正完成；D9 等 OPEN（P1）** |
+| QY-AUTO-002（迁移排序键回填） | 2026-12-03 | `e78e73b7538126a2f7c67c8924084c885e8b109b` | https://github.com/Hanxd2026/qiankun-64gua/commit/e78e73b7538126a2f7c67c8924084c885e8b109b | 迁移排序键 `c8eecf1…` 的后续锚点回填；任务单 v1.1.3 | **P0-2 迁移键补正完成；D9 等 OPEN（P1）** |
+| QY-AUTO-002（D2/D6/D8/D9 待审材料） | 2026-12-03 | `31c927d133002e6f1f358e1ca48b23ceae0b3adb` | https://github.com/Hanxd2026/qiankun-64gua/commit/31c927d133002e6f1f358e1ca48b23ceae0b3adb | `reports/15_D2D6D8D9待审材料_2026-12-03.md`；任务单 v1.1.4 | **D2/D6/D8/D9 均 OPEN（P1）** |
 
 ## 使用规则
 
@@ -64,5 +66,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.14 | 2026-12-03 | 登记 reports/12 v1.1.6 C7 测试认证补正 50f61db | DSH-8138cdf7 |
 | 1.0.15 | 2026-12-03 | 登记 C7 回填 62ba9ec 与排序键数据契约 eb7cbd4 | DSH-8138cdf7 |
 | 1.0.16 | 2026-12-03 | 登记数据契约回填 11ba417 与迁移排序键补正 c8eecf1 | DSH-8138cdf7 |
+| 1.0.17 | 2026-12-03 | 登记迁移键回填 e78e73b 与 D2/D6/D8/D9 待审材料 31c927d | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
