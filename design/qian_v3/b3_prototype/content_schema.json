@@ -1,0 +1,58 @@
+{
+  "schema_id": "QY-GUA-CONTENT",
+  "version": "0.1.0",
+  "status": "DRAFT_PENDING_SOURCE_AUDIT",
+  "description": "六十四卦内容记录规范。经典原文必须与模型/现代解释分离，并带出处。",
+  "required_fields": [
+    "gua_id", "name", "full_name", "upper_trigram", "lower_trigram",
+    "lines_bottom_up", "classic", "modern", "seal"
+  ],
+  "fields": {
+    "gua_id": {"type": "integer", "range": "1..64", "note": "文王序"},
+    "name": {"type": "string", "max_length": 2, "note": "卦名，如乾、坤、屯、蒙"},
+    "full_name": {"type": "string", "note": "如乾为天、坤为地"},
+    "upper_trigram": {"type": "string", "enum": ["乾", "兑", "离", "震", "巽", "坎", "艮", "坤"]},
+    "lower_trigram": {"type": "string", "enum": ["乾", "兑", "离", "震", "巽", "坎", "艮", "坤"]},
+    "lines_bottom_up": {"type": "array", "items": {"type": "integer", "enum": [0, 1]}, "min_items": 6, "max_items": 6, "note": "0=阴，1=阳；索引0=初爻"},
+    "classic": {
+      "type": "object",
+      "required": ["guaci", "tuan", "daxiang", "yao"],
+      "note": "只放经典原文；每项必须带 source",
+      "properties": {
+        "guaci": {"type": "object", "required": ["text", "source"]},
+        "tuan": {"type": "object", "required": ["text", "source"]},
+        "daxiang": {"type": "object", "required": ["text", "source"]},
+        "yao": {"type": "array", "min_items": 6, "max_items": 6, "items": {"type": "object", "required": ["position", "text", "source"]}}
+      }
+    },
+    "modern": {
+      "type": "object",
+      "required": ["left_copy", "right_copy", "bottom_copy"],
+      "note": "现代解释/文案；不得标记为经典原文",
+      "properties": {
+        "left_copy": {"type": "string"},
+        "right_copy": {"type": "string"},
+        "bottom_copy": {"type": "string"},
+        "interpretation": {"type": "string"},
+        "copy_status": {"type": "string", "enum": ["DRAFT", "REVIEWED", "APPROVED"]}
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["book", "section", "verse", "edition_or_url", "verified"],
+      "note": "经典引用出处；verified=false 时不得进入生产"
+    },
+    "seal": {
+      "type": "object",
+      "required": ["text", "rule_id"],
+      "note": "印章统一规则待用户/GPT裁定；不得每卦自创"
+    }
+  },
+  "hard_rules": [
+    "classic 与 modern 必须是不同对象，禁止把模型改写塞入 classic",
+    "每条经典原文必须有 source.book / section / verse / verified",
+    "source.verified=false 的记录不得进入模板生产",
+    "lines_bottom_up 必须与 upper/lower trigram 推导一致，并由 structure check 校验",
+    "印章 rule_id 未批准前不得生成正式稿"
+  ]
+}

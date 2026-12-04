@@ -1,0 +1,108 @@
+{
+  "baseline": {
+    "path": "D:\\qiankun-64gua\\design\\qian_v3\\baseline\\乾卦封面_八卦结构程序重绘_v3_乾卦标题修正.png",
+    "sha256": "f73541364095fab38aebf3495b3401cc783f7da6f6d5e183c8c10d6187732921",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  "title_block_crop": [
+    300,
+    20,
+    780,
+    150
+  ],
+  "title_measurements": {
+    "left_char_bbox": [
+      374,
+      59,
+      81,
+      74
+    ],
+    "title_symbol_bars_bbox": [
+      496,
+      56,
+      80,
+      17
+    ],
+    "title_symbol_union": [
+      496,
+      56,
+      80,
+      71
+    ],
+    "bar_gap_px": 10,
+    "right_char_bbox": [
+      621,
+      57,
+      69,
+      70
+    ],
+    "symbol_center": [
+      536,
+      91.5
+    ]
+  },
+  "proposed_6line_compact": {
+    "width": 80,
+    "line_h": 7,
+    "gap": 5,
+    "total_h": 67
+  },
+  "proposed_6line_expanded": {
+    "width": 80,
+    "line_h": 9,
+    "gap": 6,
+    "total_h": 84
+  },
+  "mask_pixels": {
+    "bars": 8736,
+    "left_char": 12876
+  },
+  "fixed_region_check": {
+    "qian_compact": {
+      "changed_pixels": 8736,
+      "changed_outside_content_rects": 0,
+      "content_rects": [
+        [
+          489,
+          48,
+          585,
+          139
+        ]
+      ]
+    },
+    "qian_expanded": {
+      "changed_pixels": 8842,
+      "changed_outside_content_rects": 106,
+      "content_rects": [
+        [
+          489,
+          48,
+          585,
+          139
+        ]
+      ]
+    },
+    "kun_compact": {
+      "changed_pixels": 21552,
+      "changed_outside_content_rects": 0,
+      "content_rects": [
+        [
+          489,
+          48,
+          585,
+          139
+        ],
+        [
+          360,
+          40,
+          476,
+          151
+        ]
+      ]
+    }
+  },
+  "fixed_region_note": "除标题左字/标题三爻/卦名/左右文/底部释文/印章外，V3 像素保持不动；中央八卦盘固定。"
+}
