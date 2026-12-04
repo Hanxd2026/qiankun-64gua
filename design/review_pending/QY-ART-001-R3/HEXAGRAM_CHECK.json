@@ -1,0 +1,128 @@
+{
+  "A_stele": {
+    "path": "A/A_stele_3072x2048.png",
+    "region": [
+      1750,
+      1000,
+      2470,
+      1400
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        5,
+        39
+      ],
+      [
+        73,
+        107
+      ],
+      [
+        141,
+        175
+      ],
+      [
+        209,
+        243
+      ],
+      [
+        277,
+        311
+      ],
+      [
+        345,
+        379
+      ]
+    ],
+    "six_lines_verified": true
+  },
+  "B_mirror": {
+    "path": "B/B_mirror_3072x2048.png",
+    "region": [
+      960,
+      820,
+      2110,
+      1300
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        6,
+        45
+      ],
+      [
+        86,
+        125
+      ],
+      [
+        166,
+        205
+      ],
+      [
+        246,
+        285
+      ],
+      [
+        326,
+        365
+      ],
+      [
+        406,
+        445
+      ]
+    ],
+    "six_lines_verified": true
+  },
+  "C_scroll": {
+    "path": "C/C_scroll_3072x2048.png",
+    "region": [
+      420,
+      760,
+      2660,
+      1170
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        0,
+        7
+      ],
+      [
+        71,
+        83
+      ],
+      [
+        147,
+        159
+      ],
+      [
+        223,
+        235
+      ],
+      [
+        299,
+        311
+      ],
+      [
+        375,
+        387
+      ]
+    ],
+    "six_lines_verified": true
+  },
+  "expected": {
+    "name": "乾",
+    "symbol": "☰",
+    "line_values": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "direction": "bottom-up",
+    "yin_gap": 0
+  },
+  "note": "Measured gold bands from rendered PNG; six contiguous solid bands per direction; no broken/yin band."
+}

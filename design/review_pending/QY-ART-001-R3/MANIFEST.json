@@ -1,0 +1,30 @@
+{
+  "A/A_stele_3072x2048.png": {
+    "bytes": 6979474,
+    "sha256": "f4b8fc1137f88d5aba4559e35aa577f36efffe49c907dbe01f8260ef3fe134a4"
+  },
+  "B/B_mirror_3072x2048.png": {
+    "bytes": 5626367,
+    "sha256": "b70a59bc9a51e97161ae88166f30d99d50f9726fbf13543a10e41cae17f9eda3"
+  },
+  "C/C_scroll_3072x2048.png": {
+    "bytes": 6771122,
+    "sha256": "e351b8b735806baa063a5bf74acd4fdb593589ff21e4f61a24585f53abcc9b0f"
+  },
+  "comparison/three_directions.png": {
+    "bytes": 1984929,
+    "sha256": "6bd16cea94f6cb33d283948653b78fa81d7a032547cad3eb8ca2e02cecc3f61f"
+  },
+  "DIRECTIONS.md": {
+    "bytes": 5594,
+    "sha256": "5873bea78629e959dda43d7c565c5536ce7621f5b8c6a5b6cb133cef580accf9"
+  },
+  "HEXAGRAM_CHECK.json": {
+    "bytes": 1792,
+    "sha256": "c6ce8290058935bdaecce8e87c5182ff794b64e787425ba605cae6b4962e5ff5"
+  },
+  "README.md": {
+    "bytes": 1612,
+    "sha256": "112d09ada9312675f26382f214c685607f0d710d414e98629db1b8a6029f0f06"
+  }
+}
