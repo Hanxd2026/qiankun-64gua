@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.34
+version: 1.0.35
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -56,6 +56,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-VIS-000（乾卦V3模板视觉修订） | 2026-12-04 | `5dd94b9f9f67457825338a0b0f37af2a6bcd3b6e` | https://github.com/Hanxd2026/qiankun-64gua/commit/5dd94b9f9f67457825338a0b0f37af2a6bcd3b6e | 单列竖排/楷体标题/纸纹山体/六爻面板加框；报告 v1.0.1；父提交 `1afa80bc296de38ae63bcc012d89e6ba3fc0a26c` | **TEMPLATE_BUILT_PENDING_GPT_REVIEW；未批量生产** |
 | QY-VIS-B3（六爻标题局部验证） | 2026-12-04 | `32c74fb45b520deddfb6402e6182a970d291e641` | https://github.com/Hanxd2026/qiankun-64gua/commit/32c74fb45b520deddfb6402e6182a970d291e641 | B3 标题三爻→六爻局部对照、原图只读分析、固定底图技术方案；报告 `reports/B3六爻标题局部验证_2026-12-04.md`；父提交 `211583637447fcdd241cc2042abb17f0339d49af` | **B3_LOCAL_PROTOTYPE_PENDING_GPT_REVIEW；未批量** |
 | QY-VIS-B3-v2（六爻标题可运行原型） | 2026-12-04 | `61e9f9a7180eb6b1984d04525f787b23ee13f5c4` | https://github.com/Hanxd2026/qiankun-64gua/commit/61e9f9a7180eb6b1984d04525f787b23ee13f5c4 | 乾坤 B3 标题稿、固定区/八卦盘校验、6 卦结构测试；报告 `reports/B3六爻标题局部验证_v2_2026-12-04.md`；父提交 `bea9697ac1214a27aa249c64ff1eb8851b7d027d` | **B3_LOCAL_PROTOTYPE_PENDING_GPT_REVIEW；未批量** |
+| QY-VISUAL-ENGINE-001（固定视觉引擎骨架） | 2026-12-04 | `fc161bec878fecc53186e7e82d037632eba536f8` | https://github.com/Hanxd2026/qiankun-64gua/commit/fc161bec878fecc53186e7e82d037632eba536f8 | 设计变量/布局/组件/renderer/validator；报告 `reports/QY-VISUAL-ENGINE-001_固定视觉渲染引擎_2026-12-04.md`；父提交 `48851ce09da24162c48154daddc3e26d2c0edf25` | **PENDING；资产与字体未批准；未批量** |
 
 ## 使用规则
 
@@ -103,5 +104,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.32 | 2026-12-04 | 登记乾卦V3模板视觉修订 5dd94b9 | DSH-8138cdf7 |
 | 1.0.33 | 2026-12-04 | 登记 B3 六爻标题局部验证 32c74fb | DSH-8138cdf7 |
 | 1.0.34 | 2026-12-04 | 登记 B3 v2 可运行原型 61e9f9a | DSH-8138cdf7 |
+| 1.0.35 | 2026-12-04 | 登记 QY-VISUAL-ENGINE-001 fc161be | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
