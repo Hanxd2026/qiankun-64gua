@@ -1,0 +1,63 @@
+{
+  "task": "QY-COMFY-005 evidence image for GPT visual review",
+  "image_file": "chen-beef-noodles-night.png",
+  "original_source_path": "D:\\ComfyUI\\output\\Qwen_image_2.1_00005.png",
+  "original_source_filename": "Qwen_image_2.1_00005.png",
+  "image_sha256": "3b68152b9344b1da8154362116f7920224355e7dc5b4ad4814304e857c15e5bd",
+  "bytes": 1803476,
+  "dimensions": [
+    1376,
+    768
+  ],
+  "format": "PNG",
+  "workflow_file": "chen-beef-noodles-night.workflow.json",
+  "api_prompt_file": "chen-beef-noodles-night.api-prompt.json",
+  "models": {
+    "unet": {
+      "name": "qwen_image_2.1_int8_convrot.safetensors",
+      "sha256": "cb74113cb03faecd79611b01fd7fd642f0aa60d6f0b95086abee214d75eaa57d"
+    },
+    "clip": {
+      "name": "qwen3vl_8b_w4a8.safetensors",
+      "sha256": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb"
+    },
+    "vae": {
+      "name": "qwen_image_2.1_vae_bf16.safetensors",
+      "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+    },
+    "prompt_rewriter_clip": {
+      "name": "qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+      "sha256": "9182abae56fe05459840a86d22abd21f972061c92fce032630af680c8c5178d3"
+    }
+  },
+  "prompt": "傍晚的老街巷口，一家亮着暖黄灯光的小面馆，手写招牌上写着\"老陈牛肉面\"，\n玻璃窗上冒着热气，一位穿红色围裙的老板正在灶台前下面条，\n巷子里有骑自行车路过的行人，地面倒映着霓虹灯光，\n电影感构图，35mm 胶片质感，浅景深，温暖的生活气息",
+  "negative_prompt": "",
+  "seed": 447606998181262,
+  "steps": 25,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "denoise": 1.0,
+  "resolution_selector": {
+    "aspect_ratio": "16:9 (Widescreen)",
+    "megapixels": 1.0,
+    "multiple": 8
+  },
+  "latent_size": [
+    1376,
+    768
+  ],
+  "text_encode_resolution": 1024,
+  "save": {
+    "node": "SaveImageAdvanced",
+    "format": "png",
+    "bit_depth": "8-bit",
+    "color_space": "sRGB"
+  },
+  "notes": [
+    "Original image copied byte-for-byte; no re-generation, no compression, no editing.",
+    "Prompt is from ComfySwitchNode on_false (switch=false); TextGenerate branch was not selected.",
+    "Negative prompt is empty in the original workflow.",
+    "Workflow JSON is the embedded UI workflow; api-prompt.json is the embedded executable prompt graph."
+  ]
+}
