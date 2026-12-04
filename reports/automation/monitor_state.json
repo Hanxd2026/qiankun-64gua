@@ -1,35 +1,53 @@
 {
   "branch": "main",
   "gpt_trigger": "NOT_IMPLEMENTED",
-  "last_check_at": "2026-12-03T12:31:15.517616+08:00",
+  "last_check_at": "2026-12-04T13:40:32.334744+08:00",
   "last_commit": {
-    "committed_at": "2026-12-03T04:19:57Z",
+    "committed_at": "2026-12-04T05:27:38Z",
     "files": [
       {
-        "additions": 1,
-        "deletions": 1,
-        "filename": "docs/tasks/QY-AUTO-002.md",
-        "status": "modified"
+        "additions": 229,
+        "deletions": 0,
+        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.api-prompt.json",
+        "status": "added"
       },
       {
-        "additions": 4,
-        "deletions": 1,
-        "filename": "reports/REVIEW-ANCHORS.md",
-        "status": "modified"
+        "additions": 46,
+        "deletions": 0,
+        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.md",
+        "status": "added"
+      },
+      {
+        "additions": 63,
+        "deletions": 0,
+        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.metadata.json",
+        "status": "added"
+      },
+      {
+        "additions": 0,
+        "deletions": 0,
+        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.png",
+        "status": "added"
+      },
+      {
+        "additions": 1811,
+        "deletions": 0,
+        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.workflow.json",
+        "status": "added"
       }
     ],
     "files_truncated": false,
-    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3",
-    "message": "docs(QY-AUTO-002): 回填设计方案 SHA 与锚点",
+    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/0eccbec8921bcac24a1065377cf196a561c3efdd",
+    "message": "docs: 提供老陈牛肉面夜景原图及生成参数",
     "parent_shas": [
-      "1c6b788bd176c8ec5a13d0df4073d4cc52cd9c5c"
+      "96b11a1a96b870ab6a0ce5b617b5a48fe7894699"
     ],
-    "sha": "1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3"
+    "sha": "0eccbec8921bcac24a1065377cf196a561c3efdd"
   },
-  "last_processed_sha": "1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3",
+  "last_processed_sha": "0eccbec8921bcac24a1065377cf196a561c3efdd",
   "last_result": "NEW_COMMIT",
-  "last_seen_sha": "1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3",
-  "pending_review_sha": "1d28ef0418c47df5f3cd1325c2f5d8ff96cd2ae3",
+  "last_seen_sha": "0eccbec8921bcac24a1065377cf196a561c3efdd",
+  "pending_review_sha": "0eccbec8921bcac24a1065377cf196a561c3efdd",
   "pending_review_status": "GPT_REVIEW_PENDING",
   "repo": "Hanxd2026/qiankun-64gua",
   "schema_version": 1
