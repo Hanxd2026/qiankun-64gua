@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "name": "baseline_sha256_dimensions",
+      "ok": true,
+      "sha256": "f73541364095fab38aebf3495b3401cc783f7da6f6d5e183c8c10d6187732921",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "name": "bagua_positions_and_trigrams",
+      "ok": true,
+      "places": 8
+    },
+    {
+      "name": "content_separation",
+      "ok": true,
+      "qian_only_checked": 7
+    },
+    {
+      "name": "qian_svg_layers_and_hexagram",
+      "ok": true,
+      "hexagram_rects": 6,
+      "title_symbol_rects": 3,
+      "layers": 9
+    },
+    {
+      "name": "kun_svg_layers_and_hexagram",
+      "ok": true,
+      "hexagram_rects": 12,
+      "title_symbol_rects": 6,
+      "layers": 9
+    },
+    {
+      "name": "qian_png_1536x1024",
+      "ok": true,
+      "sha256": "46a3b4797dd339d4deacc778eac8b8dcd8c48cffdd5baa207002e770d22828ba",
+      "bytes": 406479
+    },
+    {
+      "name": "kun_png_1536x1024",
+      "ok": true,
+      "sha256": "8110c8ff88edc64eaec9ba93b4d6f9613788380366d4abe2d034ff2607c4c272",
+      "bytes": 414484
+    }
+  ],
+  "ok": true
+}

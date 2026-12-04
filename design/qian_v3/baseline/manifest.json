@@ -1,0 +1,31 @@
+{
+  "baseline_name": "乾卦封面_八卦结构程序重绘_v3_乾卦标题修正.png",
+  "baseline_sha256": "f73541364095fab38aebf3495b3401cc783f7da6f6d5e183c8c10d6187732921",
+  "width": 1536,
+  "height": 1024,
+  "format": "PNG",
+  "color_space": "RGB",
+  "source_status": "ORIGINAL_SOURCE_NOT_FOUND",
+  "source_note": "用户确认的V3仅有PNG；未找到原始SVG/HTML/Canvas源文件。本目录的矢量模板是依据该PNG重建的视觉参考实现，不得声称为V3原始绘制源文件。",
+  "colors": {
+    "ink": "#0B0B0F",
+    "gold": "#D4AF37",
+    "moon": "#F5F1E8",
+    "cinnabar": "#C0392B"
+  },
+  "line_widths_px": {
+    "main": 4,
+    "secondary": 2,
+    "dotted": 1
+  },
+  "bagua_positions": [
+    {"name": "乾", "angle": -90, "rotation": 0},
+    {"name": "巽", "angle": -45, "rotation": 45},
+    {"name": "坎", "angle": 0, "rotation": 90},
+    {"name": "艮", "angle": 45, "rotation": 135},
+    {"name": "坤", "angle": 90, "rotation": 180},
+    {"name": "震", "angle": 135, "rotation": 225},
+    {"name": "离", "angle": 180, "rotation": 270},
+    {"name": "兑", "angle": 225, "rotation": 315}
+  ]
+}
