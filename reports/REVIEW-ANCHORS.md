@@ -1,7 +1,7 @@
 ---
 doc_id: QY-REPORT-ANCHORS
 title: 审查锚点台账（task → commit SHA）
-version: 1.0.31
+version: 1.0.32
 date: 2026-12-02
 status: REVIEW_PENDING
 owner: DSH
@@ -53,6 +53,7 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | QY-PROD-GATE-001（产品制作启动条件核验） | 2026-12-03 | `adcdd076274bf9be9778cc0128d8b447de599d44` | https://github.com/Hanxd2026/qiankun-64gua/commit/adcdd076274bf9be9778cc0128d8b447de599d44 | `reports/产品制作启动条件核验报告_2026-12-03.md` v1.0.0（只读核验，非开工批准） | **QY-TEAM-001 UNKNOWN；数据/C-01/仓库审批 BLOCKED；不构成产品启动批准** |
 | QY-PROD-GATE-001（产品制作启动条件核验 v1.0.1） | 2026-12-03 | `f8e42912fa2ad02e3fe44e5b09f8680f134e2078` | https://github.com/Hanxd2026/qiankun-64gua/commit/f8e42912fa2ad02e3fe44e5b09f8680f134e2078 | `reports/产品制作启动条件核验报告_2026-12-03.md` v1.0.1；原始六项P1追溯+64卦差异机器输出；父提交 `1eab395ae527418493f35a3705ae8c0bc26b3c95` | **六项P1均 OPEN；QY-TEAM-001 未 PASS；不构成启动批准** |
 | QY-VIS-000（乾卦V3基准/64卦模板） | 2026-12-04 | `b788de80e73170c60ee14328c8b8003d3f274932` | https://github.com/Hanxd2026/qiankun-64gua/commit/b788de80e73170c60ee14328c8b8003d3f274932 | 乾卦V3基准归档、分层SVG模板、八卦/六爻组件、坤卦试验稿；报告 `reports/乾卦V3基准冻结与64卦模板_2026-12-04.md`；父提交 `2c42c78932569c352eab710755a71fd7246c5a88` | **TEMPLATE_BUILT_PENDING_GPT_REVIEW；未批量生产** |
+| QY-VIS-000（乾卦V3模板视觉修订） | 2026-12-04 | `5dd94b9f9f67457825338a0b0f37af2a6bcd3b6e` | https://github.com/Hanxd2026/qiankun-64gua/commit/5dd94b9f9f67457825338a0b0f37af2a6bcd3b6e | 单列竖排/楷体标题/纸纹山体/六爻面板加框；报告 v1.0.1；父提交 `1afa80bc296de38ae63bcc012d89e6ba3fc0a26c` | **TEMPLATE_BUILT_PENDING_GPT_REVIEW；未批量生产** |
 
 ## 使用规则
 
@@ -97,5 +98,6 @@ scope: DSH→GPT 交付的 commit 锚点登记
 | 1.0.29 | 2026-12-03 | 登记产品制作启动条件核验报告 adcdd07 | DSH-8138cdf7 |
 | 1.0.30 | 2026-12-03 | 登记产品核验报告 v1.0.1 补正 f8e4291（父 1eab395） | DSH-8138cdf7 |
 | 1.0.31 | 2026-12-04 | 登记乾卦V3基准/64卦模板 b788de8 | DSH-8138cdf7 |
+| 1.0.32 | 2026-12-04 | 登记乾卦V3模板视觉修订 5dd94b9 | DSH-8138cdf7 |
 
 > 签署：DSH-8138cdf7 · 2026-12-02
