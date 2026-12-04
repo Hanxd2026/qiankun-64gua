@@ -1,0 +1,960 @@
+{
+  "roots": [
+    "E:\\ComfyUI_Wan\\models",
+    "D:\\Comfy-Desktop\\ComfyUI-Shared\\models",
+    "D:\\ComfyUI\\models"
+  ],
+  "unique_files": 40,
+  "categories": {
+    "audio_encoders": 4,
+    "checkpoints": 3,
+    "clip": 1,
+    "diffusion_models": 9,
+    "loras": 5,
+    "model_patches": 1,
+    "text_encoders": 6,
+    "upscale_models": 3,
+    "vae": 8
+  },
+  "models": [
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\audio_encoders\\wav2vec2_large_english_fp16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\audio_encoders\\wav2vec2_large_english_fp16.safetensors",
+      "category": "audio_encoders",
+      "name": "wav2vec2_large_english_fp16.safetensors",
+      "bytes": 630997322,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 52224,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 424,
+        "sample": [
+          "lm_head.bias",
+          "lm_head.weight",
+          "wav2vec2.encoder.layer_norm.bias",
+          "wav2vec2.encoder.layer_norm.weight",
+          "wav2vec2.encoder.layers.0.attention.k_proj.bias"
+        ]
+      }
+    },
+    {
+      "root": "D:\\ComfyUI\\models",
+      "path": "D:\\ComfyUI\\models\\audio_encoders\\wav2vec2_large_english_fp16.safetensors",
+      "realpath": "D:\\ComfyUI\\models\\audio_encoders\\wav2vec2_large_english_fp16.safetensors",
+      "category": "audio_encoders",
+      "name": "wav2vec2_large_english_fp16.safetensors",
+      "bytes": 630997322,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 52224,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 424,
+        "sample": [
+          "lm_head.bias",
+          "lm_head.weight",
+          "wav2vec2.encoder.layer_norm.bias",
+          "wav2vec2.encoder.layer_norm.weight",
+          "wav2vec2.encoder.layers.0.attention.k_proj.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\audio_encoders\\wav2vec2-chinese-base_fp16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\audio_encoders\\wav2vec2-chinese-base_fp16.safetensors",
+      "category": "audio_encoders",
+      "name": "wav2vec2-chinese-base_fp16.safetensors",
+      "bytes": 190115368,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 26144,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 218,
+        "sample": [
+          "project_hid.bias",
+          "project_hid.weight",
+          "project_q.bias",
+          "project_q.weight",
+          "quantizer.codevectors"
+        ]
+      }
+    },
+    {
+      "root": "D:\\ComfyUI\\models",
+      "path": "D:\\ComfyUI\\models\\audio_encoders\\wav2vec2-chinese-base_fp16.safetensors",
+      "realpath": "D:\\ComfyUI\\models\\audio_encoders\\wav2vec2-chinese-base_fp16.safetensors",
+      "category": "audio_encoders",
+      "name": "wav2vec2-chinese-base_fp16.safetensors",
+      "bytes": 190115368,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 26144,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 218,
+        "sample": [
+          "project_hid.bias",
+          "project_hid.weight",
+          "project_q.bias",
+          "project_q.weight",
+          "quantizer.codevectors"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\checkpoints\\ace_step_1.5_turbo_aio.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\checkpoints\\ace_step_1.5_turbo_aio.safetensors",
+      "category": "checkpoints",
+      "name": "ace_step_1.5_turbo_aio.safetensors",
+      "bytes": 10025478736,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 302128,
+        "arch": null,
+        "metadata": {
+          "workflow": "{\"id\": \"88ac5dad-efd7-40bb-84fe-fbaefdee1fa9\", \"revision\": 0, \"last_node_id\": 96, \"last_link_id\": 237, \"nodes\": [{\"id\": 47, \"type\": \"ConditioningZeroOut\", \"pos\": [730.2808837890625, 431.58428955078125], \"size\": [204.134765625, 26], \"flags\": {}, \"order\": 27, \"mode\": 0, \"inputs\": [{\"name\": \"conditioning\", \"type\": \"CONDITIONING\", \"link\": 167}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": [119]}], \"properties\": {\"Node name for S&R\": \"ConditioningZeroOut\"}, \"widgets_values\": []}, {\"id\": 63, \"type\": \"SaveAudioMP3\", \"pos\": [1544.0872802734375, 270.2671203613281], \"size\": [270, 136], \"flags\": {}, \"order\": 30, \"mode\": 4, \"inputs\": [{\"name\": \"audio\", \"type\": \"AUDIO\", \"link\": 150}], \"outputs\": [], \"properties\": {\"Node name for S&R\": \"SaveAudioMP3\"}, \"widgets_values\": [\"audio/ComfyUI\", \"320k\"]}, {\"id\": 66, \"type\": \"SaveAudioOpus\", \"pos\": [1541.13330078125, 478.71209716796875], \"size\": [271.0503234863281, 136], \"flags\": {}, \"order\": 31, \"mode\": 4, \"inputs\": [{\"name\": \"audio\", \"type\": \"AUDIO\", \"link\": 155}], \"outputs\": [], \"properties\": {\"Node name for S&R\": \"SaveAudioOpus\"}, \"widgets_values\": [\"audio/ComfyUI\", \"128k\"]}, {\"id\": 72, \"type\": \"EmptyLatentAudio\", \"pos\": [698.6235426852832, 622.0394392127162], \"size\": [270, 82], \"flags\": {}, \"order\": 0, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"EmptyLatentAudio\"}, \"widgets_values\": [129.8, 1]}, {\"id\": 45, \"type\": \"ModelSamplingSD3\", \"pos\": [646.38037109375, -156.5105743408203], \"size\": [270, 58], \"flags\": {}, \"order\": 23, \"mode\": 4, \"inputs\": [{\"name\": \"model\", \"type\": \"MODEL\", \"link\": 157}], \"outputs\": [{\"name\": \"MODEL\", \"type\": \"MODEL\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"ModelSamplingSD3\"}, \"widgets_values\": [5.000000000000001]}, {\"id\": 70, \"type\": \"CLIPLoader\", \"pos\": [-61.396816374055845, 138.26344579291265], \"size\": [270, 106], \"flags\": {}, \"order\": 1, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"CLIP\", \"type\": \"CLIP\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"CLIPLoader\"}, \"widgets_values\": [\"qwen_0.6b_ace15.safetensors\", \"ace\", \"default\"]}, {\"id\": 83, \"type\": \"EmptyLatentAudio\", \"pos\": [1067.6194120493926, 579.5361635719238], \"size\": [270, 82], \"flags\": {}, \"order\": 2, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"EmptyLatentAudio\"}, \"widgets_values\": [100, 1]}, {\"id\": 74, \"type\": \"SaveAudio\", \"pos\": [1904.8821590606076, -205.42870794629695], \"size\": [443.3929798197714, 112], \"flags\": {}, \"order\": 3, \"mode\": 4, \"inputs\": [{\"name\": \"audio\", \"type\": \"AUDIO\", \"link\": null}], \"outputs\": [], \"properties\": {}, \"widgets_values\": [\"audio/ComfyUI\"]}, {\"id\": 81, \"type\": \"TextEncodeAceStepAudio\", \"pos\": [735.7241691837856, -758.2900479838363], \"size\": [437.281005859375, 419.4417419433594], \"flags\": {}, \"order\": 16, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 189}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio\"}, \"widgets_values\": [\"rap music cute girl voice\\n# Metas\\nbpm: 120\\nduration: 124\\nkeyscale: F# major\\ntimesignature: 2\", \"# Lyric\\n[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", 1.0000000000000002]}, {\"id\": 18, \"type\": \"VAEDecodeAudio\", \"pos\": [1400.3668342039964, 78.07198049931141], \"size\": [164.2388671875, 46], \"flags\": {}, \"order\": 29, \"mode\": 0, \"inputs\": [{\"name\": \"samples\", \"type\": \"LATENT\", \"link\": 199}, {\"name\": \"vae\", \"type\": \"VAE\", \"link\": 158}], \"outputs\": [{\"name\": \"AUDIO\", \"type\": \"AUDIO\", \"links\": [150, 155, 160, 188, 195]}], \"properties\": {\"Node name for S&R\": \"VAEDecodeAudio\"}, \"widgets_values\": []}, {\"id\": 82, \"type\": \"EmptyLatentAudio\", \"pos\": [1088.7917299019343, 400.84714509597023], \"size\": [270, 82], \"flags\": {}, \"order\": 4, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"EmptyLatentAudio\"}, \"widgets_values\": [239.84, 1]}, {\"id\": 73, \"type\": \"EmptyLatentAudio\", \"pos\": [911.990092438392, 746.5758335584085], \"size\": [270, 82], \"flags\": {}, \"order\": 5, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"EmptyLatentAudio\"}, \"widgets_values\": [142.58, 1]}, {\"id\": 76, \"type\": \"Reroute\", \"pos\": [1098.0976199604518, -97.30494438466269], \"size\": [75, 26], \"flags\": {}, \"order\": 25, \"mode\": 0, \"inputs\": [{\"name\": \"\", \"type\": \"*\", \"link\": 232}], \"outputs\": [{\"name\": \"\", \"type\": \"CONDITIONING\", \"links\": [167, 207]}], \"properties\": {\"showOutputText\": false, \"horizontal\": false}}, {\"id\": 87, \"type\": \"CLIPTextEncode\", \"pos\": [1373.609005729461, -272.75452339087303], \"size\": [400, 200], \"flags\": {}, \"order\": 18, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 202}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"CLIPTextEncode\"}, \"widgets_values\": [\"epic violin japanese fennec girl with a beautiful soft voice the music is fast and epic\"]}, {\"id\": 14, \"type\": \"TextEncodeAceStepAudio\", \"pos\": [579.173583984375, -45.099178314208984], \"size\": [437.281005859375, 419.4417419433594], \"flags\": {}, \"order\": 15, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 178}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio\"}, \"widgets_values\": [\"epic violin japanese fennec girl with a beautiful soft voice the music is fast and epic\", \"[Intro]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", 1.0000000000000002]}, {\"id\": 67, \"type\": \"Note\", \"pos\": [110.51352896652067, -203.4317138470471], \"size\": [296.49566650390625, 142.97421264648438], \"flags\": {}, \"order\": 6, \"mode\": 0, \"inputs\": [], \"outputs\": [], \"properties\": {}, \"widgets_values\": [\"Lower the tonemap multiplier if you want the voices to be less loud.\"], \"color\": \"#432\", \"bgcolor\": \"#653\"}, {\"id\": 71, \"type\": \"PreviewAudio\", \"pos\": [1905.8034484420339, -31.444406242426197], \"size\": [454.6458214147576, 88], \"flags\": {}, \"order\": 32, \"mode\": 4, \"inputs\": [{\"name\": \"audio\", \"type\": \"AUDIO\", \"link\": 160}], \"outputs\": [], \"properties\": {\"Node name for S&R\": \"PreviewAudio\"}, \"widgets_values\": []}, {\"id\": 89, \"type\": \"TextEncodeAceStepAudio1.5\", \"pos\": [59.199992214584874, -842.4579717700412], \"size\": [523.5784220814944, 527.3076237876844], \"flags\": {}, \"order\": 20, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 210}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio1.5\"}, \"widgets_values\": [\"anime opening song rap cute anime girl with massive fennec ears\", \"[Intro]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", 6, \"fixed\", 120, 120, \"2\", \"en\", \"C major\"]}, {\"id\": 92, \"type\": \"TextEncodeAceStepAudio1.5\", \"pos\": [-195.58770300817775, -1756.2732281261976], \"size\": [523.5784220814944, 527.3076237876844], \"flags\": {}, \"order\": 7, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": null}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio1.5\"}, \"widgets_values\": [\"j-rock anime music with a cute anime girl with fennec ears singing heavy metal guitar with drums\", \"[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", 8, \"fixed\", 120, 120, \"2\", \"en\", \"C major\"]}, {\"id\": 75, \"type\": \"TextEncodeAceStepAudio\", \"pos\": [1286.7012778478331, -1215.3027930114392], \"size\": [437.281005859375, 419.4417419433594], \"flags\": {}, \"order\": 17, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 191}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio\"}, \"widgets_values\": [\"An explosive fusion of J-rock and speed metal, this track launches with a blistering, harmonized guitar and synth arpeggio before slamming into a high-octane verse. The instrumentation is relentlessly dense, featuring shredding, heavily distorted guitars executing technical riffs and a screaming lead guitar delivering a virtuosic solo filled with rapid-fire runs. A powerful, high-pitched female vocal soars over the mix with an energetic, almost frantic delivery. The rhythm section is a powerhouse, driven by a constant double-bass drum pattern and a tight, driving bassline. The arrangement is punctuated by brief, chiptune-esque synth flourishes and dynamic shifts, maintaining an intense, breathless pace from start to finish.\\n# Metas\\nbpm: 100\\nduration: 124\\nkeyscale: F# major\\ntimesignature: 2\", \"# Lyric\\n[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Guitar Solo]\\n\\n[Verse 2]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Outro - Guitar Riff & Final Chord]\", 1.0000000000000002]}, {\"id\": 79, \"type\": \"TextEncodeAceStepAudio\", \"pos\": [1838.3377479934854, -868.4558769046444], \"size\": [437.281005859375, 419.4417419433594], \"flags\": {}, \"order\": 8, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": null}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio\"}, \"widgets_values\": [\"# Instruction\\nGenerate audio semantic tokens based on the given conditions:\\n\\n# Caption\\nAn explosive fusion of J-rock and speed metal, this track launches with a blistering, harmonized guitar and synth arpeggio before slamming into a high-octane verse. The instrumentation is relentlessly dense, featuring shredding, heavily distorted guitars executing technical riffs and a screaming lead guitar delivering a virtuosic solo filled with rapid-fire runs. A powerful, high-pitched female vocal soars over the mix with an energetic, almost frantic delivery. The rhythm section is a powerhouse, driven by a constant double-bass drum pattern and a tight, driving bassline. The arrangement is punctuated by brief, chiptune-esque synth flourishes and dynamic shifts, maintaining an intense, breathless pace from start to finish.\\n\\n# Metas\\n- bpm: 100\\n- timesignature: 2\\n- keyscale: F# major\\n- duration: 124 seconds\\n\", \"# Languages\\nja\\n\\n# Lyric\\n[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Guitar Solo]\\n\\n[Verse 2]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Outro - Guitar Riff & Final Chord]\", 1.0000000000000002]}, {\"id\": 93, \"type\": \"TextEncodeAceStepAudio1.5\", \"pos\": [513.4526620827376, -1474.7671318397265], \"size\": [518.0371535149593, 576.3033341496032], \"flags\": {}, \"order\": 9, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": null}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio1.5\"}, \"widgets_values\": [\"j-rock anime music with a cute anime girl with fennec ears singing heavy metal guitar with drums\", \"[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", 4, \"fixed\", 120, 120, \"2\", \"ja\", \"G major\"]}, {\"id\": 85, \"type\": \"SaveAudioOpus\", \"pos\": [1903.7820029843258, 265.43556518242224], \"size\": [270, 136], \"flags\": {}, \"order\": 34, \"mode\": 4, \"inputs\": [{\"name\": \"audio\", \"type\": \"AUDIO\", \"link\": 195}], \"outputs\": [], \"properties\": {\"Node name for S&R\": \"SaveAudioOpus\"}, \"widgets_values\": [\"audio/ComfyUI\", \"192k\"]}, {\"id\": 3, \"type\": \"KSampler\", \"pos\": [1040, 90], \"size\": [329.39477481889753, 262], \"flags\": {}, \"order\": 28, \"mode\": 0, \"inputs\": [{\"name\": \"model\", \"type\": \"MODEL\", \"link\": 175}, {\"name\": \"positive\", \"type\": \"CONDITIONING\", \"link\": 207}, {\"name\": \"negative\", \"type\": \"CONDITIONING\", \"link\": 119}, {\"name\": \"latent_image\", \"type\": \"LATENT\", \"link\": 233}], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"slot_index\": 0, \"links\": [199]}], \"properties\": {\"Node name for S&R\": \"KSampler\"}, \"widgets_values\": [13, \"fixed\", 8, 1, \"euler_ancestral\", \"simple\", 1]}, {\"id\": 88, \"type\": \"TextEncodeAceStepAudio\", \"pos\": [1289.1389174659307, -746.2824098788187], \"size\": [437.281005859375, 419.4417419433594], \"flags\": {}, \"order\": 19, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 205}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio\"}, \"widgets_values\": [\"An explosive fusion of J-rock and speed metal, this track launches with a blistering, harmonized guitar and synth arpeggio before slamming into a high-octane verse. The instrumentation is relentlessly dense, featuring shredding, heavily distorted guitars executing technical riffs and a screaming lead guitar delivering a virtuosic solo filled with rapid-fire runs. A powerful, high-pitched female vocal soars over the mix with an energetic, almost frantic delivery. The rhythm section is a powerhouse, driven by a constant double-bass drum pattern and a tight, driving bassline. The arrangement is punctuated by brief, chiptune-esque synth flourishes and dynamic shifts, maintaining an intense, breathless pace from start to finish.\\n\", \"[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Guitar Solo]\\n\\n[Verse 2]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Outro - Guitar Riff & Final Chord]\", 1.0000000000000002]}, {\"id\": 90, \"type\": \"EmptyLatentAudio\", \"pos\": [1238.3614632246756, 745.5268624229848], \"size\": [270, 82], \"flags\": {}, \"order\": 10, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"EmptyLatentAudio\"}, \"widgets_values\": [280, 1]}, {\"id\": 95, \"type\": \"TextEncodeAceStepAudio1.5\", \"pos\": [1970.9722671500185, -2013.735750489806], \"size\": [611.9184354063266, 679.7643386829468], \"flags\": {}, \"order\": 22, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 223}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": []}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio1.5\"}, \"widgets_values\": [\"A Kawaii Metal song titled \\\"Mimi-Mimi Radar\\\" that mixes aggressive, down-tuned heavy metal guitars with soft, whispery vocals (ASMR-style). The singer is a girl with long wavy blonde hair, blue eyes, massive fennec fox ears, and a giant fluffy tail, wearing a comfortable oversized lavender hoodie.\\n\", \"[Instrumental - Heavy double-kick drum start]\\nFennec... Fennec... Yeah!\\n\\n[Verse 1]\\n\\u3086\\u3089\\u3086\\u3089\\u63fa\\u308c\\u308b\\n\\u91d1\\u8272\\u306e\\u6ce2 \\u30aa\\u30fc\\u30d0\\u30fc\\u30b5\\u30a4\\u30ba\\n\\u5305\\u307e\\u308c\\u305f\\u3044 \\u9752\\u3044\\u77b3\\u3067\\u3000\\u541b\\u3092\\u898b\\u3066\\u308b \\u7802\\u6f20\\u3058\\u3083\\u306a\\u3044\\u3051\\u3069\\u3000\\u6691\\u3044\\u306a\\n\\n[Pre-Chorus] \\u30d4\\u30af\\u30d4\\u30af\\u52d5\\u304f\\u3000\\u5927\\u304d\\u306a\\u30a2\\u30f3\\u30c6\\u30ca \\u541b\\u306e\\u5fc3\\u62cd\\u6570\\u3000\\u805e\\u3053\\u3048\\u3061\\u3083\\u3046\\u3088 \\u96a0\\u3057\\u4e8b\\u306f\\u3000\\u3067\\u304d\\u306a\\u3044\\u306e\\n\\n[Chorus] Fennec! Fennec! \\u805e\\u304b\\u305b\\u3066\\u3088 \\u3082\\u3075\\u3082\\u3075\\u30b7\\u30c3\\u30dd\\u3000\\u5927\\u65cb\\u98a8 Fennec! Fennec! \\u9003\\u3052\\u306a\\u3044\\u3067 \\u3053\\u306e\\u90e8\\u5c4b\\u3067\\u3000\\u30b4\\u30ed\\u30b4\\u30ed\\u3057\\u305f\\u3044\\u3060\\u3051\\n\\n[Verse 2] \\u3042\\u304f\\u3073\\u304c\\u51fa\\u3061\\u3083\\u3046\\u3000\\u5348\\u5f8c3\\u6642 \\u30e9\\u30d9\\u30f3\\u30c0\\u30fc\\u8272\\u306e\\u3000\\u30d1\\u30fc\\u30ab\\u30fc\\u3067 \\u91d1\\u8272\\u306e\\u9aea\\u3000\\u7d61\\u307e\\u308b\\u304f\\u3089\\u3044 \\u6fc0\\u3057\\u3044\\u30ea\\u30ba\\u30e0\\u3000\\u597d\\u304d\\u3067\\u3057\\u3087\\uff1f\\n\\n[Pre-Chorus] \\u30b5\\u30af\\u30b5\\u30af\\u6b69\\u304f\\u3000\\u7802\\u306e\\u4e0a\\u3088\\u308a \\u3075\\u304b\\u3075\\u304b\\u30d9\\u30c3\\u30c9\\u3000\\u6cf3\\u304e\\u305f\\u3044 \\u541b\\u306e\\u8db3\\u97f3\\u3000\\u8fd1\\u3065\\u304f\\u3088 \\u30b5\\u30d7\\u30e9\\u30a4\\u30ba\\u306a\\u3093\\u3066\\u3000\\u7121\\u7406\\u3060\\u304b\\u3089\\n\\n[Chorus] Fennec! Fennec! \\u3053\\u3063\\u3061\\u898b\\u3066 \\u9752\\u3044\\u77b3\\u306e\\u3000\\u30ec\\u30fc\\u30b6\\u30fc\\u30d3\\u30fc\\u30e0 Fennec! Fennec! \\u6355\\u307e\\u3048\\u3066 \\u7518\\u3044\\u304a\\u83d3\\u5b50\\u306a\\u3089\\u3000\\u98df\\u3079\\u3066\\u3042\\u3052\\u308b\\n\\n[Interlude Synthesizer and Guitar harmony section]\\n\\n[Breakdown - Music drops to slow, heavy bass. Spoken softly/ASMR] \\u306d\\u3048\\u3001\\u77e5\\u3063\\u3066\\u308b\\uff1f \\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u306e\\u8033\\u306f\\u306d... \\u5730\\u4e2d\\u306e\\u97f3\\u3082... \\u5168\\u90e8\\u3001\\u805e\\u3053\\u3048\\u308b\\u3093\\u3060\\u3088\\u3002 \\u541b\\u306e\\u5618\\u3082\\u3001\\u5168\\u90e8\\u3002 \\u9003\\u3052\\u3089\\u308c\\u306a\\u3044\\u3088\\u3002\\n\\n[Guitar Solo - Fast, neo-classical heavy metal solo]\\n\\n[Bridge] \\u3075\\u308f\\u3075\\u308f\\u306a\\u3000\\u5922\\u306e\\u4e2d \\u91cd\\u305f\\u3044\\u30b7\\u30c3\\u30dd\\u3000\\u62b1\\u304d\\u3057\\u3081\\u3066 \\u307e\\u3060\\u7720\\u3044\\u3051\\u3069... \\u8d77\\u304d\\u3066\\u3042\\u3052\\u308b\\n\\n[Final Chorus] Fennec! Fennec! \\u611b\\u3057\\u3066\\u308b\\uff1f \\u6700\\u5927\\u7d1a\\u306e\\u3000\\u53d7\\u4fe1\\u6a5f\\u3067 Fennec! Fennec! \\u30ad\\u30e3\\u30c3\\u30c1\\u3059\\u308b \\u541b\\u306e\\u300c\\u597d\\u304d\\u300d\\u3092\\u3000\\u9003\\u3055\\u306a\\u3044\\n\\nFennec! Fennec! \\u53eb\\u3093\\u3067\\u3088 \\u3082\\u3075\\u3082\\u3075\\u30b7\\u30c3\\u30dd\\u3000\\u5927\\u65cb\\u98a8 Fennec! Fennec! \\u305a\\u3063\\u3068\\u305d\\u3070\\u306b \\u3053\\u306e\\u90e8\\u5c4b\\u3067\\u3000\\u30b4\\u30ed\\u30b4\\u30ed\\u3057\\u3066\\u3088\\u3046\\u306d\\n\\n[Outro] \\u91d1\\u8272\\u306e\\u6ce2... \\u304a\\u3084\\u3059\\u307f...\", 14, \"fixed\", 190, 240, \"4\", \"ja\", \"E minor\"]}, {\"id\": 86, \"type\": \"EmptyLatentAudio\", \"pos\": [985.6995064132914, 917.8388196872013], \"size\": [270, 82], \"flags\": {}, \"order\": 11, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"links\": [233]}], \"properties\": {\"Node name for S&R\": \"EmptyLatentAudio\"}, \"widgets_values\": [140, 1]}, {\"id\": 94, \"type\": \"TextEncodeAceStepAudio1.5\", \"pos\": [1117.7313713968467, -1954.2903436256015], \"size\": [611.9184354063266, 679.7643386829468], \"flags\": {}, \"order\": 21, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 220}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": [232]}], \"properties\": {\"Node name for S&R\": \"TextEncodeAceStepAudio1.5\"}, \"widgets_values\": [\"A Kawaii Metal song titled \\\"Mimi-Mimi Radar\\\" that mixes aggressive, down-tuned heavy metal guitars with soft, whispery vocals (ASMR-style). The singer is a girl with long wavy blonde hair, blue eyes, massive fennec fox ears, and a giant fluffy tail, wearing a comfortable oversized lavender hoodie.\\n\", \"[Instrumental - Heavy double-kick drum start]\\nFennec... Fennec... Yeah!\\n\\n[Verse 1]\\n\\u3086\\u3089\\u3086\\u3089\\u63fa\\u308c\\u308b\\n\\u91d1\\u8272\\u306e\\u6ce2 \\u30aa\\u30fc\\u30d0\\u30fc\\u30b5\\u30a4\\u30ba\\n\\u5305\\u307e\\u308c\\u305f\\u3044 \\u9752\\u3044\\u77b3\\u3067\\u3000\\u541b\\u3092\\u898b\\u3066\\u308b \\u7802\\u6f20\\u3058\\u3083\\u306a\\u3044\\u3051\\u3069\\u3000\\u6691\\u3044\\u306a\\n\\n[Pre-Chorus] \\u30d4\\u30af\\u30d4\\u30af\\u52d5\\u304f\\u3000\\u5927\\u304d\\u306a\\u30a2\\u30f3\\u30c6\\u30ca \\u541b\\u306e\\u5fc3\\u62cd\\u6570\\u3000\\u805e\\u3053\\u3048\\u3061\\u3083\\u3046\\u3088 \\u96a0\\u3057\\u4e8b\\u306f\\u3000\\u3067\\u304d\\u306a\\u3044\\u306e\\n\\n[Chorus] Fennec! Fennec! \\u805e\\u304b\\u305b\\u3066\\u3088 \\u3082\\u3075\\u3082\\u3075\\u30b7\\u30c3\\u30dd\\u3000\\u5927\\u65cb\\u98a8 Fennec! Fennec! \\u9003\\u3052\\u306a\\u3044\\u3067 \\u3053\\u306e\\u90e8\\u5c4b\\u3067\\u3000\\u30b4\\u30ed\\u30b4\\u30ed\\u3057\\u305f\\u3044\\u3060\\u3051\\n\\n[Verse 2] \\u3042\\u304f\\u3073\\u304c\\u51fa\\u3061\\u3083\\u3046\\u3000\\u5348\\u5f8c3\\u6642 \\u30e9\\u30d9\\u30f3\\u30c0\\u30fc\\u8272\\u306e\\u3000\\u30d1\\u30fc\\u30ab\\u30fc\\u3067 \\u91d1\\u8272\\u306e\\u9aea\\u3000\\u7d61\\u307e\\u308b\\u304f\\u3089\\u3044 \\u6fc0\\u3057\\u3044\\u30ea\\u30ba\\u30e0\\u3000\\u597d\\u304d\\u3067\\u3057\\u3087\\uff1f\\n\\n[Pre-Chorus] \\u30b5\\u30af\\u30b5\\u30af\\u6b69\\u304f\\u3000\\u7802\\u306e\\u4e0a\\u3088\\u308a \\u3075\\u304b\\u3075\\u304b\\u30d9\\u30c3\\u30c9\\u3000\\u6cf3\\u304e\\u305f\\u3044 \\u541b\\u306e\\u8db3\\u97f3\\u3000\\u8fd1\\u3065\\u304f\\u3088 \\u30b5\\u30d7\\u30e9\\u30a4\\u30ba\\u306a\\u3093\\u3066\\u3000\\u7121\\u7406\\u3060\\u304b\\u3089\\n\\n[Chorus] Fennec! Fennec! \\u3053\\u3063\\u3061\\u898b\\u3066 \\u9752\\u3044\\u77b3\\u306e\\u3000\\u30ec\\u30fc\\u30b6\\u30fc\\u30d3\\u30fc\\u30e0 Fennec! Fennec! \\u6355\\u307e\\u3048\\u3066 \\u7518\\u3044\\u304a\\u83d3\\u5b50\\u306a\\u3089\\u3000\\u98df\\u3079\\u3066\\u3042\\u3052\\u308b\\n\\n[Interlude Synthesizer and Guitar harmony section]\\n\\n[Breakdown - Music drops to slow, heavy bass. Spoken softly/ASMR] \\u306d\\u3048\\u3001\\u77e5\\u3063\\u3066\\u308b\\uff1f \\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u306e\\u8033\\u306f\\u306d... \\u5730\\u4e2d\\u306e\\u97f3\\u3082... \\u5168\\u90e8\\u3001\\u805e\\u3053\\u3048\\u308b\\u3093\\u3060\\u3088\\u3002 \\u541b\\u306e\\u5618\\u3082\\u3001\\u5168\\u90e8\\u3002 \\u9003\\u3052\\u3089\\u308c\\u306a\\u3044\\u3088\\u3002\\n\\n[Guitar Solo - Fast, neo-classical heavy metal solo]\\n\\n[Bridge] \\u3075\\u308f\\u3075\\u308f\\u306a\\u3000\\u5922\\u306e\\u4e2d \\u91cd\\u305f\\u3044\\u30b7\\u30c3\\u30dd\\u3000\\u62b1\\u304d\\u3057\\u3081\\u3066 \\u307e\\u3060\\u7720\\u3044\\u3051\\u3069... \\u8d77\\u304d\\u3066\\u3042\\u3052\\u308b\\n\\n[Final Chorus] Fennec! Fennec! \\u611b\\u3057\\u3066\\u308b\\uff1f \\u6700\\u5927\\u7d1a\\u306e\\u3000\\u53d7\\u4fe1\\u6a5f\\u3067 Fennec! Fennec! \\u30ad\\u30e3\\u30c3\\u30c1\\u3059\\u308b \\u541b\\u306e\\u300c\\u597d\\u304d\\u300d\\u3092\\u3000\\u9003\\u3055\\u306a\\u3044\\n\\nFennec! Fennec! \\u53eb\\u3093\\u3067\\u3088 \\u3082\\u3075\\u3082\\u3075\\u30b7\\u30c3\\u30dd\\u3000\\u5927\\u65cb\\u98a8 Fennec! Fennec! \\u305a\\u3063\\u3068\\u305d\\u3070\\u306b \\u3053\\u306e\\u90e8\\u5c4b\\u3067\\u3000\\u30b4\\u30ed\\u30b4\\u30ed\\u3057\\u3066\\u3088\\u3046\\u306d\\n\\n[Outro] \\u91d1\\u8272\\u306e\\u6ce2... \\u304a\\u3084\\u3059\\u307f...\", 20, \"fixed\", 190, 120, \"4\", \"en\", \"E minor\"]}, {\"id\": 84, \"type\": \"SaveAudio\", \"pos\": [1903.9778804454593, 106.06562266720485], \"size\": [456.03821370718015, 112], \"flags\": {}, \"order\": 33, \"mode\": 4, \"inputs\": [{\"name\": \"audio\", \"type\": \"AUDIO\", \"link\": 188}], \"outputs\": [], \"properties\": {}, \"widgets_values\": [\"audio/ComfyUI\"]}, {\"id\": 80, \"type\": \"DualCLIPLoader\", \"pos\": [-127.64702036922449, 315.4069569659532], \"size\": [532.70464044488, 140.79608111417315], \"flags\": {}, \"order\": 12, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"CLIP\", \"type\": \"CLIP\", \"links\": [178, 189, 191, 202, 205, 210, 220, 223, 234]}], \"properties\": {\"Node name for S&R\": \"DualCLIPLoader\"}, \"widgets_values\": [\"qwen_0.6b_ace15.safetensors\", \"qwen_1.7b_ace15_5hz_lm.safetensors\", \"ace\", \"default\"]}, {\"id\": 68, \"type\": \"UNETLoader\", \"pos\": [18.11488155434762, -20.75995006389458], \"size\": [374.41897679754186, 82], \"flags\": {}, \"order\": 13, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"MODEL\", \"type\": \"MODEL\", \"links\": [157, 174]}], \"properties\": {\"Node name for S&R\": \"UNETLoader\"}, \"widgets_values\": [\"acestep_v1.5_turbo.safetensors\", \"default\"]}, {\"id\": 78, \"type\": \"ModelSamplingAuraFlow\", \"pos\": [695.371282811732, -239.5478804297864], \"size\": [270, 58], \"flags\": {}, \"order\": 24, \"mode\": 0, \"inputs\": [{\"name\": \"model\", \"type\": \"MODEL\", \"link\": 174}], \"outputs\": [{\"name\": \"MODEL\", \"type\": \"MODEL\", \"links\": [175, 236]}], \"properties\": {\"Node name for S&R\": \"ModelSamplingAuraFlow\"}, \"widgets_values\": [1]}, {\"id\": 69, \"type\": \"VAELoader\", \"pos\": [362.98489666549506, 634.4930786472855], \"size\": [270, 58], \"flags\": {}, \"order\": 14, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"VAE\", \"type\": \"VAE\", \"links\": [158, 237]}], \"properties\": {\"Node name for S&R\": \"VAELoader\"}, \"widgets_values\": [\"ace_1.5_vae.safetensors\"]}, {\"id\": 96, \"type\": \"CheckpointSave\", \"pos\": [507.0176938316947, 817.1060685598761], \"size\": [270, 98], \"flags\": {}, \"order\": 26, \"mode\": 0, \"inputs\": [{\"name\": \"model\", \"type\": \"MODEL\", \"link\": 236}, {\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 234}, {\"name\": \"vae\", \"type\": \"VAE\", \"link\": 237}], \"outputs\": [], \"properties\": {\"Node name for S&R\": \"CheckpointSave\"}, \"widgets_values\": [\"checkpoints/acestep_1.5\"]}], \"links\": [[119, 47, 0, 3, 2, \"CONDITIONING\"], [150, 18, 0, 63, 0, \"AUDIO\"], [155, 18, 0, 66, 0, \"AUDIO\"], [157, 68, 0, 45, 0, \"MODEL\"], [158, 69, 0, 18, 1, \"VAE\"], [160, 18, 0, 71, 0, \"AUDIO\"], [167, 76, 0, 47, 0, \"CONDITIONING\"], [174, 68, 0, 78, 0, \"MODEL\"], [175, 78, 0, 3, 0, \"MODEL\"], [178, 80, 0, 14, 0, \"CLIP\"], [188, 18, 0, 84, 0, \"AUDIO\"], [189, 80, 0, 81, 0, \"CLIP\"], [191, 80, 0, 75, 0, \"CLIP\"], [195, 18, 0, 85, 0, \"AUDIO\"], [199, 3, 0, 18, 0, \"LATENT\"], [202, 80, 0, 87, 0, \"CLIP\"], [205, 80, 0, 88, 0, \"CLIP\"], [207, 76, 0, 3, 1, \"CONDITIONING\"], [210, 80, 0, 89, 0, \"CLIP\"], [220, 80, 0, 94, 0, \"CLIP\"], [223, 80, 0, 95, 0, \"CLIP\"], [232, 94, 0, 76, 0, \"CONDITIONING\"], [233, 86, 0, 3, 3, \"LATENT\"], [234, 80, 0, 96, 1, \"CLIP\"], [236, 78, 0, 96, 0, \"MODEL\"], [237, 69, 0, 96, 2, \"VAE\"]], \"groups\": [], \"config\": {}, \"extra\": {\"frontendVersion\": \"1.37.11\", \"workflowRendererVersion\": \"LG\", \"ds\": {\"scale\": 0.7842761518057793, \"offset\": [532.0812841244851, 1293.3208463434707]}}, \"version\": 0.4}",
+          "prompt": "{\"3\": {\"inputs\": {\"seed\": 13, \"steps\": 8, \"cfg\": 1, \"sampler_name\": \"euler_ancestral\", \"scheduler\": \"simple\", \"denoise\": 1, \"model\": [\"78\", 0], \"positive\": [\"94\", 0], \"negative\": [\"47\", 0], \"latent_image\": [\"86\", 0]}, \"class_type\": \"KSampler\", \"_meta\": {\"title\": \"KSampler\"}}, \"14\": {\"inputs\": {\"tags\": \"epic violin japanese fennec girl with a beautiful soft voice the music is fast and epic\", \"lyrics\": \"[Intro]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", \"lyrics_strength\": 1.0000000000000002, \"clip\": [\"80\", 0]}, \"class_type\": \"TextEncodeAceStepAudio\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio\"}}, \"18\": {\"inputs\": {\"samples\": [\"3\", 0], \"vae\": [\"69\", 0]}, \"class_type\": \"VAEDecodeAudio\", \"_meta\": {\"title\": \"VAE Decode Audio\"}}, \"47\": {\"inputs\": {\"conditioning\": [\"94\", 0]}, \"class_type\": \"ConditioningZeroOut\", \"_meta\": {\"title\": \"ConditioningZeroOut\"}}, \"68\": {\"inputs\": {\"unet_name\": \"acestep_v1.5_turbo.safetensors\", \"weight_dtype\": \"default\"}, \"class_type\": \"UNETLoader\", \"_meta\": {\"title\": \"Load Diffusion Model\"}}, \"69\": {\"inputs\": {\"vae_name\": \"ace_1.5_vae.safetensors\"}, \"class_type\": \"VAELoader\", \"_meta\": {\"title\": \"Load VAE\"}}, \"70\": {\"inputs\": {\"clip_name\": \"qwen_0.6b_ace15.safetensors\", \"type\": \"ace\", \"device\": \"default\"}, \"class_type\": \"CLIPLoader\", \"_meta\": {\"title\": \"Load CLIP\"}}, \"72\": {\"inputs\": {\"seconds\": 129.8, \"batch_size\": 1}, \"class_type\": \"EmptyLatentAudio\", \"_meta\": {\"title\": \"Empty Latent Audio\"}}, \"73\": {\"inputs\": {\"seconds\": 142.58, \"batch_size\": 1}, \"class_type\": \"EmptyLatentAudio\", \"_meta\": {\"title\": \"Empty Latent Audio\"}}, \"75\": {\"inputs\": {\"tags\": \"An explosive fusion of J-rock and speed metal, this track launches with a blistering, harmonized guitar and synth arpeggio before slamming into a high-octane verse. The instrumentation is relentlessly dense, featuring shredding, heavily distorted guitars executing technical riffs and a screaming lead guitar delivering a virtuosic solo filled with rapid-fire runs. A powerful, high-pitched female vocal soars over the mix with an energetic, almost frantic delivery. The rhythm section is a powerhouse, driven by a constant double-bass drum pattern and a tight, driving bassline. The arrangement is punctuated by brief, chiptune-esque synth flourishes and dynamic shifts, maintaining an intense, breathless pace from start to finish.\\n# Metas\\nbpm: 100\\nduration: 124\\nkeyscale: F# major\\ntimesignature: 2\", \"lyrics\": \"# Lyric\\n[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Guitar Solo]\\n\\n[Verse 2]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Outro - Guitar Riff & Final Chord]\", \"lyrics_strength\": 1.0000000000000002, \"clip\": [\"80\", 0]}, \"class_type\": \"TextEncodeAceStepAudio\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio\"}}, \"78\": {\"inputs\": {\"shift\": 1.0, \"model\": [\"68\", 0]}, \"class_type\": \"ModelSamplingAuraFlow\", \"_meta\": {\"title\": \"ModelSamplingAuraFlow\"}}, \"79\": {\"inputs\": {\"tags\": \"# Instruction\\nGenerate audio semantic tokens based on the given conditions:\\n\\n# Caption\\nAn explosive fusion of J-rock and speed metal, this track launches with a blistering, harmonized guitar and synth arpeggio before slamming into a high-octane verse. The instrumentation is relentlessly dense, featuring shredding, heavily distorted guitars executing technical riffs and a screaming lead guitar delivering a virtuosic solo filled with rapid-fire runs. A powerful, high-pitched female vocal soars over the mix with an energetic, almost frantic delivery. The rhythm section is a powerhouse, driven by a constant double-bass drum pattern and a tight, driving bassline. The arrangement is punctuated by brief, chiptune-esque synth flourishes and dynamic shifts, maintaining an intense, breathless pace from start to finish.\\n\\n# Metas\\n- bpm: 100\\n- timesignature: 2\\n- keyscale: F# major\\n- duration: 124 seconds\\n\", \"lyrics\": \"# Languages\\nja\\n\\n# Lyric\\n[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Guitar Solo]\\n\\n[Verse 2]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Outro - Guitar Riff & Final Chord]\", \"lyrics_strength\": 1.0000000000000002}, \"class_type\": \"TextEncodeAceStepAudio\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio\"}}, \"80\": {\"inputs\": {\"clip_name1\": \"qwen_0.6b_ace15.safetensors\", \"clip_name2\": \"qwen_1.7b_ace15_5hz_lm.safetensors\", \"type\": \"ace\", \"device\": \"default\"}, \"class_type\": \"DualCLIPLoader\", \"_meta\": {\"title\": \"DualCLIPLoader\"}}, \"81\": {\"inputs\": {\"tags\": \"rap music cute girl voice\\n# Metas\\nbpm: 120\\nduration: 124\\nkeyscale: F# major\\ntimesignature: 2\", \"lyrics\": \"# Lyric\\n[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", \"lyrics_strength\": 1.0000000000000002, \"clip\": [\"80\", 0]}, \"class_type\": \"TextEncodeAceStepAudio\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio\"}}, \"82\": {\"inputs\": {\"seconds\": 239.84, \"batch_size\": 1}, \"class_type\": \"EmptyLatentAudio\", \"_meta\": {\"title\": \"Empty Latent Audio\"}}, \"83\": {\"inputs\": {\"seconds\": 100, \"batch_size\": 1}, \"class_type\": \"EmptyLatentAudio\", \"_meta\": {\"title\": \"Empty Latent Audio\"}}, \"86\": {\"inputs\": {\"seconds\": 140, \"batch_size\": 1}, \"class_type\": \"EmptyLatentAudio\", \"_meta\": {\"title\": \"Empty Latent Audio\"}}, \"87\": {\"inputs\": {\"text\": \"epic violin japanese fennec girl with a beautiful soft voice the music is fast and epic\", \"clip\": [\"80\", 0]}, \"class_type\": \"CLIPTextEncode\", \"_meta\": {\"title\": \"CLIP Text Encode (Prompt)\"}}, \"88\": {\"inputs\": {\"tags\": \"An explosive fusion of J-rock and speed metal, this track launches with a blistering, harmonized guitar and synth arpeggio before slamming into a high-octane verse. The instrumentation is relentlessly dense, featuring shredding, heavily distorted guitars executing technical riffs and a screaming lead guitar delivering a virtuosic solo filled with rapid-fire runs. A powerful, high-pitched female vocal soars over the mix with an energetic, almost frantic delivery. The rhythm section is a powerhouse, driven by a constant double-bass drum pattern and a tight, driving bassline. The arrangement is punctuated by brief, chiptune-esque synth flourishes and dynamic shifts, maintaining an intense, breathless pace from start to finish.\\n\", \"lyrics\": \"[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Guitar Solo]\\n\\n[Verse 2]\\n\\u4eba\\u77e5\\u308c\\u305a\\u8ab0\\u304b\\u306e\\u53e3\\u5ea7\\u306e\\u751f\\u7523\\u91d1\\n\\u8ab0\\u304b\\u306e\\u7279\\u6a29\\u5e74\\u4e2d\\n\\u305d\\u3093\\u306a\\u3053\\u3068\\u6c17\\u306b\\u3057\\u3066\\u308b\\u6687\\u3042\\u308b\\u306a\\u3089\\n\\u3054\\u8fd1\\u6240\\u3055\\u3093\\u306e\\u5e30\\u308a\\u3067\\n\\u5bb6\\u8def\\u3092\\u65e9\\u304f\\u3084\\u308c\\n\\n[Pre-Chorus]\\n\\u304a\\u5b22\\u3055\\u3093\\u3054\\u98ef\\u306f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\u65e9\\u304f\\u98df\\u3079\\u306a\\u3055\\u3044\\n\\n[Chorus]\\n\\u80f8\\u306b\\u96a0\\u3057\\u305f\\u52aa\\u529b\\u304c\\n\\u660e\\u65e5\\u306e\\u81ea\\u5206\\u3092\\u652f\\u3048\\u308b\\n\\n[Outro - Guitar Riff & Final Chord]\", \"lyrics_strength\": 1.0000000000000002, \"clip\": [\"80\", 0]}, \"class_type\": \"TextEncodeAceStepAudio\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio\"}}, \"89\": {\"inputs\": {\"tags\": \"anime opening song rap cute anime girl with massive fennec ears\", \"lyrics\": \"[Intro]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", \"seed\": 6, \"bpm\": 120, \"duration\": 120, \"timesignature\": \"2\", \"language\": \"en\", \"keyscale\": \"C major\", \"clip\": [\"80\", 0]}, \"class_type\": \"TextEncodeAceStepAudio1.5\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio1.5\"}}, \"90\": {\"inputs\": {\"seconds\": 280, \"batch_size\": 1}, \"class_type\": \"EmptyLatentAudio\", \"_meta\": {\"title\": \"Empty Latent Audio\"}}, \"92\": {\"inputs\": {\"tags\": \"j-rock anime music with a cute anime girl with fennec ears singing heavy metal guitar with drums\", \"lyrics\": \"[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", \"seed\": 8, \"bpm\": 120, \"duration\": 120, \"timesignature\": \"2\", \"language\": \"en\", \"keyscale\": \"C major\"}, \"class_type\": \"TextEncodeAceStepAudio1.5\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio1.5\"}}, \"93\": {\"inputs\": {\"tags\": \"j-rock anime music with a cute anime girl with fennec ears singing heavy metal guitar with drums\", \"lyrics\": \"[Intro - Guitar Riff & Drums]\\n\\n[Verse 1]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u304c\\n\\u3086\\u308c\\u308b\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\u304d\\u3089\\u304d\\u3089\\u3000\\u3042\\u304a\\u3044\\u3081\\n\\u307f\\u3064\\u3081\\u308b\\u3000\\u305b\\u304b\\u3044\\u3092\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u3057\\u3063\\u307d\\u306f\\n\\u304a\\u304a\\u304d\\u304f\\u3000\\u3086\\u308c\\u308b\\u3088\\n\\u304d\\u3093\\u3044\\u308d\\u3000\\u304b\\u307f\\u306e\\u3051\\n\\u306a\\u3073\\u304f\\u3088\\u3000\\u304b\\u305c\\u306e\\u306a\\u304b\\n\\n[verse]\\n\\u30b3\\u30f3\\u30d5\\u30a3\\u30fc\\u30e6\\u30fc\\u30a2\\u30a4\\u306e\\n\\u307e\\u3082\\u308a\\u3073\\u3068\\n\\u30d4\\u30f3\\u30af\\u306e\\u3000\\u30bb\\u30fc\\u30bf\\u30fc\\u3067\\n\\u3048\\u304c\\u304a\\u3092\\u3000\\u304f\\u308c\\u308b\\u3088\\n\\n[verse]\\n\\u3042\\u304a\\u3044\\u308d\\u3000\\u30b9\\u30ab\\u30fc\\u30c8\\u3068\\n\\u304f\\u308d\\u3044\\u30b3\\u30fc\\u30c8\\u3000\\u304d\\u3093\\u306e\\u3082\\u3088\\u3046\\n\\u3084\\u3055\\u3057\\u3044\\u3000\\u3072\\u304b\\u308a\\u304c\\n\\u3064\\u3064\\u3080\\u3088\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\n[verse]\\n\\u3075\\u308f\\u3075\\u308f\\u3000\\u304a\\u307f\\u307f\\u3067\\n\\u304d\\u3053\\u3048\\u308b\\u3000\\u3053\\u3053\\u308d\\u306e\\u3000\\u3053\\u3048\\n\\u3060\\u3044\\u3059\\u304d\\u3000\\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u30ac\\u30fc\\u30eb\\n\\u3044\\u3064\\u3067\\u3082\\u3000\\u305d\\u3070\\u306b\\u3044\\u308b\\u3088\\n\\n[Outro - Guitar Riff & Final Chord]\", \"seed\": 4, \"bpm\": 120, \"duration\": 120, \"timesignature\": \"2\", \"language\": \"ja\", \"keyscale\": \"G major\"}, \"class_type\": \"TextEncodeAceStepAudio1.5\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio1.5\"}}, \"94\": {\"inputs\": {\"tags\": \"A Kawaii Metal song titled \\\"Mimi-Mimi Radar\\\" that mixes aggressive, down-tuned heavy metal guitars with soft, whispery vocals (ASMR-style). The singer is a girl with long wavy blonde hair, blue eyes, massive fennec fox ears, and a giant fluffy tail, wearing a comfortable oversized lavender hoodie.\\n\", \"lyrics\": \"[Instrumental - Heavy double-kick drum start]\\nFennec... Fennec... Yeah!\\n\\n[Verse 1]\\n\\u3086\\u3089\\u3086\\u3089\\u63fa\\u308c\\u308b\\n\\u91d1\\u8272\\u306e\\u6ce2 \\u30aa\\u30fc\\u30d0\\u30fc\\u30b5\\u30a4\\u30ba\\n\\u5305\\u307e\\u308c\\u305f\\u3044 \\u9752\\u3044\\u77b3\\u3067\\u3000\\u541b\\u3092\\u898b\\u3066\\u308b \\u7802\\u6f20\\u3058\\u3083\\u306a\\u3044\\u3051\\u3069\\u3000\\u6691\\u3044\\u306a\\n\\n[Pre-Chorus] \\u30d4\\u30af\\u30d4\\u30af\\u52d5\\u304f\\u3000\\u5927\\u304d\\u306a\\u30a2\\u30f3\\u30c6\\u30ca \\u541b\\u306e\\u5fc3\\u62cd\\u6570\\u3000\\u805e\\u3053\\u3048\\u3061\\u3083\\u3046\\u3088 \\u96a0\\u3057\\u4e8b\\u306f\\u3000\\u3067\\u304d\\u306a\\u3044\\u306e\\n\\n[Chorus] Fennec! Fennec! \\u805e\\u304b\\u305b\\u3066\\u3088 \\u3082\\u3075\\u3082\\u3075\\u30b7\\u30c3\\u30dd\\u3000\\u5927\\u65cb\\u98a8 Fennec! Fennec! \\u9003\\u3052\\u306a\\u3044\\u3067 \\u3053\\u306e\\u90e8\\u5c4b\\u3067\\u3000\\u30b4\\u30ed\\u30b4\\u30ed\\u3057\\u305f\\u3044\\u3060\\u3051\\n\\n[Verse 2] \\u3042\\u304f\\u3073\\u304c\\u51fa\\u3061\\u3083\\u3046\\u3000\\u5348\\u5f8c3\\u6642 \\u30e9\\u30d9\\u30f3\\u30c0\\u30fc\\u8272\\u306e\\u3000\\u30d1\\u30fc\\u30ab\\u30fc\\u3067 \\u91d1\\u8272\\u306e\\u9aea\\u3000\\u7d61\\u307e\\u308b\\u304f\\u3089\\u3044 \\u6fc0\\u3057\\u3044\\u30ea\\u30ba\\u30e0\\u3000\\u597d\\u304d\\u3067\\u3057\\u3087\\uff1f\\n\\n[Pre-Chorus] \\u30b5\\u30af\\u30b5\\u30af\\u6b69\\u304f\\u3000\\u7802\\u306e\\u4e0a\\u3088\\u308a \\u3075\\u304b\\u3075\\u304b\\u30d9\\u30c3\\u30c9\\u3000\\u6cf3\\u304e\\u305f\\u3044 \\u541b\\u306e\\u8db3\\u97f3\\u3000\\u8fd1\\u3065\\u304f\\u3088 \\u30b5\\u30d7\\u30e9\\u30a4\\u30ba\\u306a\\u3093\\u3066\\u3000\\u7121\\u7406\\u3060\\u304b\\u3089\\n\\n[Chorus] Fennec! Fennec! \\u3053\\u3063\\u3061\\u898b\\u3066 \\u9752\\u3044\\u77b3\\u306e\\u3000\\u30ec\\u30fc\\u30b6\\u30fc\\u30d3\\u30fc\\u30e0 Fennec! Fennec! \\u6355\\u307e\\u3048\\u3066 \\u7518\\u3044\\u304a\\u83d3\\u5b50\\u306a\\u3089\\u3000\\u98df\\u3079\\u3066\\u3042\\u3052\\u308b\\n\\n[Interlude Synthesizer and Guitar harmony section]\\n\\n[Breakdown - Music drops to slow, heavy bass. Spoken softly/ASMR] \\u306d\\u3048\\u3001\\u77e5\\u3063\\u3066\\u308b\\uff1f \\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u306e\\u8033\\u306f\\u306d... \\u5730\\u4e2d\\u306e\\u97f3\\u3082... \\u5168\\u90e8\\u3001\\u805e\\u3053\\u3048\\u308b\\u3093\\u3060\\u3088\\u3002 \\u541b\\u306e\\u5618\\u3082\\u3001\\u5168\\u90e8\\u3002 \\u9003\\u3052\\u3089\\u308c\\u306a\\u3044\\u3088\\u3002\\n\\n[Guitar Solo - Fast, neo-classical heavy metal solo]\\n\\n[Bridge] \\u3075\\u308f\\u3075\\u308f\\u306a\\u3000\\u5922\\u306e\\u4e2d \\u91cd\\u305f\\u3044\\u30b7\\u30c3\\u30dd\\u3000\\u62b1\\u304d\\u3057\\u3081\\u3066 \\u307e\\u3060\\u7720\\u3044\\u3051\\u3069... \\u8d77\\u304d\\u3066\\u3042\\u3052\\u308b\\n\\n[Final Chorus] Fennec! Fennec! \\u611b\\u3057\\u3066\\u308b\\uff1f \\u6700\\u5927\\u7d1a\\u306e\\u3000\\u53d7\\u4fe1\\u6a5f\\u3067 Fennec! Fennec! \\u30ad\\u30e3\\u30c3\\u30c1\\u3059\\u308b \\u541b\\u306e\\u300c\\u597d\\u304d\\u300d\\u3092\\u3000\\u9003\\u3055\\u306a\\u3044\\n\\nFennec! Fennec! \\u53eb\\u3093\\u3067\\u3088 \\u3082\\u3075\\u3082\\u3075\\u30b7\\u30c3\\u30dd\\u3000\\u5927\\u65cb\\u98a8 Fennec! Fennec! \\u305a\\u3063\\u3068\\u305d\\u3070\\u306b \\u3053\\u306e\\u90e8\\u5c4b\\u3067\\u3000\\u30b4\\u30ed\\u30b4\\u30ed\\u3057\\u3066\\u3088\\u3046\\u306d\\n\\n[Outro] \\u91d1\\u8272\\u306e\\u6ce2... \\u304a\\u3084\\u3059\\u307f...\", \"seed\": 20, \"bpm\": 190, \"duration\": 120, \"timesignature\": \"4\", \"language\": \"en\", \"keyscale\": \"E minor\", \"clip\": [\"80\", 0]}, \"class_type\": \"TextEncodeAceStepAudio1.5\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio1.5\"}}, \"95\": {\"inputs\": {\"tags\": \"A Kawaii Metal song titled \\\"Mimi-Mimi Radar\\\" that mixes aggressive, down-tuned heavy metal guitars with soft, whispery vocals (ASMR-style). The singer is a girl with long wavy blonde hair, blue eyes, massive fennec fox ears, and a giant fluffy tail, wearing a comfortable oversized lavender hoodie.\\n\", \"lyrics\": \"[Instrumental - Heavy double-kick drum start]\\nFennec... Fennec... Yeah!\\n\\n[Verse 1]\\n\\u3086\\u3089\\u3086\\u3089\\u63fa\\u308c\\u308b\\n\\u91d1\\u8272\\u306e\\u6ce2 \\u30aa\\u30fc\\u30d0\\u30fc\\u30b5\\u30a4\\u30ba\\n\\u5305\\u307e\\u308c\\u305f\\u3044 \\u9752\\u3044\\u77b3\\u3067\\u3000\\u541b\\u3092\\u898b\\u3066\\u308b \\u7802\\u6f20\\u3058\\u3083\\u306a\\u3044\\u3051\\u3069\\u3000\\u6691\\u3044\\u306a\\n\\n[Pre-Chorus] \\u30d4\\u30af\\u30d4\\u30af\\u52d5\\u304f\\u3000\\u5927\\u304d\\u306a\\u30a2\\u30f3\\u30c6\\u30ca \\u541b\\u306e\\u5fc3\\u62cd\\u6570\\u3000\\u805e\\u3053\\u3048\\u3061\\u3083\\u3046\\u3088 \\u96a0\\u3057\\u4e8b\\u306f\\u3000\\u3067\\u304d\\u306a\\u3044\\u306e\\n\\n[Chorus] Fennec! Fennec! \\u805e\\u304b\\u305b\\u3066\\u3088 \\u3082\\u3075\\u3082\\u3075\\u30b7\\u30c3\\u30dd\\u3000\\u5927\\u65cb\\u98a8 Fennec! Fennec! \\u9003\\u3052\\u306a\\u3044\\u3067 \\u3053\\u306e\\u90e8\\u5c4b\\u3067\\u3000\\u30b4\\u30ed\\u30b4\\u30ed\\u3057\\u305f\\u3044\\u3060\\u3051\\n\\n[Verse 2] \\u3042\\u304f\\u3073\\u304c\\u51fa\\u3061\\u3083\\u3046\\u3000\\u5348\\u5f8c3\\u6642 \\u30e9\\u30d9\\u30f3\\u30c0\\u30fc\\u8272\\u306e\\u3000\\u30d1\\u30fc\\u30ab\\u30fc\\u3067 \\u91d1\\u8272\\u306e\\u9aea\\u3000\\u7d61\\u307e\\u308b\\u304f\\u3089\\u3044 \\u6fc0\\u3057\\u3044\\u30ea\\u30ba\\u30e0\\u3000\\u597d\\u304d\\u3067\\u3057\\u3087\\uff1f\\n\\n[Pre-Chorus] \\u30b5\\u30af\\u30b5\\u30af\\u6b69\\u304f\\u3000\\u7802\\u306e\\u4e0a\\u3088\\u308a \\u3075\\u304b\\u3075\\u304b\\u30d9\\u30c3\\u30c9\\u3000\\u6cf3\\u304e\\u305f\\u3044 \\u541b\\u306e\\u8db3\\u97f3\\u3000\\u8fd1\\u3065\\u304f\\u3088 \\u30b5\\u30d7\\u30e9\\u30a4\\u30ba\\u306a\\u3093\\u3066\\u3000\\u7121\\u7406\\u3060\\u304b\\u3089\\n\\n[Chorus] Fennec! Fennec! \\u3053\\u3063\\u3061\\u898b\\u3066 \\u9752\\u3044\\u77b3\\u306e\\u3000\\u30ec\\u30fc\\u30b6\\u30fc\\u30d3\\u30fc\\u30e0 Fennec! Fennec! \\u6355\\u307e\\u3048\\u3066 \\u7518\\u3044\\u304a\\u83d3\\u5b50\\u306a\\u3089\\u3000\\u98df\\u3079\\u3066\\u3042\\u3052\\u308b\\n\\n[Interlude Synthesizer and Guitar harmony section]\\n\\n[Breakdown - Music drops to slow, heavy bass. Spoken softly/ASMR] \\u306d\\u3048\\u3001\\u77e5\\u3063\\u3066\\u308b\\uff1f \\u30d5\\u30a7\\u30cd\\u30c3\\u30af\\u306e\\u8033\\u306f\\u306d... \\u5730\\u4e2d\\u306e\\u97f3\\u3082... \\u5168\\u90e8\\u3001\\u805e\\u3053\\u3048\\u308b\\u3093\\u3060\\u3088\\u3002 \\u541b\\u306e\\u5618\\u3082\\u3001\\u5168\\u90e8\\u3002 \\u9003\\u3052\\u3089\\u308c\\u306a\\u3044\\u3088\\u3002\\n\\n[Guitar Solo - Fast, neo-classical heavy metal solo]\\n\\n[Bridge] \\u3075\\u308f\\u3075\\u308f\\u306a\\u3000\\u5922\\u306e\\u4e2d \\u91cd\\u305f\\u3044\\u30b7\\u30c3\\u30dd\\u3000\\u62b1\\u304d\\u3057\\u3081\\u3066 \\u307e\\u3060\\u7720\\u3044\\u3051\\u3069... \\u8d77\\u304d\\u3066\\u3042\\u3052\\u308b\\n\\n[Final Chorus] Fennec! Fennec! \\u611b\\u3057\\u3066\\u308b\\uff1f \\u6700\\u5927\\u7d1a\\u306e\\u3000\\u53d7\\u4fe1\\u6a5f\\u3067 Fennec! Fennec! \\u30ad\\u30e3\\u30c3\\u30c1\\u3059\\u308b \\u541b\\u306e\\u300c\\u597d\\u304d\\u300d\\u3092\\u3000\\u9003\\u3055\\u306a\\u3044\\n\\nFennec! Fennec! \\u53eb\\u3093\\u3067\\u3088 \\u3082\\u3075\\u3082\\u3075\\u30b7\\u30c3\\u30dd\\u3000\\u5927\\u65cb\\u98a8 Fennec! Fennec! \\u305a\\u3063\\u3068\\u305d\\u3070\\u306b \\u3053\\u306e\\u90e8\\u5c4b\\u3067\\u3000\\u30b4\\u30ed\\u30b4\\u30ed\\u3057\\u3066\\u3088\\u3046\\u306d\\n\\n[Outro] \\u91d1\\u8272\\u306e\\u6ce2... \\u304a\\u3084\\u3059\\u307f...\", \"seed\": 14, \"bpm\": 190, \"duration\": 240, \"timesignature\": \"4\", \"language\": \"ja\", \"keyscale\": \"E minor\", \"clip\": [\"80\", 0]}, \"class_type\": \"TextEncodeAceStepAudio1.5\", \"_meta\": {\"title\": \"TextEncodeAceStepAudio1.5\"}}, \"96\": {\"inputs\": {\"filename_prefix\": \"checkpoints/acestep_1.5\", \"model\": [\"78\", 0], \"clip\": [\"80\", 0], \"vae\": [\"69\", 0]}, \"class_type\": \"CheckpointSave\", \"_meta\": {\"title\": \"Save Checkpoint\"}}}"
+        },
+        "tensor_keys": 1664,
+        "sample": [
+          "text_encoders.qwen3_06b.logit_scale",
+          "text_encoders.qwen3_2b.logit_scale",
+          "model.diffusion_model.decoder.condition_embedder.bias",
+          "model.diffusion_model.decoder.condition_embedder.weight",
+          "model.diffusion_model.decoder.layers.0.cross_attn.k_norm.weight"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\checkpoints\\sd_xl_turbo_1.0_fp16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\checkpoints\\sd_xl_turbo_1.0_fp16.safetensors",
+      "category": "checkpoints",
+      "name": "sd_xl_turbo_1.0_fp16.safetensors",
+      "bytes": 6938081905,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 404161,
+        "arch": "stable-diffusion-xl-turbo-v1",
+        "metadata": {
+          "modelspec.sai_model_spec": "1.0.0",
+          "modelspec.architecture": "stable-diffusion-xl-turbo-v1",
+          "modelspec.implementation": "https://github.com/Stability-AI/generative-models",
+          "modelspec.title": "Stable Diffusion XL Turbo",
+          "modelspec.author": "StabilityAI",
+          "modelspec.description": "SDXL-Turbo is a distilled version of SDXL 1.0, trained for real-time synthesis. SDXL-Turbo is based on a novel training method called Adversarial Diffusion Distillation (ADD) (see the technical report), which allows sampling large-scale foundational image diffusion models in 1 to 4 steps at high image quality. This approach uses score distillation to leverage large-scale off-the-shelf image diffusion models as a teacher signal and combines this with an adversarial loss to ensure high image fidelity even in the low-step regime of one or two sampling steps.",
+          "modelspec.date": "2023-11-28",
+          "modelspec.resolution": "512x512"
+        },
+        "tensor_keys": 2515,
+        "sample": [
+          "conditioner.embedders.0.transformer.text_model.embeddings.position_embedding.weight",
+          "conditioner.embedders.0.transformer.text_model.embeddings.token_embedding.weight",
+          "conditioner.embedders.0.transformer.text_model.encoder.layers.0.layer_norm1.bias",
+          "conditioner.embedders.0.transformer.text_model.encoder.layers.0.layer_norm1.weight",
+          "conditioner.embedders.0.transformer.text_model.encoder.layers.0.layer_norm2.bias"
+        ]
+      }
+    },
+    {
+      "root": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models",
+      "path": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\anything-v5-PrtRE.safetensors",
+      "realpath": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\checkpoints\\anything-v5-PrtRE.safetensors",
+      "category": "checkpoints",
+      "name": "anything-v5-PrtRE.safetensors",
+      "bytes": 2132626102,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 154860,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 1133,
+        "sample": [
+          "cond_stage_model.transformer.text_model.embeddings.position_embedding.weight",
+          "cond_stage_model.transformer.text_model.embeddings.position_ids",
+          "cond_stage_model.transformer.text_model.embeddings.token_embedding.weight",
+          "cond_stage_model.transformer.text_model.encoder.layers.0.layer_norm1.bias",
+          "cond_stage_model.transformer.text_model.encoder.layers.0.layer_norm1.weight"
+        ]
+      }
+    },
+    {
+      "root": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models",
+      "path": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\clip\\clip_l.safetensors",
+      "realpath": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\clip\\clip_l.safetensors",
+      "category": "clip",
+      "name": "clip_l.safetensors",
+      "bytes": 246144152,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 23184,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 196,
+        "sample": [
+          "text_model.embeddings.position_embedding.weight",
+          "text_model.embeddings.token_embedding.weight",
+          "text_model.encoder.layers.0.layer_norm1.bias",
+          "text_model.encoder.layers.0.layer_norm1.weight",
+          "text_model.encoder.layers.0.layer_norm2.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\minimax_h3_fl2va_pruned_fp8_scaled.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\diffusion_models\\minimax_h3_fl2va_pruned_fp8_scaled.safetensors",
+      "category": "diffusion_models",
+      "name": "minimax_h3_fl2va_pruned_fp8_scaled.safetensors",
+      "bytes": 20958205608,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 112808,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 1082,
+        "sample": [
+          "audio_patch_proj.bias",
+          "audio_patch_proj.weight",
+          "blocks.0.attn.k_norm.weight",
+          "blocks.0.attn.out_proj.weight",
+          "blocks.0.attn.out_proj.weight_scale"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\Wan2_1-I2V-14B-480p_fp8_e4m3fn_scaled_KJ.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\diffusion_models\\Wan2_1-I2V-14B-480p_fp8_e4m3fn_scaled_KJ.safetensors",
+      "category": "diffusion_models",
+      "name": "Wan2_1-I2V-14B-480p_fp8_e4m3fn_scaled_KJ.safetensors",
+      "bytes": 16643349018,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 175120,
+        "arch": null,
+        "metadata": {
+          "format": "pt",
+          "model_type": "I2V-14B-480p"
+        },
+        "tensor_keys": 1784,
+        "sample": [
+          "blocks.0.cross_attn.k.scale_weight",
+          "blocks.0.cross_attn.k_img.scale_weight",
+          "blocks.0.cross_attn.o.scale_weight",
+          "blocks.0.cross_attn.q.scale_weight",
+          "blocks.0.cross_attn.v.scale_weight"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\wan2.2_s2v_14B_fp8_scaled.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\diffusion_models\\wan2.2_s2v_14B_fp8_scaled.safetensors",
+      "category": "diffusion_models",
+      "name": "wan2.2_s2v_14B_fp8_scaled.safetensors",
+      "bytes": 16394832474,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 212232,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 2195,
+        "sample": [
+          "audio_injector.injector.0.k.scale_input",
+          "audio_injector.injector.0.k.scale_weight",
+          "audio_injector.injector.0.o.scale_input",
+          "audio_injector.injector.0.o.scale_weight",
+          "audio_injector.injector.0.q.scale_input"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\minimax_h3_image_pruned_w4a8.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\diffusion_models\\minimax_h3_image_pruned_w4a8.safetensors",
+      "category": "diffusion_models",
+      "name": "minimax_h3_image_pruned_w4a8.safetensors",
+      "bytes": 12549794530,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 146528,
+        "arch": null,
+        "metadata": {
+          "config": "{\"transformer\": {\"pdd_steps\": 6, \"pdd_sigmas\": [1.0, 0.9675236940383911, 0.8875485062599182, 0.75, 0.5327739119529724, 0.23200887441635132, 0.0]}}"
+        },
+        "tensor_keys": 1378,
+        "sample": [
+          "adaln_t_table",
+          "blocks.0.adaln_proj.linear.bias",
+          "blocks.0.adaln_proj.linear.weight",
+          "blocks.0.attn.comfy_attention.config",
+          "blocks.0.attn.k_norm.weight"
+        ]
+      }
+    },
+    {
+      "root": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models",
+      "path": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\diffusion_models\\z_image_turbo_bf16.safetensors",
+      "realpath": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\diffusion_models\\z_image_turbo_bf16.safetensors",
+      "category": "diffusion_models",
+      "name": "z_image_turbo_bf16.safetensors",
+      "bytes": 12309866400,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 48920,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 453,
+        "sample": [
+          "cap_embedder.0.weight",
+          "cap_embedder.1.bias",
+          "cap_embedder.1.weight",
+          "cap_pad_token",
+          "context_refiner.0.attention.k_norm.weight"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\wan2.2_ti2v_5B_fp16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\diffusion_models\\wan2.2_ti2v_5B_fp16.safetensors",
+      "category": "diffusion_models",
+      "name": "wan2.2_ti2v_5B_fp16.safetensors",
+      "bytes": 9999658848,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 83416,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 825,
+        "sample": [
+          "blocks.0.cross_attn.k.bias",
+          "blocks.0.cross_attn.k.weight",
+          "blocks.0.cross_attn.norm_k.weight",
+          "blocks.0.cross_attn.norm_q.weight",
+          "blocks.0.cross_attn.o.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+      "realpath": "E:\\ComfyUI_Wan\\models\\diffusion_models\\Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+      "category": "diffusion_models",
+      "name": "Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+      "bytes": 8748151296,
+      "ext": ".gguf",
+      "header": {
+        "parse": "gguf",
+        "magic": "GGUF",
+        "version": 3
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+      "realpath": "E:\\ComfyUI_Wan\\models\\diffusion_models\\Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+      "category": "diffusion_models",
+      "name": "Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+      "bytes": 8748151296,
+      "ext": ".gguf",
+      "header": {
+        "parse": "gguf",
+        "magic": "GGUF",
+        "version": 3
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\qwen_image_2.1_int8_convrot.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\diffusion_models\\qwen_image_2.1_int8_convrot.safetensors",
+      "category": "diffusion_models",
+      "name": "qwen_image_2.1_int8_convrot.safetensors",
+      "bytes": 7256783064,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 74448,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 649,
+        "sample": [
+          "transformer_blocks.0.attn.to_k.weight_scale",
+          "transformer_blocks.0.attn.to_out.0.weight_scale",
+          "transformer_blocks.0.attn.to_q.weight_scale",
+          "transformer_blocks.0.attn.to_v.weight_scale",
+          "transformer_blocks.0.img_mlp.gate_up.weight_scale"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\loras\\minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\loras\\minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+      "category": "loras",
+      "name": "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+      "bytes": 1956192992,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 73624,
+        "arch": null,
+        "metadata": {
+          "swi_glu_mapping": "Diffusers [value;gate] -> ComfyUI [gate;value]",
+          "training_rank": "128",
+          "target_format": "ComfyUI generic LoRA",
+          "training_alpha": "128.0",
+          "training_scale": "1.0",
+          "format": "pt",
+          "base_model": "Comfy-Org/MiniMax-H3 minimax_h3_fl2va_bf16.safetensors",
+          "qkv_fusion": "block diagonal B; concat A; alpha multiplied by 3"
+        },
+        "tensor_keys": 624,
+        "sample": [
+          "diffusion_model.blocks.0.attn.out_proj.alpha",
+          "diffusion_model.blocks.0.attn.qkv_proj.alpha",
+          "diffusion_model.blocks.0.mlp.fc1.alpha",
+          "diffusion_model.blocks.0.mlp.fc2.alpha",
+          "diffusion_model.blocks.1.attn.out_proj.alpha"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\loras\\Wan2.2-I2V-Lightx2v-high_noise.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\loras\\Wan2.2-I2V-Lightx2v-high_noise.safetensors",
+      "category": "loras",
+      "name": "Wan2.2-I2V-Lightx2v-high_noise.safetensors",
+      "bytes": 1226977424,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 140296,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 1200,
+        "sample": [
+          "diffusion_model.blocks.0.cross_attn.k.alpha",
+          "diffusion_model.blocks.0.cross_attn.o.alpha",
+          "diffusion_model.blocks.0.cross_attn.q.alpha",
+          "diffusion_model.blocks.0.cross_attn.v.alpha",
+          "diffusion_model.blocks.0.ffn.0.alpha"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\loras\\Wan2.2-I2V-Lightx2v-low_noise.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\loras\\Wan2.2-I2V-Lightx2v-low_noise.safetensors",
+      "category": "loras",
+      "name": "Wan2.2-I2V-Lightx2v-low_noise.safetensors",
+      "bytes": 1226977424,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 140296,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 1200,
+        "sample": [
+          "diffusion_model.blocks.0.cross_attn.k.alpha",
+          "diffusion_model.blocks.0.cross_attn.o.alpha",
+          "diffusion_model.blocks.0.cross_attn.q.alpha",
+          "diffusion_model.blocks.0.cross_attn.v.alpha",
+          "diffusion_model.blocks.0.ffn.0.alpha"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\loras\\wan2.2_t2v_lightx2v_4steps_high.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\loras\\wan2.2_t2v_lightx2v_4steps_high.safetensors",
+      "category": "loras",
+      "name": "wan2.2_t2v_lightx2v_4steps_high.safetensors",
+      "bytes": 1226977424,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 140296,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 1200,
+        "sample": [
+          "diffusion_model.blocks.0.cross_attn.k.alpha",
+          "diffusion_model.blocks.0.cross_attn.o.alpha",
+          "diffusion_model.blocks.0.cross_attn.q.alpha",
+          "diffusion_model.blocks.0.cross_attn.v.alpha",
+          "diffusion_model.blocks.0.ffn.0.alpha"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\loras\\lightx2v_I2V_14B_480p_rank64.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\loras\\lightx2v_I2V_14B_480p_rank64.safetensors",
+      "category": "loras",
+      "name": "lightx2v_I2V_14B_480p_rank64.safetensors",
+      "bytes": 738005744,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 214120,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 1749,
+        "sample": [
+          "diffusion_model.blocks.0.cross_attn.k.diff_b",
+          "diffusion_model.blocks.0.cross_attn.k.lora_down.weight",
+          "diffusion_model.blocks.0.cross_attn.k.lora_up.weight",
+          "diffusion_model.blocks.0.cross_attn.k_img.diff_b",
+          "diffusion_model.blocks.0.cross_attn.k_img.lora_down.weight"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\model_patches\\wan2.1_infiniteTalk_multi_fp16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\model_patches\\wan2.1_infiniteTalk_multi_fp16.safetensors",
+      "category": "model_patches",
+      "name": "wan2.1_infiniteTalk_multi_fp16.safetensors",
+      "bytes": 5124439112,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 35904,
+        "arch": null,
+        "metadata": {
+          "model_type": "infinitetalk-multi",
+          "format": "pt"
+        },
+        "tensor_keys": 330,
+        "sample": [
+          "audio_proj.norm.bias",
+          "audio_proj.norm.weight",
+          "audio_proj.proj1.bias",
+          "audio_proj.proj1.weight",
+          "audio_proj.proj1_vf.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "category": "text_encoders",
+      "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "bytes": 15687142551,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 231400,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 2054,
+        "sample": [
+          "model.embed_tokens.weight_scale",
+          "model.layers.0.mlp.down_proj.weight_scale_2",
+          "model.layers.0.mlp.gate_proj.weight_scale_2",
+          "model.layers.0.mlp.up_proj.weight_scale_2",
+          "model.layers.0.self_attn.k_proj.weight_scale_2"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+      "category": "text_encoders",
+      "name": "qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+      "bytes": 9471072252,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 168336,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 1380,
+        "sample": [
+          "lm_head.weight_scale",
+          "model.language_model.embed_tokens.weight_scale",
+          "model.language_model.layers.0.linear_attn.in_proj_qkv.weight_scale",
+          "model.language_model.layers.0.linear_attn.in_proj_z.weight_scale",
+          "model.language_model.layers.0.linear_attn.out_proj.weight_scale"
+        ]
+      }
+    },
+    {
+      "root": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models",
+      "path": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\text_encoders\\qwen_3_4b.safetensors",
+      "realpath": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\text_encoders\\qwen_3_4b.safetensors",
+      "category": "text_encoders",
+      "name": "qwen_3_4b.safetensors",
+      "bytes": 8044982048,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 45848,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 398,
+        "sample": [
+          "model.embed_tokens.weight",
+          "model.layers.0.input_layernorm.weight",
+          "model.layers.0.mlp.down_proj.weight",
+          "model.layers.0.mlp.gate_proj.weight",
+          "model.layers.0.mlp.up_proj.weight"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3.5_9b_w4a8_gptq.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3.5_9b_w4a8_gptq.safetensors",
+      "category": "text_encoders",
+      "name": "qwen3.5_9b_w4a8_gptq.safetensors",
+      "bytes": 7343591088,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 199344,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 1579,
+        "sample": [
+          "lm_head.weight_scale",
+          "model.language_model.embed_tokens.weight_scale",
+          "model.language_model.layers.0.linear_attn.A_log",
+          "model.language_model.layers.0.linear_attn.in_proj_qkv.weight_codebook",
+          "model.language_model.layers.0.linear_attn.in_proj_qkv.weight_s_channel"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\text_encoders\\umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\text_encoders\\umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "category": "text_encoders",
+      "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "bytes": 6735906897,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 48848,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 412,
+        "sample": [
+          "encoder.block.0.layer.0.SelfAttention.k.scale_weight",
+          "encoder.block.0.layer.0.SelfAttention.o.scale_weight",
+          "encoder.block.0.layer.0.SelfAttention.q.scale_weight",
+          "encoder.block.0.layer.0.SelfAttention.v.scale_weight",
+          "encoder.block.0.layer.1.DenseReluDense.wi_0.scale_weight"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3vl_8b_w4a8.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3vl_8b_w4a8.safetensors",
+      "category": "text_encoders",
+      "name": "qwen3vl_8b_w4a8.safetensors",
+      "bytes": 6312105364,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 200832,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 1762,
+        "sample": [
+          "lm_head.weight_scale",
+          "model.embed_tokens.weight_scale",
+          "model.layers.0.mlp.down_proj.weight_codebook",
+          "model.layers.0.mlp.down_proj.weight_s_channel",
+          "model.layers.0.mlp.gate_proj.weight_codebook"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\upscale_models\\RealESRGAN_x4plus.pth",
+      "realpath": "E:\\ComfyUI_Wan\\models\\upscale_models\\RealESRGAN_x4plus.pth",
+      "category": "upscale_models",
+      "name": "RealESRGAN_x4plus.pth",
+      "bytes": 67040989,
+      "ext": ".pth",
+      "header": {
+        "parse": "not_parsed",
+        "reason": "pth/ckpt/pt/bin/onnx requires torch; filename/path only"
+      }
+    },
+    {
+      "root": "D:\\ComfyUI\\models",
+      "path": "D:\\ComfyUI\\models\\upscale_models\\4x-UltraSharp.pth",
+      "realpath": "D:\\ComfyUI\\models\\upscale_models\\4x-UltraSharp.pth",
+      "category": "upscale_models",
+      "name": "4x-UltraSharp.pth",
+      "bytes": 66961958,
+      "ext": ".pth",
+      "header": {
+        "parse": "not_parsed",
+        "reason": "pth/ckpt/pt/bin/onnx requires torch; filename/path only"
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\upscale_models\\4x-UltraSharp.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\upscale_models\\4x-UltraSharp.safetensors",
+      "category": "upscale_models",
+      "name": "4x-UltraSharp.safetensors",
+      "bytes": 66864028,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 72072,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 702,
+        "sample": [
+          "model.0.bias",
+          "model.0.weight",
+          "model.1.sub.0.RDB1.conv1.0.bias",
+          "model.1.sub.0.RDB1.conv1.0.weight",
+          "model.1.sub.0.RDB1.conv2.0.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\vae\\minimax_h3_video_vae_int8_convrot.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\vae\\minimax_h3_video_vae_int8_convrot.safetensors",
+      "category": "vae",
+      "name": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "bytes": 2811065184,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 99512,
+        "arch": null,
+        "metadata": {
+          "minimax_h3_video_vae": "{\"latents_mean\": [0.858090341091156, -0.9606591463088989, 1.0661640167236328, -0.5090325474739075, -0.2727581858634949, -1.3675414323806763, -0.2553254961967468, -0.26907554268836975, -0.5376840829849243, -0.0464097298681736, 0.6657370328903198, 0.19690127670764923, -0.5460608005523682, -0.4035342037677765, -0.23683024942874908, 0.25928452610969543, -0.30133944749832153, 0.211341992020607, -1.1206848621368408, 0.3581933379173279, -0.04225143790245056, 0.2604829967021942, 0.22864092886447906, 0.7056031823158264], \"latents_std\": [1.2223774194717407, 1.2767263650894165, 1.6831774711608887, 1.7549455165863037, 1.5636216402053833, 2.194143533706665, 0.9653137922286987, 1.0569885969161987, 0.841948926448822, 0.7729952931404114, 1.8955937623977661, 0.946841835975647, 0.7996809482574463, 0.44988900423049927, 0.7197399735450745, 0.6936293244361877, 2.961095094680786, 2.7694199085235596, 3.0496184825897217, 2.1088054180145264, 3.276226282119751, 3.1627357006073, 2.2816812992095947, 2.6127843856811523], \"vae_clip_length\": 17, \"vae_token_drop\": 3, \"source_config\": {\"_class_name\": \"AutoencoderKLLegacy\", \"_diffusers_version\": \"0.32.2\", \"causal_decoder\": false, \"causal_encoder\": true, \"ch\": 128, \"ch_mult\": [1, 2, 2, 4, 4, 8], \"embed_dim\": 24, \"in_channels\": 3, \"num_res_blocks\": 2, \"num_res_blocks_decoder\": null, \"out_ch\": 3, \"padding_mode\": \"reflect\", \"padding_mode_t\": null, \"pixel_norm_type\": \"imagenet\", \"scaling_factor\": 1.0, \"shift_factor\": 0.0, \"space_down\": [2, 2, 2, 2, 1, 1], \"space_up\": [1, 2, 2, 2, 2, 1], \"time_down\": [1, 2, 2, 1, 1, 1], \"time_up\": null, \"use_3d_conv\": true, \"use_t_isolated_gn\": true, \"use_vit_decoder\": true, \"vae_ratio\": 16, \"vae_ratio_t\": 4, \"vit_decoder_kwargs\": {\"dim_head\": 64, \"ffn_activation_fn\": \"silu\", \"ffn_use_gated\": true, \"heads\": 32, \"norm_affine\": true, \"norm_type\": \"rms_norm\", \"num_layers\": 36, \"qk_norm_affine\": false, \"qk_norm_type\": \"rms_norm\", \"rope_dim_ratio\": 0.75, \"rope_theta\": 100.0}, \"z_channels\": 24, \"zq_ch_decoder\": null, \"zq_ch_encoder\": null}}"
+        },
+        "tensor_keys": 850,
+        "sample": [
+          "decoder.mask_token",
+          "decoder.norm_out.bias",
+          "decoder.norm_out.weight",
+          "decoder.proj_out.bias",
+          "decoder.proj_out.weight"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\vae\\wan2.2_vae.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\vae\\wan2.2_vae.safetensors",
+      "category": "vae",
+      "name": "wan2.2_vae.safetensors",
+      "bytes": 1409400960,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 23616,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 196,
+        "sample": [
+          "conv1.bias",
+          "conv1.weight",
+          "conv2.bias",
+          "conv2.weight",
+          "decoder.conv1.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\vae\\minimax_h3_image_vae_fp16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\vae\\minimax_h3_image_vae_fp16.safetensors",
+      "category": "vae",
+      "name": "minimax_h3_image_vae_fp16.safetensors",
+      "bytes": 1168505312,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 46440,
+        "arch": null,
+        "metadata": {},
+        "tensor_keys": 416,
+        "sample": [
+          "decoder.mask_token",
+          "decoder.norm_out.bias",
+          "decoder.norm_out.weight",
+          "decoder.proj_out.bias",
+          "decoder.proj_out.weight"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\vae\\qwen_image_2.1_vae_bf16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\vae\\qwen_image_2.1_vae_bf16.safetensors",
+      "category": "vae",
+      "name": "qwen_image_2.1_vae_bf16.safetensors",
+      "bytes": 675509688,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 28872,
+        "arch": "qwen_image_2.1_vae",
+        "metadata": {
+          "modelspec.architecture": "qwen_image_2.1_vae",
+          "format": "pt"
+        },
+        "tensor_keys": 238,
+        "sample": [
+          "conv1.bias",
+          "conv1.weight",
+          "conv2.bias",
+          "conv2.weight",
+          "decoder.conv1.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\vae\\minimax_h3_audio_vae_fp32.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\vae\\minimax_h3_audio_vae_fp32.safetensors",
+      "category": "vae",
+      "name": "minimax_h3_audio_vae_fp32.safetensors",
+      "bytes": 605254808,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 105520,
+        "arch": null,
+        "metadata": {
+          "minimax_h3_audio_vae": "{\"latents_mean\": [-0.020211687488382354, 0.3876466479950502, -0.04398279799186767, -0.28591514936373, 0.08179686214561671, -0.35782641352446604, 0.040623809960919084, -0.01552534501956604, -0.223362481667332, 0.1821006842509091, 0.2941778783780663, -0.07901167601970885, -0.056815072777201, -0.3699028221860095, -0.31616315591624855, 0.5905951377425391, -0.052139568068853864, 0.013673160263486295, -0.03691647864630577, 0.09732660653298163, -0.3394662328788498, -0.30685677538541667, -0.24504598907458763, -0.034698524462007344, 0.02868032184767538, -0.21217779266454084, -0.1678263169941987, 0.3221287889040614, -0.1223055851554907, 0.4356604928128464, -0.0502599202236253, 0.3979258376211797], \"latents_std\": [1.6895524230479284, 2.76263727217653, 1.7945344281264435, 1.6801681847309828, 1.6390226546605453, 2.7788298348882177, 1.7659090095747236, 1.6199757612137327, 2.6336525640336896, 1.8539356672817833, 2.5056497896915633, 1.811019237886178, 1.9579657790720237, 1.6685498243529284, 1.4922469314453364, 3.298670198067373, 1.9491804496832168, 1.8720003270431442, 1.8334080103291832, 1.6488070416529093, 1.6176957696319716, 1.9131449234774398, 1.5695245398428617, 1.6943659940415912, 1.8318420762504692, 1.5540637421583379, 1.9344930328968526, 1.599198216109855, 1.718045989838149, 1.6307219190837705, 1.8661226051202384, 1.5613768203168363], \"sample_rate\": 32000, \"latent_channels\": 32, \"output_channel\": 2, \"kwargs\": {\"attn_proj\": true, \"decoder_dim\": 1024, \"decoder_rates\": [5, 5, 2, 2, 2, 2, 2], \"decoder_type\": \"bigvgan\", \"encoder_dim\": 64, \"encoder_rates\": [2, 4, 4, 5, 5], \"latent_dim\": 2048, \"sample_rate\": 32000, \"vae_latent_channels\": 32}}"
+        },
+        "tensor_keys": 917,
+        "sample": [
+          "latents_mean",
+          "latents_std",
+          "dec_in_proj.bias",
+          "dec_in_proj.weight",
+          "decoder.activation_post.act.alpha"
+        ]
+      }
+    },
+    {
+      "root": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models",
+      "path": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\vae\\vae-ft-mse-840000-ema-pruned.safetensors",
+      "realpath": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models\\vae\\vae-ft-mse-840000-ema-pruned.safetensors",
+      "category": "vae",
+      "name": "vae-ft-mse-840000-ema-pruned.safetensors",
+      "bytes": 334641190,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 25722,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 250,
+        "sample": [
+          "decoder.conv_in.bias",
+          "decoder.conv_in.weight",
+          "decoder.conv_out.bias",
+          "decoder.conv_out.weight",
+          "decoder.mid.attn_1.k.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\vae\\wan_2.1_vae.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\vae\\wan_2.1_vae.safetensors",
+      "category": "vae",
+      "name": "wan_2.1_vae.safetensors",
+      "bytes": 253815318,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 30248,
+        "arch": null,
+        "metadata": {
+          "prompt": "{\"3\": {\"inputs\": {\"seed\": 704883238463297, \"steps\": 20, \"cfg\": 3.0, \"sampler_name\": \"euler\", \"scheduler\": \"simple\", \"denoise\": 1.0, \"model\": [\"37\", 0], \"positive\": [\"6\", 0], \"negative\": [\"7\", 0], \"latent_image\": [\"40\", 0]}, \"class_type\": \"KSampler\", \"_meta\": {\"title\": \"KSampler\"}}, \"6\": {\"inputs\": {\"text\": \"a fox moving quickly in a beautiful winter scenery nature trees sunset tracking camera\", \"clip\": [\"38\", 0]}, \"class_type\": \"CLIPTextEncode\", \"_meta\": {\"title\": \"CLIP Text Encode (Prompt)\"}}, \"7\": {\"inputs\": {\"text\": \"\\u8272\\u8c03\\u8273\\u4e3d\\uff0c\\u8fc7\\u66dd\\uff0c\\u9759\\u6001\\uff0c\\u7ec6\\u8282\\u6a21\\u7cca\\u4e0d\\u6e05\\uff0c\\u5b57\\u5e55\\uff0c\\u98ce\\u683c\\uff0c\\u4f5c\\u54c1\\uff0c\\u753b\\u4f5c\\uff0c\\u753b\\u9762\\uff0c\\u9759\\u6b62\\uff0c\\u6574\\u4f53\\u53d1\\u7070\\uff0c\\u6700\\u5dee\\u8d28\\u91cf\\uff0c\\u4f4e\\u8d28\\u91cf\\uff0cJPEG\\u538b\\u7f29\\u6b8b\\u7559\\uff0c\\u4e11\\u964b\\u7684\\uff0c\\u6b8b\\u7f3a\\u7684\\uff0c\\u591a\\u4f59\\u7684\\u624b\\u6307\\uff0c\\u753b\\u5f97\\u4e0d\\u597d\\u7684\\u624b\\u90e8\\uff0c\\u753b\\u5f97\\u4e0d\\u597d\\u7684\\u8138\\u90e8\\uff0c\\u7578\\u5f62\\u7684\\uff0c\\u6bc1\\u5bb9\\u7684\\uff0c\\u5f62\\u6001\\u7578\\u5f62\\u7684\\u80a2\\u4f53\\uff0c\\u624b\\u6307\\u878d\\u5408\\uff0c\\u9759\\u6b62\\u4e0d\\u52a8\\u7684\\u753b\\u9762\\uff0c\\u6742\\u4e71\\u7684\\u80cc\\u666f\\uff0c\\u4e09\\u6761\\u817f\\uff0c\\u80cc\\u666f\\u4eba\\u5f88\\u591a\\uff0c\\u5012\\u7740\\u8d70\", \"clip\": [\"38\", 0]}, \"class_type\": \"CLIPTextEncode\", \"_meta\": {\"title\": \"CLIP Text Encode (Prompt)\"}}, \"8\": {\"inputs\": {\"samples\": [\"3\", 0], \"vae\": [\"39\", 0]}, \"class_type\": \"VAEDecode\", \"_meta\": {\"title\": \"VAE Decode\"}}, \"28\": {\"inputs\": {\"filename_prefix\": \"ComfyUI\", \"fps\": 24.0, \"lossless\": false, \"quality\": 80, \"method\": \"default\", \"images\": [\"8\", 0]}, \"class_type\": \"SaveAnimatedWEBP\", \"_meta\": {\"title\": \"SaveAnimatedWEBP\"}}, \"37\": {\"inputs\": {\"unet_name\": \"wan_2.1_t2v_1.3B.safetensors\", \"weight_dtype\": \"default\"}, \"class_type\": \"UNETLoader\", \"_meta\": {\"title\": \"Load Diffusion Model\"}}, \"38\": {\"inputs\": {\"clip_name\": \"umt5_xxl_fp16.safetensors\", \"type\": \"wan\", \"device\": \"default\"}, \"class_type\": \"CLIPLoader\", \"_meta\": {\"title\": \"Load CLIP\"}}, \"39\": {\"inputs\": {\"vae_name\": \"Wan2.1_VAE.pth\"}, \"class_type\": \"VAELoader\", \"_meta\": {\"title\": \"Load VAE\"}}, \"40\": {\"inputs\": {\"width\": 832, \"height\": 480, \"length\": 33, \"batch_size\": 1}, \"class_type\": \"EmptyHunyuanLatentVideo\", \"_meta\": {\"title\": \"EmptyHunyuanLatentVideo\"}}, \"42\": {\"inputs\": {\"filename_prefix\": \"diffusion_models/wan\", \"model\": [\"37\", 0]}, \"class_type\": \"ModelSave\", \"_meta\": {\"title\": \"ModelSave\"}}, \"43\": {\"inputs\": {\"filename_prefix\": \"vae/wan\", \"vae\": [\"39\", 0]}, \"class_type\": \"VAESave\", \"_meta\": {\"title\": \"VAESave\"}}}",
+          "workflow": "{\"last_node_id\": 43, \"last_link_id\": 85, \"nodes\": [{\"id\": 8, \"type\": \"VAEDecode\", \"pos\": [1210, 190], \"size\": [210, 46], \"flags\": {}, \"order\": 9, \"mode\": 0, \"inputs\": [{\"name\": \"samples\", \"type\": \"LATENT\", \"link\": 35}, {\"name\": \"vae\", \"type\": \"VAE\", \"link\": 76}], \"outputs\": [{\"name\": \"IMAGE\", \"type\": \"IMAGE\", \"links\": [56], \"slot_index\": 0}], \"properties\": {\"Node name for S&R\": \"VAEDecode\"}, \"widgets_values\": []}, {\"id\": 7, \"type\": \"CLIPTextEncode\", \"pos\": [413, 389], \"size\": [425.27801513671875, 180.6060791015625], \"flags\": {}, \"order\": 5, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 75}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": [52], \"slot_index\": 0}], \"properties\": {\"Node name for S&R\": \"CLIPTextEncode\"}, \"widgets_values\": [\"\\u8272\\u8c03\\u8273\\u4e3d\\uff0c\\u8fc7\\u66dd\\uff0c\\u9759\\u6001\\uff0c\\u7ec6\\u8282\\u6a21\\u7cca\\u4e0d\\u6e05\\uff0c\\u5b57\\u5e55\\uff0c\\u98ce\\u683c\\uff0c\\u4f5c\\u54c1\\uff0c\\u753b\\u4f5c\\uff0c\\u753b\\u9762\\uff0c\\u9759\\u6b62\\uff0c\\u6574\\u4f53\\u53d1\\u7070\\uff0c\\u6700\\u5dee\\u8d28\\u91cf\\uff0c\\u4f4e\\u8d28\\u91cf\\uff0cJPEG\\u538b\\u7f29\\u6b8b\\u7559\\uff0c\\u4e11\\u964b\\u7684\\uff0c\\u6b8b\\u7f3a\\u7684\\uff0c\\u591a\\u4f59\\u7684\\u624b\\u6307\\uff0c\\u753b\\u5f97\\u4e0d\\u597d\\u7684\\u624b\\u90e8\\uff0c\\u753b\\u5f97\\u4e0d\\u597d\\u7684\\u8138\\u90e8\\uff0c\\u7578\\u5f62\\u7684\\uff0c\\u6bc1\\u5bb9\\u7684\\uff0c\\u5f62\\u6001\\u7578\\u5f62\\u7684\\u80a2\\u4f53\\uff0c\\u624b\\u6307\\u878d\\u5408\\uff0c\\u9759\\u6b62\\u4e0d\\u52a8\\u7684\\u753b\\u9762\\uff0c\\u6742\\u4e71\\u7684\\u80cc\\u666f\\uff0c\\u4e09\\u6761\\u817f\\uff0c\\u80cc\\u666f\\u4eba\\u5f88\\u591a\\uff0c\\u5012\\u7740\\u8d70\"]}, {\"id\": 3, \"type\": \"KSampler\", \"pos\": [863, 187], \"size\": [315, 262], \"flags\": {}, \"order\": 8, \"mode\": 0, \"inputs\": [{\"name\": \"model\", \"type\": \"MODEL\", \"link\": 79}, {\"name\": \"positive\", \"type\": \"CONDITIONING\", \"link\": 46}, {\"name\": \"negative\", \"type\": \"CONDITIONING\", \"link\": 52}, {\"name\": \"latent_image\", \"type\": \"LATENT\", \"link\": 80}], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"links\": [35], \"slot_index\": 0}], \"properties\": {\"Node name for S&R\": \"KSampler\"}, \"widgets_values\": [704883238463297, \"fixed\", 20, 3, \"euler\", \"simple\", 1]}, {\"id\": 28, \"type\": \"SaveAnimatedWEBP\", \"pos\": [1460, 190], \"size\": [870.8511352539062, 643.7430419921875], \"flags\": {}, \"order\": 10, \"mode\": 0, \"inputs\": [{\"name\": \"images\", \"type\": \"IMAGE\", \"link\": 56}], \"outputs\": [], \"properties\": {}, \"widgets_values\": [\"ComfyUI\", 24, false, 80, \"default\", \"\"]}, {\"id\": 6, \"type\": \"CLIPTextEncode\", \"pos\": [415, 186], \"size\": [422.84503173828125, 164.31304931640625], \"flags\": {}, \"order\": 4, \"mode\": 0, \"inputs\": [{\"name\": \"clip\", \"type\": \"CLIP\", \"link\": 74}], \"outputs\": [{\"name\": \"CONDITIONING\", \"type\": \"CONDITIONING\", \"links\": [46], \"slot_index\": 0}], \"properties\": {\"Node name for S&R\": \"CLIPTextEncode\"}, \"widgets_values\": [\"a fox moving quickly in a beautiful winter scenery nature trees sunset tracking camera\"]}, {\"id\": 38, \"type\": \"CLIPLoader\", \"pos\": [40, 270], \"size\": [315, 82], \"flags\": {}, \"order\": 0, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"CLIP\", \"type\": \"CLIP\", \"links\": [74, 75], \"slot_index\": 0}], \"properties\": {\"Node name for S&R\": \"CLIPLoader\"}, \"widgets_values\": [\"umt5_xxl_fp16.safetensors\", \"wan\", \"default\"]}, {\"id\": 40, \"type\": \"EmptyHunyuanLatentVideo\", \"pos\": [515.8720703125, 634.15283203125], \"size\": [315, 130], \"flags\": {}, \"order\": 1, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"LATENT\", \"type\": \"LATENT\", \"links\": [80], \"slot_index\": 0}], \"properties\": {\"Node name for S&R\": \"EmptyHunyuanLatentVideo\"}, \"widgets_values\": [832, 480, 33, 1]}, {\"id\": 37, \"type\": \"UNETLoader\", \"pos\": [529.8934936523438, 48.954288482666016], \"size\": [315, 82], \"flags\": {}, \"order\": 2, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"MODEL\", \"type\": \"MODEL\", \"links\": [79, 84], \"slot_index\": 0}], \"properties\": {\"Node name for S&R\": \"UNETLoader\"}, \"widgets_values\": [\"wan_2.1_t2v_1.3B.safetensors\", \"default\"]}, {\"id\": 42, \"type\": \"ModelSave\", \"pos\": [1248.46240234375, -49.36208724975586], \"size\": [315, 58], \"flags\": {}, \"order\": 6, \"mode\": 0, \"inputs\": [{\"name\": \"model\", \"type\": \"MODEL\", \"link\": 84}], \"outputs\": [], \"properties\": {\"Node name for S&R\": \"ModelSave\"}, \"widgets_values\": [\"diffusion_models/wan\"]}, {\"id\": 43, \"type\": \"VAESave\", \"pos\": [1006.6959228515625, 666.168212890625], \"size\": [315, 58], \"flags\": {}, \"order\": 7, \"mode\": 0, \"inputs\": [{\"name\": \"vae\", \"type\": \"VAE\", \"link\": 85}], \"outputs\": [], \"properties\": {\"Node name for S&R\": \"VAESave\"}, \"widgets_values\": [\"vae/wan\"]}, {\"id\": 39, \"type\": \"VAELoader\", \"pos\": [890, 500], \"size\": [278.68310546875, 58], \"flags\": {}, \"order\": 3, \"mode\": 0, \"inputs\": [], \"outputs\": [{\"name\": \"VAE\", \"type\": \"VAE\", \"links\": [76, 85], \"slot_index\": 0}], \"properties\": {\"Node name for S&R\": \"VAELoader\"}, \"widgets_values\": [\"Wan2.1_VAE.pth\"]}], \"links\": [[35, 3, 0, 8, 0, \"LATENT\"], [46, 6, 0, 3, 1, \"CONDITIONING\"], [52, 7, 0, 3, 2, \"CONDITIONING\"], [56, 8, 0, 28, 0, \"IMAGE\"], [74, 38, 0, 6, 0, \"CLIP\"], [75, 38, 0, 7, 0, \"CLIP\"], [76, 39, 0, 8, 1, \"VAE\"], [79, 37, 0, 3, 0, \"MODEL\"], [80, 40, 0, 3, 3, \"LATENT\"], [84, 37, 0, 42, 0, \"MODEL\"], [85, 39, 0, 43, 0, \"VAE\"]], \"groups\": [], \"config\": {}, \"extra\": {\"ds\": {\"scale\": 1.2284597357367681, \"offset\": [-518.2796927170307, 256.93909655467314]}}, \"version\": 0.4}"
+        },
+        "tensor_keys": 194,
+        "sample": [
+          "conv1.bias",
+          "conv1.weight",
+          "conv2.bias",
+          "conv2.weight",
+          "decoder.conv1.bias"
+        ]
+      }
+    },
+    {
+      "root": "E:\\ComfyUI_Wan\\models",
+      "path": "E:\\ComfyUI_Wan\\models\\vae\\Wan2_1_VAE_bf16.safetensors",
+      "realpath": "E:\\ComfyUI_Wan\\models\\vae\\Wan2_1_VAE_bf16.safetensors",
+      "category": "vae",
+      "name": "Wan2_1_VAE_bf16.safetensors",
+      "bytes": 253806278,
+      "ext": ".safetensors",
+      "header": {
+        "parse": "ok",
+        "header_len": 21208,
+        "arch": null,
+        "metadata": {
+          "format": "pt"
+        },
+        "tensor_keys": 194,
+        "sample": [
+          "conv1.bias",
+          "conv1.weight",
+          "conv2.bias",
+          "conv2.weight",
+          "decoder.conv1.bias"
+        ]
+      }
+    }
+  ]
+}

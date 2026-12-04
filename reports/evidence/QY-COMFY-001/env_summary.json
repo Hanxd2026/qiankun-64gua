@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-12-04T11:57:19+08:00",
+  "host": "LAPTOP-BOVO70Q9",
+  "comfyui": {
+    "code_dir": "D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI",
+    "data_dir": "D:\\ComfyUI",
+    "version": "0.45.3",
+    "git_commit": "71096d1af6c9d1c34fc42094ec4ec59768104786",
+    "desktop_version": "1.2.3.0",
+    "desktop_exe": "D:\\Users\\lenovo\\AppData\\Local\\Programs\\ComfyUI\\Comfy Desktop\\Comfy Desktop.exe",
+    "desktop_launcher_args": "<none in shortcut>",
+    "last_observed_port": 8000,
+    "last_log": "D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\logs\\comfyui.log",
+    "python": "3.12.11 (uv cpython-3.12.11-windows-x86_64-none)",
+    "manager": "4.2.1",
+    "frontend": "1.57.1"
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_total_mib": 8151,
+    "vram_used_mib": 0,
+    "vram_free_mib": 7899,
+    "driver": "617.14",
+    "cuda_umd": "13.4"
+  },
+  "api": [
+    {
+      "url": "http://127.0.0.1:8188/system_stats",
+      "ok": false,
+      "detail": "curl exit 7; no listener on 8188"
+    },
+    {
+      "url": "http://127.0.0.1:8188/object_info",
+      "ok": false,
+      "detail": "not tested after connection failure"
+    },
+    {
+      "url": "http://127.0.0.1:8188/queue",
+      "ok": false,
+      "detail": "not tested after connection failure"
+    },
+    {
+      "url": "http://127.0.0.1:8000/system_stats",
+      "ok": false,
+      "detail": "curl exit 7; no listener on 8000"
+    }
+  ],
+  "models": {
+    "unique_files": 40,
+    "categories": {
+      "audio_encoders": 4,
+      "checkpoints": 3,
+      "clip": 1,
+      "diffusion_models": 9,
+      "loras": 5,
+      "model_patches": 1,
+      "text_encoders": 6,
+      "upscale_models": 3,
+      "vae": 8
+    },
+    "controlnet": 0,
+    "ipadapter": 0,
+    "clip_vision": 0
+  },
+  "custom_nodes": [
+    {
+      "name": "ComfyUI-GGUF",
+      "commit": "6ea2651e7df66d7585f6ffee804b20e92fb38b8a"
+    },
+    {
+      "name": "ComfyUI_wav2lip",
+      "commit": "4ed7fb15812acaf7d364d3a859c1523ad8b8274b"
+    }
+  ],
+  "notes": [
+    "ComfyUI not running; no generation performed",
+    "no ControlNet/IPAdapter files found",
+    "model categories are path-derived except where safetensors header provided architecture fields"
+  ]
+}

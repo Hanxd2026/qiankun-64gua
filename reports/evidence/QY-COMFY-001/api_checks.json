@@ -1,0 +1,22 @@
+[
+  {
+    "url": "http://127.0.0.1:8188/system_stats",
+    "ok": false,
+    "detail": "curl exit 7; no listener on 8188"
+  },
+  {
+    "url": "http://127.0.0.1:8188/object_info",
+    "ok": false,
+    "detail": "not tested after connection failure"
+  },
+  {
+    "url": "http://127.0.0.1:8188/queue",
+    "ok": false,
+    "detail": "not tested after connection failure"
+  },
+  {
+    "url": "http://127.0.0.1:8000/system_stats",
+    "ok": false,
+    "detail": "curl exit 7; no listener on 8000"
+  }
+]
