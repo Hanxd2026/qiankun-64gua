@@ -1,0 +1,181 @@
+{
+  "contract_id": "QY-HEX-COMPONENT-0.1",
+  "contract_version": "0.1.0-draft",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-12-04",
+  "data_authority": {
+    "document": "docs/10_DATA_STANDARD.md",
+    "version": "0.1.0-draft",
+    "encoding_rule": "§3: 自下而上, yaos[0]=初爻, 阳=1, 阴=0; 展示层禁止 0/1",
+    "rule": "This contract MUST NOT define a second yin/yang encoding. It consumes yaos as-is."
+  },
+  "input": {
+    "gua_record": {
+      "required_from_data_standard": ["id", "name", "upper", "lower", "yaos", "sources", "status"],
+      "proposed_additions_pending_approval": ["short_name", "seal_text"],
+      "visual_copy_source": "separate L3 visual content layer keyed by gua_id; not canonical scripture",
+      "visual_copy_fields": ["left_lines", "right_lines", "bottom_lines", "seal_text"],
+      "prohibited": ["inventing gua data", "string-slicing name to guess short_name", "using visual copy as guaci/yaoci"]
+    },
+    "interaction": {
+      "changing_lines": {
+        "type": "int[]",
+        "range": [0, 5],
+        "order": "bottom-up, 0=初爻",
+        "constraints": ["unique", "sorted ascending", "empty means no change"],
+        "scope": "ephemeral interaction state; NOT written into canonical 64-gua record"
+      }
+    },
+    "render_context": {
+      "surface": ["card_3x2", "mobile_375", "thumbnail_third", "video_9x16", "game_375"],
+      "state": ["default", "selected", "changing", "disabled"],
+      "reduced_motion": "boolean",
+      "theme": ["theme.paper-ink", "theme.ink-gold", "unresolved"]
+    }
+  },
+  "field_mapping": {
+    "id": "gua.id (wenwang_no); display may show 文王序 only if labeled",
+    "name": "gua.name (通行卦名, 2-4 chars); do NOT use as single title character",
+    "short_name": "gua.short_name (proposed) for title single-character slot; UNKNOWN if missing",
+    "upper": "gua.upper",
+    "lower": "gua.lower",
+    "yaos": "gua.yaos (authoritative six-line data)",
+    "lines_bottom_up": "DEPRECATED ALIAS ONLY. Must be derived directly from gua.yaos for backward compatibility; never independently maintained.",
+    "left_lines/right_lines/bottom_lines": "L3 visual copy keyed by gua.id; source_status required; not scripture unless separately verified",
+    "seal_text": "L3/visual seal rule; not canonical scripture",
+    "sources": "gua.sources; render source badge/link; never hide"
+  },
+  "derived": {
+    "changed_yaos": {
+      "formula": "for i in 0..5: changed_yaos[i] = gua.yaos[i] if i not in changing_lines else 1 - gua.yaos[i]",
+      "length": 6,
+      "encoding": "same as 10_DATA_STANDARD §3; no new encoding"
+    },
+    "lower_bits": "changed_yaos[0:3]",
+    "upper_bits": "changed_yaos[3:6]",
+    "trigram_lookup": {
+      "note": "map 3-bit bottom-up pattern to trigram names using the same convention as 10_DATA_STANDARD §3/§4; do not hand-map per gua",
+      "mapping": {
+        "111": "乾",
+        "110": "兑",
+        "101": "离",
+        "100": "震",
+        "011": "巽",
+        "010": "坎",
+        "001": "艮",
+        "000": "坤"
+      }
+    },
+    "changed_gua_lookup": {
+      "query": "(changed_upper, changed_lower)",
+      "target": "one unique 64-gua record from 10_DATA_STANDARD data",
+      "required": ["changed_gua_id", "changed_gua_name"],
+      "if_not_found": "UNKNOWN; render must not invent or guess"
+    },
+    "relation_labels": {
+      "allowed_only_if_verified": ["pure", "xiaoxi", "cover", "opposite"],
+      "changed_relation": "do not label as classical relation unless 10_DATA_STANDARD V6/V7 data confirms; otherwise label DERIVED_ONLY",
+      "artistic_labels": "must be marked ARTISTIC_VARIANT and must not imply classical authority"
+    }
+  },
+  "validation": [
+    {
+      "id": "HX-V1",
+      "check": "gua.yaos is length 6 and each element is 0/1",
+      "source": "10_DATA_STANDARD V2"
+    },
+    {
+      "id": "HX-V2",
+      "check": "changing_lines are unique, sorted, and in 0..5",
+      "failure": "block render"
+    },
+    {
+      "id": "HX-V3",
+      "check": "changed_yaos = flip of gua.yaos at changing_lines; all other positions identical",
+      "failure": "block render"
+    },
+    {
+      "id": "HX-V4",
+      "check": "changed lower/upper derived from changed_yaos slices; no manual override",
+      "failure": "block render"
+    },
+    {
+      "id": "HX-V5",
+      "check": "changed (upper, lower) resolves to exactly one gua record; original gua id remains unchanged",
+      "failure": "UNKNOWN; block relation claim"
+    },
+    {
+      "id": "HX-V6",
+      "check": "if changing_lines is empty, changed_yaos equals gua.yaos and changed_gua_id equals original",
+      "failure": "block render"
+    },
+    {
+      "id": "HX-V7",
+      "check": "if all six lines change, relation is DERIVED_ONLY or verified opposite per 10_DATA_STANDARD V6; do not auto-label with unsourced classical names",
+      "failure": "label UNKNOWN"
+    },
+    {
+      "id": "HX-V8",
+      "check": "visual does not display 0/1; yin/yang is geometry + optional text",
+      "source": "10_DATA_STANDARD V10"
+    },
+    {
+      "id": "HX-V9",
+      "check": "color is not the only encoding for yin/yang/selection/change",
+      "failure": "accessibility fail"
+    },
+    {
+      "id": "HX-V10",
+      "check": "source badge/link cannot be hidden for canonical scripture; L3 visual copy labeled non-scripture",
+      "failure": "content-integrity fail"
+    }
+  ],
+  "layout_contract": {
+    "fixed_geometry": {
+      "canvas_ratio": "3:2",
+      "hex_width": 80,
+      "bar_height": 7,
+      "gap": 5,
+      "yin_gap": 14,
+      "total_height": 67,
+      "line_main": 4,
+      "line_secondary": 2,
+      "line_hairline": 1,
+      "source": "design_engine/config/design_tokens.py; 3:2 card baseline"
+    },
+    "terminal_pixels": {
+      "card_3x2": {"hex_width": 80, "bar_height": 7, "line_main": 4},
+      "mobile_375": {"hex_width": [112, 128], "bar_height": [8, 10], "body_min": 16, "tap_min": 44, "note": "recompose; do not scale 1536 card"},
+      "thumbnail_third": {"display_width_approx": 125, "hex_width": [40, 48], "body_readable": false, "acceptance": "brand/gua name/hex silhouette only"},
+      "video_9x16": {"hex_width": 420, "bar_height": 34, "gap": 46, "note": "separate video token, not card scale"},
+      "game_375": {"hex_width": [96, 128], "bar_height": [8, 10], "tap_min": 44}
+    },
+    "rule": "pixel values are per-surface parameters derived from geometric ratios, not naive multiplication."
+  },
+  "states": {
+    "default": "structure lines + primary info; no accent",
+    "selected": "line/contrast/background differentiation; not color-only",
+    "changing": "temporary changed-line emphasis; revert after interaction",
+    "disabled": "reduced contrast but readable; no color-only",
+    "focus": "visible focus ring; keyboard/touch",
+    "error": "separate state color/text; never re-use cinnabar as error",
+    "reduced_motion": "static/fade; no transform loops"
+  },
+  "accessibility": {
+    "text_alternative": "e.g. 乾为天，六爻皆阳；or 泰，下乾上坤",
+    "min_body_px_mobile": 16,
+    "tap_target_px": 44,
+    "contrast_target": "4.5:1",
+    "no_hover_only": true,
+    "reduced_motion": true,
+    "do_not_rely_on_color": true
+  },
+  "unknowns": [
+    "short_name field not yet in 10_DATA_STANDARD",
+    "seal_text rule not yet in 10_DATA_STANDARD",
+    "visual copy L3 layer not yet defined",
+    "64-gua lookup dataset not yet audited/frozen",
+    "SURFACE pixel values are proposals pending visual tests",
+    "A/B theme mapping not final"
+  ]
+}
