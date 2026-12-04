@@ -119,7 +119,7 @@ def build():
         "C_mohei_juyu": wrap(bodyC, "方案C 墨黑矩域", bgC),
     }
     for name, svg in sources.items():
-        (DIR / f"{name}.svg").write_text(svg, encoding="utf-8")
+        (DIR / f"{name}.svg").write_text(svg, encoding="utf-8", newline="\n")
 
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=CHROME, headless=True, args=["--no-sandbox"])

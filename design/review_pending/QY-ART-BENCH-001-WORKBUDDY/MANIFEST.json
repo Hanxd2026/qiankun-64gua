@@ -31,8 +31,8 @@
     },
     {
       "path": "A_yuebai_jian.svg",
-      "bytes": 2874390,
-      "sha256": "38d79cfb4b38ff8f9eb557fabc855a95ac3f6a1f32a92e67d187389d5248ce2f"
+      "bytes": 2874350,
+      "sha256": "174e2116acc53d6612fc2af369c6f7b36a5be767b09015a38f8c26f4726ace39"
     },
     {
       "path": "B_mohei_tianheng.png",
@@ -45,8 +45,8 @@
     },
     {
       "path": "B_mohei_tianheng.svg",
-      "bytes": 2815590,
-      "sha256": "a2a9e7f2e28a7070265bef438c25968d387436ede4081eba4f56ffdb78964364"
+      "bytes": 2815543,
+      "sha256": "508222a12b93478c0b3fece94d5901e06a028bb6bf2fb51192e3097f1c95f7e8"
     },
     {
       "path": "bg_A_clean.png",
@@ -77,8 +77,8 @@
     },
     {
       "path": "build_bench_v2.py",
-      "bytes": 7768,
-      "sha256": "f19b2f059c6eacc91ad5ec325bc650da14bcd2a9b2bdd2bc5f36773fd88b2376"
+      "bytes": 7782,
+      "sha256": "596a62bfa8cffdcf0d1d3dffdb7cd4aa6448c726a98a007da8fc5ee7429dda83"
     },
     {
       "path": "C_mohei_juyu.png",
@@ -91,8 +91,8 @@
     },
     {
       "path": "C_mohei_juyu.svg",
-      "bytes": 2377464,
-      "sha256": "9c0d1558b572f4e4e16a4c42c997fe5e39d28c2269cab376174746c77f645b79"
+      "bytes": 2377416,
+      "sha256": "2f83427c407e3ba927c66e622a97e49394691231dcfafd553c8bf606469fc4e6"
     },
     {
       "path": "comparison_three_directions.png",
