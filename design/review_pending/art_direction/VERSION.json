@@ -1,0 +1,10 @@
+{
+  "engine_name": "QY-VISUAL-ENGINE",
+  "engine_version": "0.1.0",
+  "engine_code_commit": "fc161bec878fecc53186e7e82d037632eba536f8",
+  "engine_anchor_commit": "0d1601763c05a5d91ed8af668a2daebaa4f7d77a",
+  "current_repo_head_before_art_commit": "7bb6b63bb743673b8a762b006486dc993a894e91",
+  "validator_status": "PENDING",
+  "render_backend": "Python SVG composition + Playwright Chromium screenshot",
+  "canvas": [1536, 1024]
+}

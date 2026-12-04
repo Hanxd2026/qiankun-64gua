@@ -1,0 +1,74 @@
+{
+  "status": "PENDING",
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "name": "canvas_colors_line_widths",
+      "ok": true
+    },
+    {
+      "name": "font_files",
+      "ok": true
+    },
+    {
+      "name": "layout_bounds",
+      "ok": true
+    },
+    {
+      "name": "content_qian",
+      "ok": true
+    },
+    {
+      "name": "content_kun",
+      "ok": true
+    },
+    {
+      "name": "render_qian",
+      "ok": true
+    },
+    {
+      "name": "render_kun",
+      "ok": true
+    },
+    {
+      "name": "fixed_layers_identical",
+      "ok": true
+    }
+  ],
+  "pending": [
+    "FONTS.title",
+    "FONTS.body",
+    "TITLE.font_size",
+    "SIDE_TEXT boxes/font sizes",
+    "BOTTOM_TEXT box/font size",
+    "SEAL rule/text size",
+    "SPEC_PANEL box",
+    "background/frame/ornament asset fidelity",
+    "64-gua content/classic sources"
+  ],
+  "fixed_layer_digests": {
+    "qian": {
+      "layer-background": "9f8c48b1fe85356a38af2b1505f14c98da40170c967754430ec1e3d04b799b2b",
+      "layer-frame": "188eddbe28eb2acf329dc7fec11a36f7f27736fe4274a751883651650df6437b",
+      "layer-ornaments": "e4dddf041d1f5343e73a7dbd89b5712a1e605e3cb9b35b6ba7f7e4816d707df9",
+      "layer-bagua": "797cccd13da3efcc92ee6deedba36f8d4cac3905a9d233b987932837d2af8489"
+    },
+    "kun": {
+      "layer-background": "9f8c48b1fe85356a38af2b1505f14c98da40170c967754430ec1e3d04b799b2b",
+      "layer-frame": "188eddbe28eb2acf329dc7fec11a36f7f27736fe4274a751883651650df6437b",
+      "layer-ornaments": "e4dddf041d1f5343e73a7dbd89b5712a1e605e3cb9b35b6ba7f7e4816d707df9",
+      "layer-bagua": "797cccd13da3efcc92ee6deedba36f8d4cac3905a9d233b987932837d2af8489"
+    }
+  },
+  "outputs": {
+    "qian": {
+      "svg_sha256": "9b2f736c62e131572eb3e6099897fa594bc978b09d4cd7fb70487ac383d6b05b",
+      "png_sha256": "46e71f9b792f573ce29eaeee4137858a76b2411520b88ee12f3696e2250ee365"
+    },
+    "kun": {
+      "svg_sha256": "ec37bb95f1af50ccc6b18a41fb96cbadb3071a7bcc49c5445b9da9c1fc059e7b",
+      "png_sha256": "aebf4cde14d29ce2a8ff4d36996d68b085b9b5591f66bcb3b38ca612189458b1"
+    }
+  }
+}

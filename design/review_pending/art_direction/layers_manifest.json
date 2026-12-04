@@ -1,0 +1,109 @@
+{
+  "canvas": [
+    1536,
+    1024
+  ],
+  "engine_code_commit": "fc161bec878fecc53186e7e82d037632eba536f8",
+  "fixed_layers": [
+    {
+      "file": "layers\\fixed\\00_background_full.svg",
+      "sha256": "ed0bdb7bee6afd6c9f320ca0201a24a3e5840b454d10c1ec6b25e8e9c3146cce"
+    },
+    {
+      "file": "layers\\fixed\\01_sky_glow_stars.svg",
+      "sha256": "f9bfb7d98071a7806962bfa91e4cbb5940f9f77d48161fa609eeac2cc1eef3b3"
+    },
+    {
+      "file": "layers\\fixed\\02_mountains.svg",
+      "sha256": "9ba7b4531645eb910755672f39208fb8210bd2af2ef9b40273eaac434e1b5f23"
+    },
+    {
+      "file": "layers\\fixed\\03_clouds_ornaments.svg",
+      "sha256": "29b8319a0b94af235436a9ad2a39b14c3ee4cddc8b7c30891c26a6a0614aac49"
+    },
+    {
+      "file": "layers\\fixed\\04_frame.svg",
+      "sha256": "ef4017bb1be0e816ea051d7996d03d7f371c8c22108a40d64207f7fa53f1ef51"
+    },
+    {
+      "file": "layers\\fixed\\05_bagua.svg",
+      "sha256": "6ab75bce2a7974703c900fa5580842eaa7d78b19a9be7e1e6686fc9a3b9c5a8d"
+    }
+  ],
+  "variable_layers": [
+    {
+      "file": "layers\\qian\\06_title.svg",
+      "sha256": "582987e47dc9cf5ad6aa280c311fc2878c244224327ae2062df0ef093e78dbc6"
+    },
+    {
+      "file": "layers\\qian\\07_side_text.svg",
+      "sha256": "199aa7bcd99d9b99aaa52fca2f451e14aff08278408c61c038fbb149a40ef48c"
+    },
+    {
+      "file": "layers\\qian\\08_bottom_text.svg",
+      "sha256": "6375d47fafec0f7cf2e586c2206b08192adecf93cde58de76951b02156f98435"
+    },
+    {
+      "file": "layers\\qian\\09_seal.svg",
+      "sha256": "49de35443da2aa882a4640708313fcb7af6e7f5051307317be9e75701228c04f"
+    },
+    {
+      "file": "layers\\qian\\06a_title_chars.svg",
+      "sha256": "269c116bca2648884d4196e817d2ead8cf957a93965fc5d2c1652bde5428f17a"
+    },
+    {
+      "file": "layers\\qian\\06b_title_hexagram.svg",
+      "sha256": "716fbe68aaae4113c040f8d612f66125c4f41d884b52917747b77c51b21569ed"
+    },
+    {
+      "file": "layers\\kun\\06_title.svg",
+      "sha256": "4c8503fe812cdb73817785493f764b27a8eaf9ef9dbc5b8824dfefaa5fdf57cd"
+    },
+    {
+      "file": "layers\\kun\\07_side_text.svg",
+      "sha256": "c380a763c521d96ccc2425b2dca7d525b4f470450f2d7d801772bdf51ff9ab88"
+    },
+    {
+      "file": "layers\\kun\\08_bottom_text.svg",
+      "sha256": "77d9f0601ce6e793b45500c73be1f72290c9696ab50b3fee67168c73f11954a7"
+    },
+    {
+      "file": "layers\\kun\\09_seal.svg",
+      "sha256": "095519685f72aff16bc3b47ce78de91bbb176b1824603665da323c937023525d"
+    },
+    {
+      "file": "layers\\kun\\06a_title_chars.svg",
+      "sha256": "1ccf061f3e3bbf5e99fc160f0583c1a28933d4c65ebb26504a927a8abaf0eca8"
+    },
+    {
+      "file": "layers\\kun\\06b_title_hexagram.svg",
+      "sha256": "292e11fa25158ab70b2a4bf2e3ff05d8c56b60c484328d4df7064b968585bc26"
+    }
+  ],
+  "layer_pngs": {
+    "layers\\fixed\\00_background_full.svg": "layers\\png\\fixed_00_background_full.png",
+    "layers\\fixed\\01_sky_glow_stars.svg": "layers\\png\\fixed_01_sky_glow_stars.png",
+    "layers\\fixed\\02_mountains.svg": "layers\\png\\fixed_02_mountains.png",
+    "layers\\fixed\\03_clouds_ornaments.svg": "layers\\png\\fixed_03_clouds_ornaments.png",
+    "layers\\fixed\\04_frame.svg": "layers\\png\\fixed_04_frame.png",
+    "layers\\fixed\\05_bagua.svg": "layers\\png\\fixed_05_bagua.png",
+    "layers\\qian\\06_title.svg": "layers\\png\\qian_06_title.png",
+    "layers\\qian\\07_side_text.svg": "layers\\png\\qian_07_side_text.png",
+    "layers\\qian\\08_bottom_text.svg": "layers\\png\\qian_08_bottom_text.png",
+    "layers\\qian\\09_seal.svg": "layers\\png\\qian_09_seal.png",
+    "layers\\qian\\06a_title_chars.svg": "layers\\png\\qian_06a_title_chars.png",
+    "layers\\qian\\06b_title_hexagram.svg": "layers\\png\\qian_06b_title_hexagram.png",
+    "layers\\kun\\06_title.svg": "layers\\png\\kun_06_title.png",
+    "layers\\kun\\07_side_text.svg": "layers\\png\\kun_07_side_text.png",
+    "layers\\kun\\08_bottom_text.svg": "layers\\png\\kun_08_bottom_text.png",
+    "layers\\kun\\09_seal.svg": "layers\\png\\kun_09_seal.png",
+    "layers\\kun\\06a_title_chars.svg": "layers\\png\\kun_06a_title_chars.png",
+    "layers\\kun\\06b_title_hexagram.svg": "layers\\png\\kun_06b_title_hexagram.png"
+  },
+  "composite_check_qian": {
+    "mean_abs_diff": 0.2776230706108941,
+    "max_diff": 149,
+    "pixels_changed": 10059
+  },
+  "transparent_png_note": "layer PNGs rendered with omit_background=True; fixed background layers are opaque by design."
+}

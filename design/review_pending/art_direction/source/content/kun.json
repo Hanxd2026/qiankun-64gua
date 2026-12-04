@@ -1,0 +1,13 @@
+{
+  "id": 2,
+  "name": "坤",
+  "full": "坤为地",
+  "upper": "坤",
+  "lower": "坤",
+  "lines_bottom_up": [0, 0, 0, 0, 0, 0],
+  "left_lines": ["地势坤", "君子以厚德载物"],
+  "right_lines": ["坤厚载物", "德合无疆"],
+  "bottom_lines": ["坤为地，厚德载物，", "柔顺贞正，成就万物。"],
+  "seal": "坤卦",
+  "content_status": "DRAFT_UNVERIFIED"
+}
