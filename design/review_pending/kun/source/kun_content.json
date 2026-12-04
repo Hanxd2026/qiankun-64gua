@@ -1,0 +1,14 @@
+{
+  "id": 2,
+  "name": "坤",
+  "full": "坤为地",
+  "trigram": "坤",
+  "title_left": "坤",
+  "title_right": "卦",
+  "subtitle": "元：亨：利：牝马之贞",
+  "left_lines": ["地势坤", "君子以厚德载物"],
+  "right_lines": ["坤厚载物", "德合无疆"],
+  "bottom_lines": ["坤为地，厚德载物，", "柔顺贞正，成就万物。"],
+  "seal": "坤卦",
+  "lines": [0, 0, 0, 0, 0, 0]
+}

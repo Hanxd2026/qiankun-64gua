@@ -1,0 +1,32 @@
+{
+  "baseline_sha256": "f73541364095fab38aebf3495b3401cc783f7da6f6d5e183c8c10d6187732921",
+  "baseline_size": [
+    1536,
+    1024
+  ],
+  "six_line_count": 6,
+  "v3_bar_geometry": {
+    "width": 80,
+    "height": 17,
+    "gap": 10
+  },
+  "variants": [
+    {
+      "variant": "qian_compact",
+      "outside": 0,
+      "changed": 8736
+    },
+    {
+      "variant": "qian_expanded",
+      "outside": 106,
+      "changed": 8842
+    },
+    {
+      "variant": "kun_compact",
+      "outside": 0,
+      "changed": 21552
+    }
+  ],
+  "comparison_image": "title_comparison.png",
+  "ok": true
+}
