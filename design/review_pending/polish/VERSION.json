@@ -1,0 +1,13 @@
+{
+  "engine_name": "QY-VISUAL-ENGINE",
+  "engine_version": "0.1.0",
+  "code_commit": "fc161bec878fecc53186e7e82d037632eba536f8",
+  "code_commit_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/fc161bec878fecc53186e7e82d037632eba536f8",
+  "snapshot_commit": "0d1601763c05a5d91ed8af668a2daebaa4f7d77a",
+  "status": "PENDING",
+  "notes": [
+    "engine assets are PENDING_ASSET_REBUILD placeholders, not V3 extracts",
+    "title/body fonts and several layout values are PENDING",
+    "renders are architecture drafts, not V3 fidelity"
+  ]
+}

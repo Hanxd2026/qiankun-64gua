@@ -1,0 +1,104 @@
+{
+  "canvas": [
+    1536,
+    1024
+  ],
+  "layers": [
+    {
+      "card": "qian",
+      "layer": "layer-background",
+      "file": "layers\\qian\\01_background.svg",
+      "sha256": "10c66ee8172782cd22dfffdc3b4e4d0013c04bb79ec5de5bbf1710822e97b2b0"
+    },
+    {
+      "card": "qian",
+      "layer": "layer-frame",
+      "file": "layers\\qian\\02_frame.svg",
+      "sha256": "ef4017bb1be0e816ea051d7996d03d7f371c8c22108a40d64207f7fa53f1ef51"
+    },
+    {
+      "card": "qian",
+      "layer": "layer-ornaments",
+      "file": "layers\\qian\\03_ornaments.svg",
+      "sha256": "6c81ccd13af444ea2d7c36af39c478bb9ee3827e33821e0d541a2a77320676a2"
+    },
+    {
+      "card": "qian",
+      "layer": "layer-bagua",
+      "file": "layers\\qian\\04_bagua.svg",
+      "sha256": "6ab75bce2a7974703c900fa5580842eaa7d78b19a9be7e1e6686fc9a3b9c5a8d"
+    },
+    {
+      "card": "qian",
+      "layer": "layer-title",
+      "file": "layers\\qian\\05_title.svg",
+      "sha256": "582987e47dc9cf5ad6aa280c311fc2878c244224327ae2062df0ef093e78dbc6"
+    },
+    {
+      "card": "qian",
+      "layer": "layer-side-text",
+      "file": "layers\\qian\\06_side_text.svg",
+      "sha256": "199aa7bcd99d9b99aaa52fca2f451e14aff08278408c61c038fbb149a40ef48c"
+    },
+    {
+      "card": "qian",
+      "layer": "layer-bottom",
+      "file": "layers\\qian\\07_bottom_text.svg",
+      "sha256": "6375d47fafec0f7cf2e586c2206b08192adecf93cde58de76951b02156f98435"
+    },
+    {
+      "card": "qian",
+      "layer": "layer-seal",
+      "file": "layers\\qian\\08_seal.svg",
+      "sha256": "49de35443da2aa882a4640708313fcb7af6e7f5051307317be9e75701228c04f"
+    },
+    {
+      "card": "kun",
+      "layer": "layer-background",
+      "file": "layers\\kun\\01_background.svg",
+      "sha256": "10c66ee8172782cd22dfffdc3b4e4d0013c04bb79ec5de5bbf1710822e97b2b0"
+    },
+    {
+      "card": "kun",
+      "layer": "layer-frame",
+      "file": "layers\\kun\\02_frame.svg",
+      "sha256": "ef4017bb1be0e816ea051d7996d03d7f371c8c22108a40d64207f7fa53f1ef51"
+    },
+    {
+      "card": "kun",
+      "layer": "layer-ornaments",
+      "file": "layers\\kun\\03_ornaments.svg",
+      "sha256": "6c81ccd13af444ea2d7c36af39c478bb9ee3827e33821e0d541a2a77320676a2"
+    },
+    {
+      "card": "kun",
+      "layer": "layer-bagua",
+      "file": "layers\\kun\\04_bagua.svg",
+      "sha256": "6ab75bce2a7974703c900fa5580842eaa7d78b19a9be7e1e6686fc9a3b9c5a8d"
+    },
+    {
+      "card": "kun",
+      "layer": "layer-title",
+      "file": "layers\\kun\\05_title.svg",
+      "sha256": "4c8503fe812cdb73817785493f764b27a8eaf9ef9dbc5b8824dfefaa5fdf57cd"
+    },
+    {
+      "card": "kun",
+      "layer": "layer-side-text",
+      "file": "layers\\kun\\06_side_text.svg",
+      "sha256": "c380a763c521d96ccc2425b2dca7d525b4f470450f2d7d801772bdf51ff9ab88"
+    },
+    {
+      "card": "kun",
+      "layer": "layer-bottom",
+      "file": "layers\\kun\\07_bottom_text.svg",
+      "sha256": "77d9f0601ce6e793b45500c73be1f72290c9696ab50b3fee67168c73f11954a7"
+    },
+    {
+      "card": "kun",
+      "layer": "layer-seal",
+      "file": "layers\\kun\\08_seal.svg",
+      "sha256": "095519685f72aff16bc3b47ce78de91bbb176b1824603665da323c937023525d"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "kun.svg": {
+    "bytes": 14104,
+    "sha256": "ec37bb95f1af50ccc6b18a41fb96cbadb3071a7bcc49c5445b9da9c1fc059e7b"
+  },
+  "kun_original_1536x1024.png": {
+    "bytes": 351532,
+    "sha256": "aebf4cde14d29ce2a8ff4d36996d68b085b9b5591f66bcb3b38ca612189458b1"
+  },
+  "layers/kun/01_background.svg": {
+    "bytes": 1846,
+    "sha256": "10c66ee8172782cd22dfffdc3b4e4d0013c04bb79ec5de5bbf1710822e97b2b0"
+  },
+  "layers/kun/02_frame.svg": {
+    "bytes": 944,
+    "sha256": "ef4017bb1be0e816ea051d7996d03d7f371c8c22108a40d64207f7fa53f1ef51"
+  },
+  "layers/kun/03_ornaments.svg": {
+    "bytes": 1034,
+    "sha256": "6c81ccd13af444ea2d7c36af39c478bb9ee3827e33821e0d541a2a77320676a2"
+  },
+  "layers/kun/04_bagua.svg": {
+    "bytes": 5798,
+    "sha256": "6ab75bce2a7974703c900fa5580842eaa7d78b19a9be7e1e6686fc9a3b9c5a8d"
+  },
+  "layers/kun/05_title.svg": {
+    "bytes": 1981,
+    "sha256": "4c8503fe812cdb73817785493f764b27a8eaf9ef9dbc5b8824dfefaa5fdf57cd"
+  },
+  "layers/kun/06_side_text.svg": {
+    "bytes": 2128,
+    "sha256": "c380a763c521d96ccc2425b2dca7d525b4f470450f2d7d801772bdf51ff9ab88"
+  },
+  "layers/kun/07_bottom_text.svg": {
+    "bytes": 448,
+    "sha256": "77d9f0601ce6e793b45500c73be1f72290c9696ab50b3fee67168c73f11954a7"
+  },
+  "layers/kun/08_seal.svg": {
+    "bytes": 547,
+    "sha256": "095519685f72aff16bc3b47ce78de91bbb176b1824603665da323c937023525d"
+  },
+  "layers/qian/01_background.svg": {
+    "bytes": 1846,
+    "sha256": "10c66ee8172782cd22dfffdc3b4e4d0013c04bb79ec5de5bbf1710822e97b2b0"
+  },
+  "layers/qian/02_frame.svg": {
+    "bytes": 944,
+    "sha256": "ef4017bb1be0e816ea051d7996d03d7f371c8c22108a40d64207f7fa53f1ef51"
+  },
+  "layers/qian/03_ornaments.svg": {
+    "bytes": 1034,
+    "sha256": "6c81ccd13af444ea2d7c36af39c478bb9ee3827e33821e0d541a2a77320676a2"
+  },
+  "layers/qian/04_bagua.svg": {
+    "bytes": 5798,
+    "sha256": "6ab75bce2a7974703c900fa5580842eaa7d78b19a9be7e1e6686fc9a3b9c5a8d"
+  },
+  "layers/qian/05_title.svg": {
+    "bytes": 1295,
+    "sha256": "582987e47dc9cf5ad6aa280c311fc2878c244224327ae2062df0ef093e78dbc6"
+  },
+  "layers/qian/06_side_text.svg": {
+    "bytes": 2128,
+    "sha256": "199aa7bcd99d9b99aaa52fca2f451e14aff08278408c61c038fbb149a40ef48c"
+  },
+  "layers/qian/07_bottom_text.svg": {
+    "bytes": 448,
+    "sha256": "6375d47fafec0f7cf2e586c2206b08192adecf93cde58de76951b02156f98435"
+  },
+  "layers/qian/08_seal.svg": {
+    "bytes": 547,
+    "sha256": "49de35443da2aa882a4640708313fcb7af6e7f5051307317be9e75701228c04f"
+  },
+  "layers_manifest.json": {
+    "bytes": 3279,
+    "sha256": "a51da62ce8b599f5f4b62cc0bac65320007d1c1efc16b22aa6c9f615f03435dc"
+  },
+  "qian.svg": {
+    "bytes": 13424,
+    "sha256": "9b2f736c62e131572eb3e6099897fa594bc978b09d4cd7fb70487ac383d6b05b"
+  },
+  "qian_original_1536x1024.png": {
+    "bytes": 347534,
+    "sha256": "46e71f9b792f573ce29eaeee4137858a76b2411520b88ee12f3696e2250ee365"
+  },
+  "REVIEW_README.md": {
+    "bytes": 3523,
+    "sha256": "2a2a4a98827672488625d309fa3ef7244384779ed61c2762a78dfb290357b6af"
+  },
+  "source/assets/background.svg": {
+    "bytes": 1875,
+    "sha256": "ec3b83ca2ad583c382db7374094db5a1487b48b8d8af85f78b6a5ce8e7771147"
+  },
+  "source/assets/frame.svg": {
+    "bytes": 1017,
+    "sha256": "05874862505fab28e488fb909de028b163651d239585bd6079d3364944f4d9de"
+  },
+  "source/assets/ornaments.svg": {
+    "bytes": 1088,
+    "sha256": "ba661fb3a97eddebb3b677e26453ae5fb5e9d2235b87d3a4bb34c263e53dc40c"
+  },
+  "source/components/__init__.py": {
+    "bytes": 33,
+    "sha256": "56e58276e8a5f6978df454b3e7185d3ba738498ca1ce05ab040bce2cf2174a95"
+  },
+  "source/components/bagua.py": {
+    "bytes": 2354,
+    "sha256": "cf915ee8241afdb55a52e2a7f3a509983f6255c2ecab2dcb3a282f4c63a43686"
+  },
+  "source/components/hexagram.py": {
+    "bytes": 3600,
+    "sha256": "cdd168b461b81eebf1c513f87307a7347a965068b04d12a32461355df829872d"
+  },
+  "source/components/seal.py": {
+    "bytes": 840,
+    "sha256": "ba6c6d1740100e5be7e9932a8ae417da48d9c8fd107fca9791d084181fe6f1db"
+  },
+  "source/components/text_blocks.py": {
+    "bytes": 1840,
+    "sha256": "ef1b5968c8a19b6572466a2aa38512b3ef8d151cbb649f6d0eaae99b8c895204"
+  },
+  "source/components/title.py": {
+    "bytes": 1401,
+    "sha256": "e8cf49da64c705b00b68e777f93025058c85453fcf546f1cf8335405b5592c09"
+  },
+  "source/config/__init__.py": {
+    "bytes": 33,
+    "sha256": "56e58276e8a5f6978df454b3e7185d3ba738498ca1ce05ab040bce2cf2174a95"
+  },
+  "source/config/design_tokens.py": {
+    "bytes": 3526,
+    "sha256": "47f7e4cae7419b04e6d266be2b565347e8b78482d08a2d72f8e54ddad5250931"
+  },
+  "source/content/kun.json": {
+    "bytes": 383,
+    "sha256": "fd76aec39e08dbc183fb267f1049898bdfe2a0c6461bcd2d082aac76ba693530"
+  },
+  "source/content/qian.json": {
+    "bytes": 383,
+    "sha256": "98b3384bb3cbf6eecadf308252abc341c36b3cfab8e19e7ea56ecaa3c914b62a"
+  },
+  "source/ENGINE_README.md": {
+    "bytes": 3597,
+    "sha256": "9ae2f1b77dd361ebd96b2452ab6c34c8985269890ccec43044cfe02137c01f46"
+  },
+  "source/layout/__init__.py": {
+    "bytes": 33,
+    "sha256": "56e58276e8a5f6978df454b3e7185d3ba738498ca1ce05ab040bce2cf2174a95"
+  },
+  "source/layout/layout.py": {
+    "bytes": 1888,
+    "sha256": "0aa1248a88194927bd88e094872940518a6b5db1399eba454720a4b64b94394d"
+  },
+  "source/renderer.py": {
+    "bytes": 3303,
+    "sha256": "fd4c92b256d2ed0778cb38de3b28792bc10d7344afd4880e562e815321fe6e52"
+  },
+  "source/validation_result.json": {
+    "bytes": 2139,
+    "sha256": "20d731a56136f7e59019df1ca66e1584e37806f53546ba9ad6157a106d6ee00a"
+  },
+  "source/validator.py": {
+    "bytes": 6448,
+    "sha256": "be6e71fb6d4050d1b643853ebcb1fc7010fe990f5a018fee00b61c59a77bdb6b"
+  },
+  "VERSION.json": {
+    "bytes": 545,
+    "sha256": "179f1198403ac5f634763416b564300a3ea30061254a57544f964d236b8b92e2"
+  }
+}

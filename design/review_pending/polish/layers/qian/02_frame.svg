@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024"><g id="layer-frame" data-fixed="true">
+  <g fill="none" stroke="#D4AF37" stroke-linecap="square">
+    <rect x="22" y="22" width="1492" height="980" stroke-width="1.5" opacity="0.65" />
+    <rect x="34" y="34" width="1468" height="956" stroke-width="0.8" opacity="0.45" />
+    <g stroke-width="2" opacity="0.9">
+      <path d="M30,75 L30,30 L75,30" /><path d="M1506,75 L1506,30 L1461,30" />
+      <path d="M30,949 L30,994 L75,994" /><path d="M1506,949 L1506,994 L1461,994" />
+    </g>
+    <g stroke-width="1" opacity="0.75">
+      <path d="M42,88 L42,42 L88,42" /><path d="M1494,88 L1494,42 L1448,42" />
+      <path d="M42,936 L42,982 L88,982" /><path d="M1494,936 L1494,982 L1448,982" />
+    </g>
+    <line x1="1125" y1="22" x2="1125" y2="1002" stroke-width="1.2" opacity="0.65" />
+  </g>
+</g></svg>
