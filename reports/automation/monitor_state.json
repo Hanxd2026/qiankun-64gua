@@ -1,53 +1,71 @@
 {
   "branch": "main",
   "gpt_trigger": "NOT_IMPLEMENTED",
-  "last_check_at": "2026-12-04T13:40:32.334744+08:00",
+  "last_check_at": "2026-12-04T22:10:20.978894+08:00",
   "last_commit": {
-    "committed_at": "2026-12-04T05:27:38Z",
+    "committed_at": "2026-12-04T08:50:46Z",
     "files": [
       {
-        "additions": 229,
+        "additions": 0,
         "deletions": 0,
-        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.api-prompt.json",
-        "status": "added"
-      },
-      {
-        "additions": 46,
-        "deletions": 0,
-        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.md",
-        "status": "added"
-      },
-      {
-        "additions": 63,
-        "deletions": 0,
-        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.metadata.json",
+        "filename": "design/review_pending/QY-ART-001-R3/A/A_stele_3072x2048.png",
         "status": "added"
       },
       {
         "additions": 0,
         "deletions": 0,
-        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.png",
+        "filename": "design/review_pending/QY-ART-001-R3/B/B_mirror_3072x2048.png",
         "status": "added"
       },
       {
-        "additions": 1811,
+        "additions": 0,
         "deletions": 0,
-        "filename": "design/review_pending/comfy_workflows/QY-COMFY-005/evidence/chen-beef-noodles-night.workflow.json",
+        "filename": "design/review_pending/QY-ART-001-R3/C/C_scroll_3072x2048.png",
+        "status": "added"
+      },
+      {
+        "additions": 142,
+        "deletions": 0,
+        "filename": "design/review_pending/QY-ART-001-R3/DIRECTIONS.md",
+        "status": "added"
+      },
+      {
+        "additions": 128,
+        "deletions": 0,
+        "filename": "design/review_pending/QY-ART-001-R3/HEXAGRAM_CHECK.json",
+        "status": "added"
+      },
+      {
+        "additions": 30,
+        "deletions": 0,
+        "filename": "design/review_pending/QY-ART-001-R3/MANIFEST.json",
+        "status": "added"
+      },
+      {
+        "additions": 41,
+        "deletions": 0,
+        "filename": "design/review_pending/QY-ART-001-R3/README.md",
+        "status": "added"
+      },
+      {
+        "additions": 0,
+        "deletions": 0,
+        "filename": "design/review_pending/QY-ART-001-R3/comparison/three_directions.png",
         "status": "added"
       }
     ],
     "files_truncated": false,
-    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/0eccbec8921bcac24a1065377cf196a561c3efdd",
-    "message": "docs: 提供老陈牛肉面夜景原图及生成参数",
+    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/a7e8f6636093db3d8a42609fd6c2addc75b6c405",
+    "message": "art: 提交乾卦三方向视觉重构",
     "parent_shas": [
-      "96b11a1a96b870ab6a0ce5b617b5a48fe7894699"
+      "dc4b8a03cf4cf4eb42b089d5c0b89ce104a9786d"
     ],
-    "sha": "0eccbec8921bcac24a1065377cf196a561c3efdd"
+    "sha": "a7e8f6636093db3d8a42609fd6c2addc75b6c405"
   },
-  "last_processed_sha": "0eccbec8921bcac24a1065377cf196a561c3efdd",
+  "last_processed_sha": "a7e8f6636093db3d8a42609fd6c2addc75b6c405",
   "last_result": "NEW_COMMIT",
-  "last_seen_sha": "0eccbec8921bcac24a1065377cf196a561c3efdd",
-  "pending_review_sha": "0eccbec8921bcac24a1065377cf196a561c3efdd",
+  "last_seen_sha": "a7e8f6636093db3d8a42609fd6c2addc75b6c405",
+  "pending_review_sha": "a7e8f6636093db3d8a42609fd6c2addc75b6c405",
   "pending_review_status": "GPT_REVIEW_PENDING",
   "repo": "Hanxd2026/qiankun-64gua",
   "schema_version": 1
