@@ -1,0 +1,43 @@
+{
+  "status": "REUSE_EXISTING_COMFYUI_PENDING_REVIEW",
+  "correction": "ComfyUI is installed and has been used successfully in prior sessions. Port 8188 not listening at this moment is not evidence that ComfyUI is unusable.",
+  "prior_start": {
+    "date": "2026-10-21",
+    "source": "C:\\Users\\lenovo\\Documents\\deepseek-harness\\default-workspace\\video-tests\\README.md",
+    "comfyui_version": "0.37.0",
+    "python": "3.12.11",
+    "torch": "2.10.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "total_vram_mb": 8123,
+    "ram_gb": 32,
+    "vram_state": "NORMAL_VRAM",
+    "port": 8188,
+    "command": "$env:TEMP='<workspace>/.vid-tmp/win-temp'; $env:TMP=$env:TEMP; & 'D:\\ComfyUI\\.venv\\Scripts\\python.exe' 'D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\main.py' --base-directory 'D:\\ComfyUI' --port 8188 --listen 127.0.0.1 --disable-auto-launch",
+    "note": "Prior record explicitly warns: TEMP must be writable; use curl.exe to verify; Invoke-WebRequest can falsely fail in restricted PowerShell."
+  },
+  "current": {
+    "code_dir": "D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI",
+    "comfyui_version": "0.45.3",
+    "python": "3.12.11",
+    "torch": "2.10.0+cu130",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_total_mib": 8151,
+    "vram_used_mib": 0,
+    "vram_free_mib": 7899,
+    "service_running": false,
+    "listening_8188": false,
+    "listening_8000": false,
+    "low_vram_flags_available": ["--lowvram", "--novram", "--cpu-vae", "--reserve-vram", "--disable-smart-memory"],
+    "note": "Current code 0.45.3 is newer than the prior run record 0.37.0. Node source presence was checked, but runtime compatibility is not re-verified because service is intentionally not started."
+  },
+  "verified_call_method": {
+    "script": "C:\\Users\\lenovo\\Documents\\deepseek-harness\\default-workspace\\comfy_gen.py",
+    "host": "http://127.0.0.1:8188",
+    "submit": "POST /prompt with {'prompt': graph, 'client_id': 'dsh'}",
+    "poll": "GET /history/{prompt_id}",
+    "fetch": "GET /view?filename=...&subfolder=...&type=output",
+    "avoid": "Do not call /free; it can unload another user's models.",
+    "policy": "queue and wait; no model unloading"
+  }
+}

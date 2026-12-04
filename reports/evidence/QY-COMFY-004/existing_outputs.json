@@ -1,0 +1,160 @@
+[
+  {
+    "file": "D:\\ComfyUI\\output\\Qwen_image_2.1_00005.png",
+    "bytes": 1803476,
+    "sha256": "3b68152b9344b1da8154362116f7920224355e7dc5b4ad4814304e857c15e5bd",
+    "size": [
+      1376,
+      768
+    ],
+    "node_types": [
+      "CLIPLoader",
+      "ComfySwitchNode",
+      "EmptyLatentImage",
+      "KSampler",
+      "PreviewAny",
+      "PrimitiveStringMultiline",
+      "QwenImage21Cache",
+      "ResolutionSelector",
+      "SaveImageAdvanced",
+      "TextEncodeQwenImage21",
+      "TextGenerate",
+      "UNETLoader",
+      "VAEDecode",
+      "VAELoader"
+    ],
+    "models": [
+      {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "node": "UNETLoader"
+      },
+      {
+        "clip_name": "qwen3vl_8b_w4a8.safetensors",
+        "node": "CLIPLoader"
+      },
+      {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors",
+        "node": "VAELoader"
+      },
+      {
+        "clip_name": "qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+        "node": "CLIPLoader"
+      }
+    ],
+    "prompts": [],
+    "seeds": [
+      447606998181262
+    ],
+    "workflow_id": "54bb395d-3e60-4c94-b525-85523901575b"
+  },
+  {
+    "file": "D:\\ComfyUI\\output\\Qwen_image_2.1_00004.png",
+    "bytes": 1803449,
+    "sha256": "fd8a113fafd35ce67d04a2d73d4b603f18cafabff22a8cdf76b24cad68315f64",
+    "size": [
+      1376,
+      768
+    ],
+    "node_types": [
+      "CLIPLoader",
+      "ComfySwitchNode",
+      "EmptyLatentImage",
+      "KSampler",
+      "PreviewAny",
+      "PrimitiveStringMultiline",
+      "QwenImage21Cache",
+      "ResolutionSelector",
+      "SaveImageAdvanced",
+      "TextEncodeQwenImage21",
+      "TextGenerate",
+      "UNETLoader",
+      "VAEDecode",
+      "VAELoader"
+    ],
+    "models": [
+      {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "node": "UNETLoader"
+      },
+      {
+        "clip_name": "qwen3vl_8b_w4a8.safetensors",
+        "node": "CLIPLoader"
+      },
+      {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors",
+        "node": "VAELoader"
+      },
+      {
+        "clip_name": "qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+        "node": "CLIPLoader"
+      }
+    ],
+    "prompts": [],
+    "seeds": [
+      447606998181262
+    ],
+    "workflow_id": "54bb395d-3e60-4c94-b525-85523901575b"
+  },
+  {
+    "file": "D:\\ComfyUI\\output\\logo\\01_circle_check_00001_.png",
+    "bytes": 711213,
+    "sha256": "b811bccdbeb57f3a1d52acf8e40bbea177b42d0474f3ab14955bb20eb05ecd4a",
+    "size": [
+      1024,
+      1024
+    ],
+    "node_types": [
+      "CLIPTextEncode",
+      "CheckpointLoaderSimple",
+      "EmptyLatentImage",
+      "KSampler",
+      "SaveImage",
+      "VAEDecode"
+    ],
+    "models": [
+      {
+        "ckpt_name": "sd_xl_turbo_1.0_fp16.safetensors",
+        "node": "CheckpointLoaderSimple"
+      }
+    ],
+    "prompts": [
+      "a bold checkmark inside a simple circle, flat vector logo icon, minimal geometric, bold silhouette, two colors, white background, centered, clean crisp edges, professional brand mark, high contrast, no text, app icon style",
+      "text, letters, words, typography, watermark, signature, photograph, realistic, 3d render, drop shadow, gradient mesh, clutter, multiple objects, watermark, blurry, low contrast, complex details"
+    ],
+    "seeds": [
+      1000
+    ],
+    "workflow_id": null
+  },
+  {
+    "file": "D:\\ComfyUI\\output\\logo2\\01_circle_check_00001_.png",
+    "bytes": 434701,
+    "sha256": "3f1d3a777826c70703b6d1a88158495dfad19d9530dc345bbc8fd46fb1ebeb10",
+    "size": [
+      512,
+      512
+    ],
+    "node_types": [
+      "CLIPTextEncode",
+      "CheckpointLoaderSimple",
+      "EmptyLatentImage",
+      "KSampler",
+      "SaveImage",
+      "VAEDecode"
+    ],
+    "models": [
+      {
+        "ckpt_name": "sd_xl_turbo_1.0_fp16.safetensors",
+        "node": "CheckpointLoaderSimple"
+      }
+    ],
+    "prompts": [
+      "a single bold checkmark inside a circle, flat vector icon, black on white, minimal",
+      ""
+    ],
+    "seeds": [
+      2000
+    ],
+    "workflow_id": null
+  }
+]

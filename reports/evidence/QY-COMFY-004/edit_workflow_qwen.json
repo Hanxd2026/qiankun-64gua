@@ -1,0 +1,56 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": { "unet_name": "qwen_image_2.1_int8_convrot.safetensors", "weight_dtype": "default" }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": { "clip_name": "qwen3vl_8b_w4a8.safetensors", "type": "qwen_image", "device": "default" }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": { "vae_name": "qwen_image_2.1_vae_bf16.safetensors" }
+  },
+  "10": {
+    "class_type": "LoadImage",
+    "inputs": { "image": "input.png", "upload": "image" }
+  },
+  "4": {
+    "class_type": "TextEncodeQwenImage21",
+    "inputs": {
+      "clip": ["2", 0],
+      "vae": ["3", 0],
+      "images.image_1": ["10", 0],
+      "prompt": "Add a smiling female archivist in a crisp white lab coat walking along the corridor past the open cabinet, carrying a flat acid-free document box in both hands. Match the existing perspective, scale, cool daylight and soft shadows of the photograph; keep every cabinet, the open door, the stacked boxes and the climate control panel exactly as they are. Photorealistic, no text, no watermark.",
+      "negative_prompt": "",
+      "resolution": 1024
+    }
+  },
+  "5": {
+    "class_type": "QwenImage21Cache",
+    "inputs": { "model": ["1", 0], "device": "auto", "dtype": "default" }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["5", 0],
+      "positive": ["4", 0],
+      "negative": ["4", 1],
+      "latent_image": ["4", 2],
+      "seed": 987654321,
+      "steps": 25,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": { "samples": ["7", 0], "vae": ["3", 0] }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": { "images": ["8", 0], "filename_prefix": "dsh_qwen21_edittest" }
+  }
+}

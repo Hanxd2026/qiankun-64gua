@@ -1,0 +1,30 @@
+{
+  "status": "REUSE_EXISTING_COMFYUI_PENDING_REVIEW",
+  "files": [
+    {
+      "file": "t2i_workflow_qwen.json",
+      "bytes": 2172,
+      "sha256": "9bfdac7f379ef1601ac9152a60ab3ab3de7426811008632e5a4fbf2244bed2d3"
+    },
+    {
+      "file": "edit_workflow_qwen.json",
+      "bytes": 1811,
+      "sha256": "e2bad5458938d82d5a6f4d260c83e8e34c9b49b07f1392d4e9939387a71ac837"
+    },
+    {
+      "file": "comfy_gen.py",
+      "bytes": 4052,
+      "sha256": "43216b93b7b5f84e418bc70006b0c1174a997e8402fcc5e778927afb52a51b5c"
+    },
+    {
+      "file": "Qwen_image_2.1_00005_prompt.json",
+      "bytes": 15885,
+      "sha256": "0bfb8ac5fa34484991e6c22b9365b251b28a39ef55a44554adfde716ec47cd8a"
+    },
+    {
+      "file": "Qwen_image_2.1_00005.png",
+      "bytes": 1803476,
+      "sha256": "3b68152b9344b1da8154362116f7920224355e7dc5b4ad4814304e857c15e5bd"
+    }
+  ]
+}

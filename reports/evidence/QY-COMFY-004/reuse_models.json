@@ -1,0 +1,57 @@
+{
+  "status": "REUSE_EXISTING_COMFYUI_PENDING_REVIEW",
+  "models": [
+    {
+      "name": "qwen_image_2.1_int8_convrot.safetensors",
+      "path": "E:\\ComfyUI_Wan\\models\\diffusion_models\\qwen_image_2.1_int8_convrot.safetensors",
+      "sha256": "cb74113cb03faecd79611b01fd7fd642f0aa60d6f0b95086abee214d75eaa57d",
+      "bytes": 7256783064,
+      "architecture": "Qwen-Image 2.1",
+      "role": [
+        "t2i",
+        "i2i"
+      ]
+    },
+    {
+      "name": "qwen3vl_8b_w4a8.safetensors",
+      "path": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3vl_8b_w4a8.safetensors",
+      "sha256": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb",
+      "bytes": 6312105364,
+      "architecture": "Qwen text encoder",
+      "role": [
+        "text_encoder"
+      ]
+    },
+    {
+      "name": "qwen_image_2.1_vae_bf16.safetensors",
+      "path": "E:\\ComfyUI_Wan\\models\\vae\\qwen_image_2.1_vae_bf16.safetensors",
+      "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9",
+      "bytes": 675509688,
+      "architecture": "VAE",
+      "role": [
+        "vae"
+      ]
+    },
+    {
+      "name": "qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+      "path": "E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+      "sha256": "9182abae56fe05459840a86d22abd21f972061c92fce032630af680c8c5178d3",
+      "bytes": 9471072252,
+      "architecture": "Qwen text encoder",
+      "role": [
+        "text_encoder"
+      ]
+    },
+    {
+      "name": "sd_xl_turbo_1.0_fp16.safetensors",
+      "path": "E:\\ComfyUI_Wan\\models\\checkpoints\\sd_xl_turbo_1.0_fp16.safetensors",
+      "sha256": "e869ac7d6942cb327d68d5ed83a40447aadf20e0c3358d98b2cc9e270db0da26",
+      "bytes": 6938081905,
+      "architecture": "SDXL Turbo (checkpoint)",
+      "role": [
+        "t2i",
+        "i2i"
+      ]
+    }
+  ]
+}

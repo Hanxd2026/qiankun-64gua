@@ -1,0 +1,23 @@
+{
+  "status": "DESIGN_ONLY_PENDING_APPROVAL",
+  "workflows": [
+    {
+      "file": "design\\review_pending\\comfy_workflows\\QY-COMFY-004\\A_ink_wash.json",
+      "sha256": "d21c4200d1db4b931d44b50a94405c5e05983f1866ff0020ce2a32c738959992",
+      "bytes": 2690,
+      "nodes": 10
+    },
+    {
+      "file": "design\\review_pending\\comfy_workflows\\QY-COMFY-004\\B_black_gold.json",
+      "sha256": "f7819dde2e278a97c6e5b1379aa13bb07aa3fdf9e8e14864be8026ea0388d07e",
+      "bytes": 2666,
+      "nodes": 10
+    },
+    {
+      "file": "design\\review_pending\\comfy_workflows\\QY-COMFY-004\\C_moon_white.json",
+      "sha256": "02a95fe2143748ab7807d5052d4cccc42e33cfe0c664c885a482fb8ab15e50e8",
+      "bytes": 2669,
+      "nodes": 10
+    }
+  ]
+}
