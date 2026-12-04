@@ -1,0 +1,214 @@
+{
+  "status": "GPT_REVIEW_PENDING",
+  "canvas": {
+    "width": 1536,
+    "height": 1024,
+    "ratio": "3:2",
+    "preview_contact_sheet": "3072×2156"
+  },
+  "A": {
+    "label": "A · 水墨月白",
+    "background_palette": [
+      {
+        "hex": "#F2EFEA",
+        "pct": 15.51
+      },
+      {
+        "hex": "#E8E4E1",
+        "pct": 13.75
+      },
+      {
+        "hex": "#F6F3EE",
+        "pct": 12.8
+      },
+      {
+        "hex": "#D7D3D1",
+        "pct": 12.5
+      },
+      {
+        "hex": "#B6B3B1",
+        "pct": 12.1
+      },
+      {
+        "hex": "#F7F4EF",
+        "pct": 11.47
+      },
+      {
+        "hex": "#F7F5F1",
+        "pct": 11.29
+      },
+      {
+        "hex": "#6B696A",
+        "pct": 10.59
+      }
+    ],
+    "tokens": {
+      "note": "A 背景为生成图；结构层沿用项目 token"
+    }
+  },
+  "B": {
+    "label": "B · 墨黑鎏金",
+    "background_palette": [
+      {
+        "hex": "#0A090C",
+        "pct": 17.54
+      },
+      {
+        "hex": "#0E0E10",
+        "pct": 15.9
+      },
+      {
+        "hex": "#060509",
+        "pct": 14.75
+      },
+      {
+        "hex": "#070509",
+        "pct": 14.52
+      },
+      {
+        "hex": "#08070B",
+        "pct": 13.49
+      },
+      {
+        "hex": "#343230",
+        "pct": 10.22
+      },
+      {
+        "hex": "#08060A",
+        "pct": 6.81
+      },
+      {
+        "hex": "#040409",
+        "pct": 6.77
+      }
+    ],
+    "tokens": {
+      "ink": "#0B0B0F",
+      "gold": "#D4AF37",
+      "moon": "#F5F1E8",
+      "cinnabar": "#C0392B"
+    }
+  },
+  "fonts": {
+    "title": {
+      "family": "STKaiti",
+      "path": "C:\\Windows\\Fonts\\STKAITI.TTF",
+      "size": 148,
+      "status": "PENDING_APPROVAL"
+    },
+    "body": {
+      "family": "STSong",
+      "path": "C:\\Windows\\Fonts\\STSONG.TTF",
+      "size_side": 32,
+      "size_bottom": 30,
+      "status": "PENDING_APPROVAL"
+    },
+    "label": {
+      "family": "Microsoft YaHei",
+      "path": "C:\\Windows\\Fonts\\msyh.ttc",
+      "status": "CONFIRMED_UI_ONLY"
+    }
+  },
+  "line_widths": {
+    "main": 4,
+    "secondary": 2,
+    "dotted": 1
+  },
+  "hexagram": {
+    "width": 80,
+    "bar_height": 7,
+    "gap": 5,
+    "yin_gap": 14,
+    "total_height": 67
+  },
+  "layers": [
+    "layer-background (replaceable)",
+    "layer-frame (fixed)",
+    "layer-ornaments (fixed)",
+    "layer-bagua (fixed)",
+    "layer-title (variable)",
+    "layer-side-text (variable)",
+    "layer-bottom (variable)",
+    "layer-seal (variable)"
+  ],
+  "replacement_schema": [
+    "id",
+    "name",
+    "full",
+    "upper",
+    "lower",
+    "lines_bottom_up[6]",
+    "left_lines",
+    "right_lines",
+    "bottom_lines",
+    "seal",
+    "title_right (optional, default 卦)"
+  ],
+  "review_dimensions": [
+    "整体视觉风格",
+    "构图",
+    "色彩关系",
+    "留白",
+    "卦象识别度",
+    "64 卦复用能力"
+  ],
+  "files": {
+    "A/background_original.png": {
+      "bytes": 1955709,
+      "sha256": "85a3b8efdf0c7d42d9908b4d46c397779759c1c403a77dddadf71d6600c3e11e"
+    },
+    "A/A_qian_full.png": {
+      "bytes": 1564253,
+      "sha256": "c5e0a1303ee2b1a08788568fff1ebe296d1ac03eb67b251ed06b809e42b7e5b1"
+    },
+    "A/A_kun_full.png": {
+      "bytes": 1566318,
+      "sha256": "3a87f3b220377f3d3be025f10b14fff564237771f0b8d6a594144b8cdb67326d"
+    },
+    "B/background_original.png": {
+      "bytes": 1445324,
+      "sha256": "fcd0baf8105c98e049171205d043e8f466e3055ddac04ad1663f14d07d56f4bd"
+    },
+    "B/B_qian_full.png": {
+      "bytes": 1249750,
+      "sha256": "eeefaeed8fc26ba7d46bf89299bfd49d33cced1380b3cc2f67097785fc792062"
+    },
+    "B/B_kun_full.png": {
+      "bytes": 1252465,
+      "sha256": "fdd01181adcd4cae3c3c0c29ea65bcf5b487e577d2af52953c4df9c95eec02fc"
+    },
+    "comparison/A_B_full_contact_sheet.png": {
+      "bytes": 5632126,
+      "sha256": "78dbc053fe14b0928c01ada099ff93171464a6875ff6ae09e28cd675259383ad"
+    }
+  },
+  "contrast_vs_representative_bg": {
+    "A": {
+      "bg": "#F2EFEA",
+      "gold": "1.83:1",
+      "moon": "1.02:1",
+      "ink": "17.13:1"
+    },
+    "B": {
+      "bg": "#0A090C",
+      "gold": "9.45:1",
+      "moon": "17.62:1",
+      "ink": "1.01:1"
+    }
+  },
+  "content_status": {
+    "qian": "DRAFT_UNVERIFIED",
+    "kun": "DRAFT_UNVERIFIED",
+    "other_62": "NOT_CREATED"
+  },
+  "batch_readiness": {
+    "structure": "PARAMETERIZABLE_64",
+    "content": "NOT_READY_62_MISSING",
+    "art_quality": "NOT_ESTABLISHED"
+  },
+  "animation_readiness": {
+    "vector_layers": "supported_by_ids",
+    "background_depth": "NOT_SEPARATED",
+    "implementation": "NOT_IMPLEMENTED"
+  }
+}

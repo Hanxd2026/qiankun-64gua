@@ -1,0 +1,42 @@
+{
+  "A/A_kun_full.png": {
+    "bytes": 1566318,
+    "sha256": "3a87f3b220377f3d3be025f10b14fff564237771f0b8d6a594144b8cdb67326d"
+  },
+  "A/A_qian_full.png": {
+    "bytes": 1564253,
+    "sha256": "c5e0a1303ee2b1a08788568fff1ebe296d1ac03eb67b251ed06b809e42b7e5b1"
+  },
+  "A/background_original.png": {
+    "bytes": 1955709,
+    "sha256": "85a3b8efdf0c7d42d9908b4d46c397779759c1c403a77dddadf71d6600c3e11e"
+  },
+  "B/B_kun_full.png": {
+    "bytes": 1252465,
+    "sha256": "fdd01181adcd4cae3c3c0c29ea65bcf5b487e577d2af52953c4df9c95eec02fc"
+  },
+  "B/B_qian_full.png": {
+    "bytes": 1249750,
+    "sha256": "eeefaeed8fc26ba7d46bf89299bfd49d33cced1380b3cc2f67097785fc792062"
+  },
+  "B/background_original.png": {
+    "bytes": 1445324,
+    "sha256": "fcd0baf8105c98e049171205d043e8f466e3055ddac04ad1663f14d07d56f4bd"
+  },
+  "comparison/A_B_full_contact_sheet.png": {
+    "bytes": 5632126,
+    "sha256": "78dbc053fe14b0928c01ada099ff93171464a6875ff6ae09e28cd675259383ad"
+  },
+  "hexagram_audit.json": {
+    "bytes": 12558,
+    "sha256": "39cad597aeed2792c8e257eb0857f7dc0782df49442d3e38a05764b70e7bd123"
+  },
+  "README.md": {
+    "bytes": 7968,
+    "sha256": "4422bb85dc956b0816bfcb69261e5b3d6acfea42540a44ea70e0f7fb45ec55d2"
+  },
+  "visual_spec.json": {
+    "bytes": 4805,
+    "sha256": "7d44b6ae36b411c5bba48362ec65fd9aebadddf07037035fff1d4b19dcbaf69d"
+  }
+}
