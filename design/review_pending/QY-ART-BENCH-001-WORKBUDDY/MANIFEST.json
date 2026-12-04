@@ -1,0 +1,132 @@
+{
+  "task": "QY-WORKBUDDY-ART-002",
+  "target_branch": "workbuddy-art-bench-001",
+  "target_dir": "design/review_pending/QY-ART-BENCH-001-WORKBUDDY/",
+  "canvas": "3072x2048",
+  "color_system": {
+    "ink": "#0B0B0F",
+    "gold": "#D4AF37",
+    "moon": "#F5F1E8",
+    "cinnabar": "#C0392B"
+  },
+  "validation": {
+    "six_yang_bars_per_poster": 6,
+    "image_model_used_for_hexagrams": false,
+    "watermark_removed": true
+  },
+  "files": [
+    {
+      "path": "64卦封面制作SOP.md",
+      "bytes": 5335,
+      "sha256": "9e6efd8e11d474e82290066a68d9a711c8d1fa858c54129faddbdbb48f1d5b61"
+    },
+    {
+      "path": "A_yuebai_jian.png",
+      "bytes": 4882330,
+      "sha256": "773252d0d5206451f1a07f3ce5b7b5c70ef94f8dabf1c914b5223a99d072a337",
+      "size": [
+        3072,
+        2048
+      ]
+    },
+    {
+      "path": "A_yuebai_jian.svg",
+      "bytes": 2874390,
+      "sha256": "38d79cfb4b38ff8f9eb557fabc855a95ac3f6a1f32a92e67d187389d5248ce2f"
+    },
+    {
+      "path": "B_mohei_tianheng.png",
+      "bytes": 4958587,
+      "sha256": "d4e7f8235347031407a098b79e144e17ba038388140ed0d3f0cbbc16f15dc3f8",
+      "size": [
+        3072,
+        2048
+      ]
+    },
+    {
+      "path": "B_mohei_tianheng.svg",
+      "bytes": 2815590,
+      "sha256": "a2a9e7f2e28a7070265bef438c25968d387436ede4081eba4f56ffdb78964364"
+    },
+    {
+      "path": "bg_A_clean.png",
+      "bytes": 2153066,
+      "sha256": "4e6179f0a6c8a0694b1444cffa8fd306c196d2b71ed8b95688bbca48ae72f000",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "bg_B_clean.png",
+      "bytes": 2108665,
+      "sha256": "93d5221287f9342b4d01e9fe068d8a7ab8ab05eeed790e53f6d535183c85aa1c",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "bg_C_clean.png",
+      "bytes": 1779794,
+      "sha256": "18c037f00116f16f2499ff0e98f3a9518254233adfb1b38345e36e73ff330798",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "build_bench_v2.py",
+      "bytes": 7768,
+      "sha256": "f19b2f059c6eacc91ad5ec325bc650da14bcd2a9b2bdd2bc5f36773fd88b2376"
+    },
+    {
+      "path": "C_mohei_juyu.png",
+      "bytes": 4196597,
+      "sha256": "b92d79913eb2b0abfb7fbb564eeaacd16440fdefaa0cdf8263bc67efccdad402",
+      "size": [
+        3072,
+        2048
+      ]
+    },
+    {
+      "path": "C_mohei_juyu.svg",
+      "bytes": 2377464,
+      "sha256": "9c0d1558b572f4e4e16a4c42c997fe5e39d28c2269cab376174746c77f645b79"
+    },
+    {
+      "path": "comparison_three_directions.png",
+      "bytes": 2415281,
+      "sha256": "45da05cd1c41422d90597cb450fd1919e3eb145e1ad37b5ea1967a370a2616e9",
+      "size": [
+        3072,
+        1024
+      ]
+    },
+    {
+      "path": "DESIGN_A.md",
+      "bytes": 1494,
+      "sha256": "d0c401f45bdd6c8131da0a7ca12c6e6c4306d7f069213e133e838ebd183e575d"
+    },
+    {
+      "path": "DESIGN_B.md",
+      "bytes": 1403,
+      "sha256": "d5ee239df3e105654a303a7c6a018e05df7da794df56b8b337ce6f51ae696605"
+    },
+    {
+      "path": "DESIGN_C.md",
+      "bytes": 1361,
+      "sha256": "1b82a1ec1c94b7bbc52cd830019bdd2ff2ad0888177174378eef1856dee25c3d"
+    },
+    {
+      "path": "README_DESIGN.md",
+      "bytes": 1900,
+      "sha256": "00d84e83f65c2112857d8fd480b63b1da47ef3f2deaf3cebdbff37715c415abd"
+    },
+    {
+      "path": "REVIEW_REQUEST.md",
+      "bytes": 1661,
+      "sha256": "8ec5fcb91250465dff6d97ecbca24f5751bae85a594e9e6bd9bad255d62c8867"
+    }
+  ]
+}
