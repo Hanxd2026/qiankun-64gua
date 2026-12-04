@@ -1,0 +1,8 @@
+[
+  {"name": "乾", "upper": "乾", "lower": "乾", "lines_bottom_up": [1, 1, 1, 1, 1, 1]},
+  {"name": "坤", "upper": "坤", "lower": "坤", "lines_bottom_up": [0, 0, 0, 0, 0, 0]},
+  {"name": "屯", "upper": "坎", "lower": "震", "lines_bottom_up": [1, 0, 0, 0, 1, 0]},
+  {"name": "蒙", "upper": "艮", "lower": "坎", "lines_bottom_up": [0, 1, 0, 0, 0, 1]},
+  {"name": "既济", "upper": "坎", "lower": "离", "lines_bottom_up": [1, 0, 1, 0, 1, 0]},
+  {"name": "未济", "upper": "离", "lower": "坎", "lines_bottom_up": [0, 1, 0, 1, 0, 1]}
+]

@@ -1,0 +1,198 @@
+{
+  "status": "PASS",
+  "baseline_sha256": "f73541364095fab38aebf3495b3401cc783f7da6f6d5e183c8c10d6187732921",
+  "title_geometry": {
+    "center": [
+      536.0,
+      91.5
+    ],
+    "width": 80.0,
+    "line_h": 7.0,
+    "gap": 5.0
+  },
+  "variants": {
+    "乾": {
+      "name": "乾",
+      "lines_bottom_up": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "geometry": {
+        "center": [
+          536.0,
+          91.5
+        ],
+        "width": 80.0,
+        "line_h": 7.0,
+        "gap": 5.0
+      },
+      "rect_count": 6,
+      "expected_rect_count": 6,
+      "changed_pixels": 6663,
+      "changed_outside_title_rects": 0,
+      "font": null,
+      "central_bagua_sha_original": "d19768169d51dd344bf4bdfaaa555a11940bbf377918b91cbc95d0f83faa3287",
+      "central_bagua_sha_output": "d19768169d51dd344bf4bdfaaa555a11940bbf377918b91cbc95d0f83faa3287",
+      "seam_clean_plate": {
+        "bars": {
+          "mean_color_delta": 12.78,
+          "seam_gradient_x": 0.91,
+          "seam_gradient_y": 0.82
+        },
+        "char": null
+      }
+    },
+    "坤": {
+      "name": "坤",
+      "lines_bottom_up": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "geometry": {
+        "center": [
+          536.0,
+          91.5
+        ],
+        "width": 80.0,
+        "line_h": 7.0,
+        "gap": 5.0
+      },
+      "rect_count": 12,
+      "expected_rect_count": 12,
+      "changed_pixels": 11581,
+      "changed_outside_title_rects": 0,
+      "font": {
+        "font": "STKAITI.TTF",
+        "font_size": 81,
+        "drawn_bbox": [
+          372,
+          60,
+          455,
+          140
+        ],
+        "target_bbox": [
+          374,
+          59,
+          81,
+          74
+        ]
+      },
+      "central_bagua_sha_original": "d19768169d51dd344bf4bdfaaa555a11940bbf377918b91cbc95d0f83faa3287",
+      "central_bagua_sha_output": "d19768169d51dd344bf4bdfaaa555a11940bbf377918b91cbc95d0f83faa3287",
+      "seam_clean_plate": {
+        "bars": {
+          "mean_color_delta": 12.78,
+          "seam_gradient_x": 0.91,
+          "seam_gradient_y": 0.82
+        },
+        "char": {
+          "mean_color_delta": 31.78,
+          "seam_gradient_x": 1.14,
+          "seam_gradient_y": 0.81
+        }
+      }
+    }
+  },
+  "structure_tests": [
+    {
+      "name": "乾",
+      "upper": "乾",
+      "lower": "乾",
+      "lines_bottom_up": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rects": 6,
+      "expected_rects": 6
+    },
+    {
+      "name": "坤",
+      "upper": "坤",
+      "lower": "坤",
+      "lines_bottom_up": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rects": 12,
+      "expected_rects": 12
+    },
+    {
+      "name": "屯",
+      "upper": "坎",
+      "lower": "震",
+      "lines_bottom_up": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "rects": 10,
+      "expected_rects": 10
+    },
+    {
+      "name": "蒙",
+      "upper": "艮",
+      "lower": "坎",
+      "lines_bottom_up": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rects": 10,
+      "expected_rects": 10
+    },
+    {
+      "name": "既济",
+      "upper": "坎",
+      "lower": "离",
+      "lines_bottom_up": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "rects": 9,
+      "expected_rects": 9
+    },
+    {
+      "name": "未济",
+      "upper": "离",
+      "lower": "坎",
+      "lines_bottom_up": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "rects": 9,
+      "expected_rects": 9
+    }
+  ],
+  "central_bagua_unchanged": true,
+  "fixed_region_unchanged": true
+}
