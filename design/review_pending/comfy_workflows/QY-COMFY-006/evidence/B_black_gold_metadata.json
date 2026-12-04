@@ -1,0 +1,249 @@
+{
+  "prompt_id": "1f79b500-bace-42e9-ba0c-0fa55deac7e9",
+  "workflow_file": "design/review_pending/comfy_workflows/QY-COMFY-006/B_black_gold.json",
+  "workflow_sha256": "d7e687ba2333a01ec5d8c62b75da80d54a6dca778beaf5cbe54e72176835634f",
+  "model": {
+    "unet": "qwen_image_2.1_int8_convrot.safetensors",
+    "clip": "qwen3vl_8b_w4a8.safetensors",
+    "vae": "qwen_image_2.1_vae_bf16.safetensors"
+  },
+  "model_sha256": {
+    "unet": "cb74113cb03faecd79611b01fd7fd642f0aa60d6f0b95086abee214d75eaa57d",
+    "clip": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb",
+    "vae": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+  },
+  "prompt": "Dark oriental ink landscape background, near-black ink ground, 3:2 horizontal composition, mountain masses concentrated on the left and right edges and lower corners, distant ridges fading into layered mist, deep atmospheric perspective, the central area deliberately empty dark negative space for a later gold symbol overlay, clean quiet upper title band and lower text band, restrained antique gold rim light on a few distant ridge edges, subtle mineral pigment texture, moon-white mist highlights only, no large white or pale background, no text, no symbols, no seal, no frame, no people",
+  "negative_prompt": "large white background, white paper, bright sky, pale background, centered mountain, busy center, text, letters, Chinese characters, calligraphy, seal, hexagram, bagua, card frame, watermark, logo, people",
+  "seed": 20261205,
+  "steps": 25,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "denoise": 1.0,
+  "latent_size": [
+    1152,
+    768
+  ],
+  "output_size": [
+    1536,
+    1024
+  ],
+  "output_sha256": "fcd0baf8105c98e049171205d043e8f466e3055ddac04ad1663f14d07d56f4bd",
+  "output_bytes": 1445324,
+  "actual_execution_s": 66.93,
+  "vram_samples": [
+    {
+      "t": 0.06,
+      "used": 4657,
+      "total": 8151
+    },
+    {
+      "t": 2.15,
+      "used": 5713,
+      "total": 8151
+    },
+    {
+      "t": 4.21,
+      "used": 5735,
+      "total": 8151
+    },
+    {
+      "t": 6.28,
+      "used": 5735,
+      "total": 8151
+    },
+    {
+      "t": 8.32,
+      "used": 5735,
+      "total": 8151
+    },
+    {
+      "t": 10.4,
+      "used": 5745,
+      "total": 8151
+    },
+    {
+      "t": 12.46,
+      "used": 5745,
+      "total": 8151
+    },
+    {
+      "t": 14.53,
+      "used": 5745,
+      "total": 8151
+    },
+    {
+      "t": 16.59,
+      "used": 5745,
+      "total": 8151
+    },
+    {
+      "t": 18.66,
+      "used": 6289,
+      "total": 8151
+    },
+    {
+      "t": 20.75,
+      "used": 6385,
+      "total": 8151
+    },
+    {
+      "t": 22.81,
+      "used": 625,
+      "total": 8151
+    },
+    {
+      "t": 24.89,
+      "used": 2257,
+      "total": 8151
+    },
+    {
+      "t": 26.97,
+      "used": 3697,
+      "total": 8151
+    },
+    {
+      "t": 29.04,
+      "used": 5361,
+      "total": 8151
+    },
+    {
+      "t": 31.12,
+      "used": 5681,
+      "total": 8151
+    },
+    {
+      "t": 33.22,
+      "used": 5907,
+      "total": 8151
+    },
+    {
+      "t": 35.29,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 37.38,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 39.43,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 41.5,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 43.56,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 45.62,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 47.7,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 49.77,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 51.82,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 53.9,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 55.98,
+      "used": 6323,
+      "total": 8151
+    },
+    {
+      "t": 58.36,
+      "used": 819,
+      "total": 8151
+    },
+    {
+      "t": 60.42,
+      "used": 2067,
+      "total": 8151
+    }
+  ],
+  "vram_max_used_mib": 6385,
+  "vram_min_used_mib": 625,
+  "vram_median_used_mib": 5745.0,
+  "history_status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "1f79b500-bace-42e9-ba0c-0fa55deac7e9",
+          "timestamp": 1796368212243
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "1f79b500-bace-42e9-ba0c-0fa55deac7e9",
+          "timestamp": 1796368212247
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "1f79b500-bace-42e9-ba0c-0fa55deac7e9",
+          "timestamp": 1796368279173
+        }
+      ]
+    ]
+  },
+  "history_outputs": {
+    "10": {
+      "images": [
+        {
+          "filename": "QY6_B_black_gold_00001_.png",
+          "subfolder": "qiankun_art",
+          "type": "output"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "comfyui_version": "0.37.0",
+    "python": "3.12.11",
+    "torch": "2.10.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_total_mib": 8151,
+    "server": "127.0.0.1:8188",
+    "start_mode": "isolated v0.37.0 git worktree + scratch compat shim; no installed package change",
+    "current_0_45_3": "NOT_USED / not production-verified"
+  },
+  "A_reference": {
+    "path": "reports/evidence/QY-COMFY-005/A_ink_wash_original.png",
+    "sha256": "85a3b8efdf0c7d42d9908b4d46c397779759c1c403a77dddadf71d6600c3e11e",
+    "unchanged": true
+  },
+  "evidence": {
+    "safe_area": "B_black_gold_safe_area_check.json",
+    "safe_overlay": "B_black_gold_safe_areas.png",
+    "comparison": "A_B_comparison.png",
+    "comparison_metrics": "A_B_safe_area_comparison.json"
+  }
+}

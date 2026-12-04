@@ -1,0 +1,101 @@
+{
+  "file": "D:\\qiankun-64gua\\design\\review_pending\\comfy_workflows\\QY-COMFY-006\\evidence\\B_black_gold_original.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "sha256": "fcd0baf8105c98e049171205d043e8f466e3055ddac04ad1663f14d07d56f4bd",
+  "regions": {
+    "title_hexagram": {
+      "bbox": [
+        300,
+        20,
+        780,
+        250
+      ],
+      "mean_luma": 6.0,
+      "luma_p05": 5,
+      "luma_p95": 7,
+      "luma_std": 0.6,
+      "edge_mean": 1.62,
+      "bright_frac_gt220": 0.0,
+      "dark_frac_lt40": 1.0
+    },
+    "bagua_dial": {
+      "bbox": [
+        292,
+        267,
+        828,
+        803
+      ],
+      "mean_luma": 12.18,
+      "luma_p05": 7,
+      "luma_p95": 28,
+      "luma_std": 8.9,
+      "edge_mean": 5.54,
+      "bright_frac_gt220": 0.0,
+      "dark_frac_lt40": 0.9737
+    },
+    "side_left": {
+      "bbox": [
+        132,
+        350,
+        240,
+        755
+      ],
+      "mean_luma": 43.03,
+      "luma_p05": 8,
+      "luma_p95": 123,
+      "luma_std": 36.76,
+      "edge_mean": 39.75,
+      "bright_frac_gt220": 0.0,
+      "dark_frac_lt40": 0.6131
+    },
+    "side_right": {
+      "bbox": [
+        884,
+        350,
+        992,
+        755
+      ],
+      "mean_luma": 10.37,
+      "luma_p05": 8,
+      "luma_p95": 12,
+      "luma_std": 1.5,
+      "edge_mean": 2.07,
+      "bright_frac_gt220": 0.0,
+      "dark_frac_lt40": 1.0
+    },
+    "bottom_text": {
+      "bbox": [
+        340,
+        845,
+        800,
+        950
+      ],
+      "mean_luma": 6.15,
+      "luma_p05": 5,
+      "luma_p95": 7,
+      "luma_std": 0.78,
+      "edge_mean": 1.96,
+      "bright_frac_gt220": 0.0,
+      "dark_frac_lt40": 1.0
+    },
+    "seal": {
+      "bbox": [
+        925,
+        800,
+        1007,
+        882
+      ],
+      "mean_luma": 8.94,
+      "luma_p05": 8,
+      "luma_p95": 10,
+      "luma_std": 0.85,
+      "edge_mean": 2.32,
+      "bright_frac_gt220": 0.0,
+      "dark_frac_lt40": 1.0
+    }
+  }
+}
