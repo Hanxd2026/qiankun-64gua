@@ -1,0 +1,13 @@
+{
+  "id": 1,
+  "name": "乾",
+  "full": "乾为天",
+  "upper": "乾",
+  "lower": "乾",
+  "lines_bottom_up": [1, 1, 1, 1, 1, 1],
+  "left_lines": ["天行健", "君子以自强不息"],
+  "right_lines": ["云行雨施", "品物流形"],
+  "bottom_lines": ["乾为天，刚健中正，", "自强不息，开创未来。"],
+  "seal": "乾卦",
+  "content_status": "DRAFT_UNVERIFIED"
+}
