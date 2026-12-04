@@ -1,0 +1,46 @@
+{
+  "status": "COMFYUI_WORKFLOW_DESIGN_PENDING_REVIEW",
+  "runtime_verified": false,
+  "runtime_note": "ComfyUI is not running; /object_info and /queue could not be queried. Presence below is from source inspection, not live node registration.",
+  "comfyui": {
+    "version": "0.45.3",
+    "code_commit": "71096d1af6c9d1c34fc42094ec4ec59768104786",
+    "code_dir": "D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI"
+  },
+  "core_nodes": [
+    {"class": "CheckpointLoaderSimple", "source": "nodes.py:621", "role": "checkpoint loader"},
+    {"class": "UNETLoader", "source": "nodes.py:992", "role": "diffusion model loader"},
+    {"class": "CLIPLoader", "source": "nodes.py:1017", "role": "text encoder loader"},
+    {"class": "DualCLIPLoader", "source": "nodes.py:1044", "role": "dual text encoder loader"},
+    {"class": "VAELoader", "source": "nodes.py:776", "role": "VAE loader"},
+    {"class": "CLIPTextEncode", "source": "nodes.py:58", "role": "prompt encoding"},
+    {"class": "KSampler", "source": "nodes.py:1606", "role": "sampling"},
+    {"class": "VAEDecode", "source": "nodes.py:321", "role": "latent decode"},
+    {"class": "VAEEncode", "source": "nodes.py:385", "role": "image encode"},
+    {"class": "VAEEncodeForInpaint", "source": "nodes.py:417", "role": "inpainting latent encode"},
+    {"class": "InpaintModelConditioning", "source": "nodes.py:458", "role": "inpaint conditioning"},
+    {"class": "LoadImage", "source": "nodes.py:1747", "role": "image input"},
+    {"class": "LoadImageMask", "source": "nodes.py:1824", "role": "mask input"},
+    {"class": "ImageScale", "source": "nodes.py:1892", "role": "resize"},
+    {"class": "ImageCompositeMasked", "source": "comfy_extras/nodes_mask.py:80", "role": "masked composite"},
+    {"class": "MaskComposite", "source": "comfy_extras/nodes_mask.py:252", "role": "mask combine"},
+    {"class": "FeatherMask", "source": "comfy_extras/nodes_mask.py:303", "role": "mask feather"},
+    {"class": "GrowMask", "source": "comfy_extras/nodes_mask.py:351", "role": "mask grow"},
+    {"class": "SaveImage", "source": "nodes.py:1669", "role": "PNG output"}
+  ],
+  "custom_nodes": [
+    {"name": "ComfyUI-GGUF", "commit": "6ea2651e7df66d7585f6ffee804b20e92fb38b8a", "role": "GGUF diffusion loader"},
+    {"name": "ComfyUI_wav2lip", "commit": "4ed7fb15812acaf7d364d3a859c1523ad8b8274b", "role": "lip-sync video (not used)"}
+  ],
+  "missing_for_desired_capability": [
+    "dedicated inpainting model",
+    "ControlNet models",
+    "IPAdapter models/nodes",
+    "dedicated Chinese-art style LoRA"
+  ],
+  "notes": [
+    "Qwen/Z/MiniMax model-specific loaders require runtime object_info confirmation.",
+    "GGUF Wan video model needs ComfyUI-GGUF; not an image model.",
+    "No runtime API checks were possible because service is down."
+  ]
+}

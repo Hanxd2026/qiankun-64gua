@@ -1,0 +1,42 @@
+{
+  "status": "COMFYUI_WORKFLOW_DESIGN_PENDING_REVIEW",
+  "runtime_verified": false,
+  "base_url_candidates": ["http://127.0.0.1:8188", "http://127.0.0.1:8000"],
+  "observed": {
+    "8188": {"listening": false, "curl_exit": 7},
+    "8000": {"listening": false, "curl_exit": 7},
+    "same_host": true,
+    "hostname": "LAPTOP-BOVO70Q9"
+  },
+  "local_routes_from_source": [
+    {"method": "POST", "path": "/prompt", "purpose": "queue prompt", "source": "server.py:1164"},
+    {"method": "GET", "path": "/history/{prompt_id}", "purpose": "result/history lookup", "source": "server.py:1151"},
+    {"method": "GET", "path": "/queue", "purpose": "queue status", "source": "server.py:1156"},
+    {"method": "GET", "path": "/object_info", "purpose": "node definitions", "source": "server.py:892"},
+    {"method": "GET", "path": "/system_stats", "purpose": "system/GPU stats", "source": "server.py:774"},
+    {"method": "GET", "path": "/view", "purpose": "fetch output image", "source": "server.py:599"},
+    {"method": "POST", "path": "/upload/image", "purpose": "upload input image", "source": "server.py:536"},
+    {"method": "GET", "path": "/ws", "purpose": "websocket progress/events", "source": "server.py:336"},
+    {"method": "GET", "path": "/api/jobs", "purpose": "local job list/filter", "source": "server.py:913"},
+    {"method": "GET", "path": "/api/jobs/{job_id}", "purpose": "local job status", "source": "server.py:1011"}
+  ],
+  "api_v2": {
+    "route_found": false,
+    "search_result": "no /api/v2 route in local code",
+    "note": "/api/jobs is the local job API, not Comfy API v2"
+  },
+  "recommended": {
+    "submit": "POST /prompt",
+    "status": "GET /history/{prompt_id} or GET /api/jobs/{job_id}",
+    "progress": "GET /ws?clientId=...",
+    "output": "GET /view?filename=...&subfolder=...&type=output",
+    "nodes": "GET /object_info",
+    "system": "GET /system_stats",
+    "reason": "These routes exist in local ComfyUI 0.45.3 source; no upgrade required; API v2 is not present locally."
+  },
+  "constraints": [
+    "Do not upgrade ComfyUI for API v2",
+    "Bind only to 127.0.0.1; no public exposure",
+    "Re-check /object_info at runtime before executing workflows"
+  ]
+}

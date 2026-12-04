@@ -1,0 +1,20 @@
+{
+  "status": "DESIGN_ONLY_NOT_EXECUTED",
+  "workflows": [
+    {
+      "file": "design\\review_pending\\comfy_workflows\\WF-01_background.json",
+      "sha256": "ef33334996e44202c502a86a0c70ba9e477b07c32640c35d4ad51d90037a16d4",
+      "bytes": 2214
+    },
+    {
+      "file": "design\\review_pending\\comfy_workflows\\WF-02_materials.json",
+      "sha256": "7117643055ada03472cc9e29ee2a8bb141f21063cd94fb656ba83ec36a34c533",
+      "bytes": 1795
+    },
+    {
+      "file": "design\\review_pending\\comfy_workflows\\WF-03_inpaint.json",
+      "sha256": "c1f41dbce6ee7a73489db28d2bb572189e5910a6a4e005dc75fcd0e1cf6ff71a",
+      "bytes": 2249
+    }
+  ]
+}
