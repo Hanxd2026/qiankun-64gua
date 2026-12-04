@@ -1,0 +1,64 @@
+{
+  "system": {
+    "os": "win32",
+    "ram_total": 33752997888,
+    "ram_free": 8253624320,
+    "comfyui_version": "0.37.0",
+    "required_frontend_version": "1.52.7",
+    "installed_templates_version": "0.9.63",
+    "required_templates_version": "0.11.66",
+    "comfy_package_versions": [
+      {
+        "name": "comfyui-frontend-package",
+        "installed": "1.57.1",
+        "required": "1.52.7"
+      },
+      {
+        "name": "comfyui-workflow-templates",
+        "installed": "0.9.63",
+        "required": "0.11.66"
+      },
+      {
+        "name": "comfyui-embedded-docs",
+        "installed": "0.4.4",
+        "required": "0.5.12"
+      },
+      {
+        "name": "comfy-kitchen",
+        "installed": "0.2.40",
+        "required": "0.2.35"
+      },
+      {
+        "name": "comfy-aimdo",
+        "installed": "0.2.14",
+        "required": "0.5.5"
+      }
+    ],
+    "python_version": "3.12.11 (main, Aug 18 2025, 19:17:54) [MSC v.1944 64 bit (AMD64)]",
+    "pytorch_version": "2.10.0+cu130",
+    "embedded_python": false,
+    "deploy_environment": "local-git",
+    "argv": [
+      "E:\\tools\\agent-scratch\\2026-12-04\\comfy037\\main.py",
+      "--base-directory",
+      "D:\\ComfyUI",
+      "--port",
+      "8188",
+      "--listen",
+      "127.0.0.1",
+      "--disable-auto-launch",
+      "--disable-dynamic-vram"
+    ]
+  },
+  "devices": [
+    {
+      "name": "cuda:0 NVIDIA GeForce RTX 5060 Laptop GPU : cudaMallocAsync",
+      "type": "cuda",
+      "index": 0,
+      "vram_total": 8518041600,
+      "vram_free": 2521987864,
+      "torch_vram_total": 4865392640,
+      "torch_vram_free": 50494232
+    }
+  ]
+}

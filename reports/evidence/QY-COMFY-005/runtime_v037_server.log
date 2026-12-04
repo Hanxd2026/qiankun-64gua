@@ -1,0 +1,159 @@
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[1m[33m[WARNING][0m On windows we are currently forcing single GPU mode in ComfyUI due to a Nvidia related issue, if you want to disable this use: --cuda-device all
+[32m[INFO][0m Setting base directory to: D:\ComfyUI
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear']}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear']}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 8123 MB, total RAM 32189 MB
+[32m[INFO][0m pytorch version: 2.10.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 5060 Laptop GPU : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 12875.0
+[32m[INFO][0m working around nvidia conv3d memory bug.
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m Python version: 3.12.11 (main, Aug 18 2025, 19:17:54) [MSC v.1944 64 bit (AMD64)]
+[32m[INFO][0m ComfyUI version: 0.37.0
+[32m[INFO][0m comfy-aimdo version: 0.2.14
+[32m[INFO][0m comfy-kitchen version: 0.2.40
+[1m[33m[WARNING][0m Dynamic vram disabled with argument. If you have any issues with dynamic vram enabled please give us a detailed reports as this argument will be removed soon. If you use gguf we recommend keeping dynamic vram enabled and using native ComfyUI model formats instead. ComfyUI native formats like fp8, int8 and w4a8 will be faster even if they are larger than your memory.
+[32m[INFO][0m comfyui-frontend-package version: 1.57.1
+[32m[INFO][0m comfy-kitchen version: 0.2.40
+[1m[33m[WARNING][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Installed comfyui-workflow-templates version 0.9.63 is lower than the recommended version 0.11.66.
+Installed comfyui-embedded-docs version 0.4.4 is lower than the recommended version 0.5.12.
+Installed comfy-aimdo version 0.2.14 is lower than the recommended version 0.5.5.
+
+Please install the updated requirements.txt file by running:
+D:\ComfyUI\.venv\Scripts\python.exe -m pip install -r E:\tools\agent-scratch\2026-12-04\comfy037\requirements.txt
+If you are on the portable package you can run: update\update_comfyui.bat to solve this problem.
+________________________________________________________________________
+[32m[INFO][0m [Prompt Server] web root: D:\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[32m[INFO][0m ComfyUI-GGUF: Allowing full torch compile
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: D:\ComfyUI\custom_nodes\ComfyUI-GGUF
+[32m[INFO][0m    0.1 seconds: D:\ComfyUI\custom_nodes\ComfyUI_wav2lip
+[32m[INFO][0m 
+[32m[INFO][0m Context impl SQLiteImpl.
+[32m[INFO][0m Will assume non-transactional DDL.
+[32m[INFO][0m Context impl SQLiteImpl.
+[32m[INFO][0m Will assume non-transactional DDL.
+[1m[31m[ERROR][0m Error upgrading database: 
+Traceback (most recent call last):
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\base.py", line 213, in _catch_revision_errors
+    yield
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\base.py", line 421, in _upgrade_revs
+    for script in reversed(list(revs))
+                           ^^^^^^^^^^
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\revision.py", line 814, in iterate_revisions
+    revisions, heads = fn(
+                       ^^^
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\revision.py", line 1475, in _collect_upgrade_revisions
+    current_revisions = self.get_revisions(lower)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\revision.py", line 542, in get_revisions
+    return sum([self.get_revisions(id_elem) for id_elem in id_], ())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\revision.py", line 565, in get_revisions
+    return tuple(
+           ^^^^^^
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\revision.py", line 566, in <genexpr>
+    self._revision_for_ident(rev_id, branch_label)
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\revision.py", line 637, in _revision_for_ident
+    raise ResolutionError(
+alembic.script.revision.ResolutionError: No such revision or branch '0009_created_at_from_mtime'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\tools\agent-scratch\2026-12-04\comfy037\app\database\db.py", line 242, in _migrate_and_bind
+    command.upgrade(config, target_rev)
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\command.py", line 483, in upgrade
+    script.run_env()
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\base.py", line 545, in run_env
+    util.load_python_file(self.dir, "env.py")
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\util\pyfiles.py", line 116, in load_python_file
+    module = load_module_py(module_id, path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\util\pyfiles.py", line 136, in load_module_py
+    spec.loader.exec_module(module)  # type: ignore
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\tools\agent-scratch\2026-12-04\comfy037\alembic_db\env.py", line 67, in <module>
+    run_migrations_online()
+  File "E:\tools\agent-scratch\2026-12-04\comfy037\alembic_db\env.py", line 61, in run_migrations_online
+    context.run_migrations()
+  File "<string>", line 8, in run_migrations
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\runtime\environment.py", line 969, in run_migrations
+    self.get_context().run_migrations(**kw)
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\runtime\migration.py", line 614, in run_migrations
+    for step in self._migrations_fn(heads, self):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\command.py", line 472, in upgrade
+    return script._upgrade_revs(revision, rev)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\base.py", line 409, in _upgrade_revs
+    with self._catch_revision_errors(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\AppData\Roaming\uv\python\cpython-3.12.11-windows-x86_64-none\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\ComfyUI\.venv\Lib\site-packages\alembic\script\base.py", line 245, in _catch_revision_errors
+    raise util.CommandError(resolution) from re
+alembic.util.exc.CommandError: Can't locate revision identified by '0009_created_at_from_mtime'
+[1m[31m[ERROR][0m Failed to initialize database. Please ensure you have installed the latest requirements. If the error persists, please report this as in future the database will be required: Can't locate revision identified by '0009_created_at_from_mtime'
+[32m[INFO][0m Using RAM pressure cache.
+[1m[33m[WARNING][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Installed comfyui-workflow-templates version 0.9.63 is lower than the recommended version 0.11.66.
+Installed comfyui-embedded-docs version 0.4.4 is lower than the recommended version 0.5.12.
+Installed comfy-aimdo version 0.2.14 is lower than the recommended version 0.5.5.
+
+Please install the updated requirements.txt file by running:
+D:\ComfyUI\.venv\Scripts\python.exe -m pip install -r E:\tools\agent-scratch\2026-12-04\comfy037\requirements.txt
+If you are on the portable package you can run: update\update_comfyui.bat to solve this problem.
+________________________________________________________________________
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\ComfyUI_Wan\\models\\vae\\qwen_image_2.1_vae_bf16.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Using MixedPrecisionOps for text encoder
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\ComfyUI_Wan\\models\\text_encoders\\qwen3vl_8b_w4a8.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load QwenImage21TEModel_
+[32m[INFO][0m loaded partially; 5623.80 MB usable, 5585.01 MB loaded, 434.49 MB offloaded, 38.00 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Unloaded partially: 20.20 MB freed, 5564.81 MB remains loaded, 38.23 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Detected mixed precision quantization
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: int8_tensorwise, asym_w4a8_int8, nvfp4, float8_e4m3fn, mxfp8, float8_e5m2, convrot_w4a4 
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[32m[INFO][0m model_type FLUX
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\ComfyUI_Wan\\models\\diffusion_models\\qwen_image_2.1_int8_convrot.safetensors']
+[32m[INFO][0m Requested to load QwenImage21
+[32m[INFO][0m loaded partially; 5571.42 MB usable, 5476.23 MB loaded, 1444.30 MB offloaded, 112.02 MB buffer reserved, lowvram patches: 0
+  0%|          | 0/25 [00:00<?, ?it/s]  4%|¨…         | 1/25 [00:03<01:19,  3.33s/it]  8%|¨‚         | 2/25 [00:04<00:42,  1.83s/it] 12%|¨€¨‡        | 3/25 [00:05<00:30,  1.40s/it] 16%|¨€¨„        | 4/25 [00:05<00:25,  1.20s/it] 20%|¨€¨€        | 5/25 [00:06<00:21,  1.09s/it] 24%|¨€¨€¨…       | 6/25 [00:07<00:19,  1.01s/it] 28%|¨€¨€¨‚       | 7/25 [00:08<00:17,  1.04it/s] 32%|¨€¨€¨€¨‡      | 8/25 [00:09<00:15,  1.07it/s] 36%|¨€¨€¨€¨„      | 9/25 [00:10<00:14,  1.09it/s] 40%|¨€¨€¨€¨€      | 10/25 [00:11<00:13,  1.11it/s] 44%|¨€¨€¨€¨€¨…     | 11/25 [00:12<00:12,  1.12it/s] 48%|¨€¨€¨€¨€¨‚     | 12/25 [00:12<00:11,  1.12it/s] 52%|¨€¨€¨€¨€¨€¨‡    | 13/25 [00:13<00:10,  1.13it/s] 56%|¨€¨€¨€¨€¨€¨„    | 14/25 [00:14<00:09,  1.13it/s] 60%|¨€¨€¨€¨€¨€¨€    | 15/25 [00:15<00:08,  1.14it/s] 64%|¨€¨€¨€¨€¨€¨€¨…   | 16/25 [00:16<00:07,  1.14it/s] 68%|¨€¨€¨€¨€¨€¨€¨‚   | 17/25 [00:17<00:07,  1.14it/s] 72%|¨€¨€¨€¨€¨€¨€¨€¨‡  | 18/25 [00:18<00:06,  1.14it/s] 76%|¨€¨€¨€¨€¨€¨€¨€¨„  | 19/25 [00:19<00:05,  1.14it/s] 80%|¨€¨€¨€¨€¨€¨€¨€¨€  | 20/25 [00:19<00:04,  1.14it/s] 84%|¨€¨€¨€¨€¨€¨€¨€¨€¨… | 21/25 [00:20<00:03,  1.14it/s] 88%|¨€¨€¨€¨€¨€¨€¨€¨€¨‚ | 22/25 [00:21<00:02,  1.14it/s] 92%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨‡| 23/25 [00:22<00:01,  1.14it/s] 96%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨„| 24/25 [00:23<00:00,  1.14it/s]100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 25/25 [00:24<00:00,  1.14it/s]100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 25/25 [00:24<00:00,  1.03it/s]
+[32m[INFO][0m Requested to load WanVAE
+[32m[INFO][0m Unloaded partially: 1536.94 MB freed, 3939.28 MB remains loaded, 320.03 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m loaded completely; 930.59 MB usable, 644.19 MB loaded, full load: True
+[32m[INFO][0m [32mPrompt executed in 71.92 seconds[0m

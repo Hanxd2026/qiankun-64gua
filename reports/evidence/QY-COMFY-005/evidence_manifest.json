@@ -1,0 +1,46 @@
+{
+  "A_ink_wash_metadata.json": {
+    "bytes": 6115,
+    "sha256": "c7308778207a8733e0f3fd98a102b6f6b0711177b7ed9dd375909a63d48e573d"
+  },
+  "A_ink_wash_original.png": {
+    "bytes": 1955709,
+    "sha256": "85a3b8efdf0c7d42d9908b4d46c397779759c1c403a77dddadf71d6600c3e11e"
+  },
+  "A_ink_wash_prompt.json": {
+    "bytes": 2690,
+    "sha256": "d21c4200d1db4b931d44b50a94405c5e05983f1866ff0020ce2a32c738959992"
+  },
+  "A_ink_wash_safe_area_check.json": {
+    "bytes": 1991,
+    "sha256": "cff4dc29235849827f8a20ddb8ebe621b140e9b3e494670dc44e4f276eed1253"
+  },
+  "A_ink_wash_safe_areas.png": {
+    "bytes": 1673954,
+    "sha256": "ddc053b47d2919e2244f10079314eb2f74b19d0b171962ec511795664fc79073"
+  },
+  "runtime_current_0453_failure.log": {
+    "bytes": 848,
+    "sha256": "06b654e7899aa1b5a1633352e07351c8b96aecb07ede02c4d9282591efb0ab75"
+  },
+  "runtime_qwen_model_options.json": {
+    "bytes": 362,
+    "sha256": "aaad12c3d367d53378564673f7484e314f4f4ad1694f1158a0aa9718843b0b8b"
+  },
+  "runtime_system_stats.json": {
+    "bytes": 1688,
+    "sha256": "d8794628158f79b14c259d4d06bf569a096eccb36a3150c83c79aba6cd436026"
+  },
+  "runtime_TextEncodeQwenImage21.json": {
+    "bytes": 3081,
+    "sha256": "ccc330dbd76df0a696aa79d5b0924bef8aead59a53e623905ced727a56b981d6"
+  },
+  "runtime_v037_server.log": {
+    "bytes": 15456,
+    "sha256": "6dec4269b65d314117d6a650223c58df05fa4a17cbdae3dc7e43526e094d2ddb"
+  },
+  "runtime_verification.json": {
+    "bytes": 2902,
+    "sha256": "aef8ae9cf34a019fa271be2865a0f627f276ed78c686b0272c7a884f10b8b865"
+  }
+}

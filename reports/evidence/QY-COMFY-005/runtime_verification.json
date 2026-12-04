@@ -1,0 +1,102 @@
+{
+  "status": "FIRST_GENERATION_RUNTIME_VERIFIED_ON_V0.37",
+  "runtime_server_version": "0.37.0",
+  "argv": [
+    "E:\\tools\\agent-scratch\\2026-12-04\\comfy037\\main.py",
+    "--base-directory",
+    "D:\\ComfyUI",
+    "--port",
+    "8188",
+    "--listen",
+    "127.0.0.1",
+    "--disable-auto-launch",
+    "--disable-dynamic-vram"
+  ],
+  "package_versions": [
+    {
+      "name": "comfyui-frontend-package",
+      "installed": "1.57.1",
+      "required": "1.52.7"
+    },
+    {
+      "name": "comfyui-workflow-templates",
+      "installed": "0.9.63",
+      "required": "0.11.66"
+    },
+    {
+      "name": "comfyui-embedded-docs",
+      "installed": "0.4.4",
+      "required": "0.5.12"
+    },
+    {
+      "name": "comfy-kitchen",
+      "installed": "0.2.40",
+      "required": "0.2.35"
+    },
+    {
+      "name": "comfy-aimdo",
+      "installed": "0.2.14",
+      "required": "0.5.5"
+    }
+  ],
+  "gpu": {
+    "name": "cuda:0 NVIDIA GeForce RTX 5060 Laptop GPU : cudaMallocAsync",
+    "type": "cuda",
+    "index": 0,
+    "vram_total": 8518041600,
+    "vram_free": 2521987864,
+    "torch_vram_total": 4865392640,
+    "torch_vram_free": 50494232
+  },
+  "model_search_paths_verified": {
+    "UNETLoader": [
+      "qwen_image_2.1_int8_convrot.safetensors"
+    ],
+    "CLIPLoader": [
+      "qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+      "qwen3.5_9b_w4a8_gptq.safetensors",
+      "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "qwen3vl_8b_w4a8.safetensors"
+    ],
+    "VAELoader": [
+      "qwen_image_2.1_vae_bf16.safetensors"
+    ]
+  },
+  "text_encode_qwen_image21": {
+    "input_order": {
+      "required": [
+        "clip",
+        "prompt",
+        "negative_prompt",
+        "resolution",
+        "images"
+      ],
+      "optional": [
+        "vae"
+      ]
+    },
+    "output": [
+      "CONDITIONING",
+      "CONDITIONING",
+      "LATENT"
+    ],
+    "output_name": [
+      "positive",
+      "negative",
+      "latent"
+    ],
+    "images_input": "COMFY_AUTOGROW_V3",
+    "vae_optional": true
+  },
+  "comparison_to_historical": {
+    "historical_workflow": "t2i_workflow_qwen.json",
+    "historical_negative_connection": "TextEncodeQwenImage21 output 1 -> KSampler negative",
+    "runtime_negative_connection": "same; output_name[1] = negative; actual prompt succeeded",
+    "images_note": "runtime schema declares an autogrow images input with min 0; historical t2i omitted it and the API accepted the omission"
+  },
+  "current_0_45_3": {
+    "startup": "FAILED",
+    "reason": "installed comfy_aimdo 0.2.14 does not match current code (TypeError init(simple_vram_headroom...); missing comfy_aimdo.storage)",
+    "action": "did not install/upgrade; used existing v0.37.0 git worktree + temporary scratch shim, no changes to installed environment or historical workflows"
+  }
+}

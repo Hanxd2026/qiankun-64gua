@@ -1,0 +1,258 @@
+{
+  "prompt_id": "fe199104-6b4b-4279-ba7d-0b31a2c57926",
+  "workflow_file": "design/review_pending/comfy_workflows/QY-COMFY-004/A_ink_wash.json",
+  "workflow_sha256": "d21c4200d1db4b931d44b50a94405c5e05983f1866ff0020ce2a32c738959992",
+  "model": {
+    "unet": "qwen_image_2.1_int8_convrot.safetensors",
+    "clip": "qwen3vl_8b_w4a8.safetensors",
+    "vae": "qwen_image_2.1_vae_bf16.safetensors"
+  },
+  "seed": 20261204,
+  "steps": 25,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "denoise": 1.0,
+  "latent": [
+    1152,
+    768
+  ],
+  "output_size": [
+    1536,
+    1024
+  ],
+  "output_sha256": "85a3b8efdf0c7d42d9908b4d46c397779759c1c403a77dddadf71d6600c3e11e",
+  "output_bytes": 1955709,
+  "measured_elapsed_s": 64.87,
+  "vram_samples": [
+    {
+      "t": 0.07,
+      "used": 4616,
+      "total": 8151
+    },
+    {
+      "t": 2.15,
+      "used": 5704,
+      "total": 8151
+    },
+    {
+      "t": 4.21,
+      "used": 5736,
+      "total": 8151
+    },
+    {
+      "t": 6.27,
+      "used": 5736,
+      "total": 8151
+    },
+    {
+      "t": 8.35,
+      "used": 5736,
+      "total": 8151
+    },
+    {
+      "t": 10.43,
+      "used": 5736,
+      "total": 8151
+    },
+    {
+      "t": 12.5,
+      "used": 5736,
+      "total": 8151
+    },
+    {
+      "t": 14.57,
+      "used": 5736,
+      "total": 8151
+    },
+    {
+      "t": 16.64,
+      "used": 5896,
+      "total": 8151
+    },
+    {
+      "t": 18.85,
+      "used": 5896,
+      "total": 8151
+    },
+    {
+      "t": 20.9,
+      "used": 6376,
+      "total": 8151
+    },
+    {
+      "t": 22.98,
+      "used": 6376,
+      "total": 8151
+    },
+    {
+      "t": 25.07,
+      "used": 808,
+      "total": 8151
+    },
+    {
+      "t": 27.16,
+      "used": 2257,
+      "total": 8151
+    },
+    {
+      "t": 29.27,
+      "used": 3729,
+      "total": 8151
+    },
+    {
+      "t": 31.34,
+      "used": 5105,
+      "total": 8151
+    },
+    {
+      "t": 33.43,
+      "used": 5681,
+      "total": 8151
+    },
+    {
+      "t": 35.49,
+      "used": 5681,
+      "total": 8151
+    },
+    {
+      "t": 37.55,
+      "used": 5939,
+      "total": 8151
+    },
+    {
+      "t": 39.64,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 41.73,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 43.79,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 45.87,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 47.94,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 50.0,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 53.54,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 55.6,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 57.68,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 59.76,
+      "used": 6259,
+      "total": 8151
+    },
+    {
+      "t": 61.85,
+      "used": 4499,
+      "total": 8151
+    },
+    {
+      "t": 63.91,
+      "used": 6035,
+      "total": 8151
+    }
+  ],
+  "vram_max_used_mib": 6376,
+  "vram_min_used_mib": 808,
+  "vram_median_used_mib": 5896,
+  "history_status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "fe199104-6b4b-4279-ba7d-0b31a2c57926",
+          "timestamp": 1796361605270
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "fe199104-6b4b-4279-ba7d-0b31a2c57926",
+          "timestamp": 1796361605273
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "fe199104-6b4b-4279-ba7d-0b31a2c57926",
+          "timestamp": 1796361677182
+        }
+      ]
+    ]
+  },
+  "history_outputs": {
+    "10": {
+      "images": [
+        {
+          "filename": "QY4_A_ink_wash_00001_.png",
+          "subfolder": "qiankun_art",
+          "type": "output"
+        }
+      ]
+    }
+  },
+  "actual_execution_s": 71.912,
+  "safe_area_check": "A_ink_wash_safe_area_check.json",
+  "model_sha256": {
+    "qwen_image_2.1_int8_convrot.safetensors": "cb74113cb03faecd79611b01fd7fd642f0aa60d6f0b95086abee214d75eaa57d",
+    "qwen3vl_8b_w4a8.safetensors": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb",
+    "qwen_image_2.1_vae_bf16.safetensors": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+  },
+  "runtime": {
+    "comfyui_version": "0.37.0",
+    "python": "3.12.11",
+    "torch": "2.10.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_total_mib": 8151,
+    "server": "127.0.0.1:8188",
+    "start_command": "python main.py --base-directory D:\\ComfyUI --port 8188 --listen 127.0.0.1 --disable-auto-launch --disable-dynamic-vram",
+    "code_source": "D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI git tag v0.37.0, temporary worktree E:\\tools\\agent-scratch\\2026-12-04\\comfy037",
+    "compat_shim": "E:\\tools\\agent-scratch\\2026-12-04\\comfy_shim (temporary only; no installed package change)",
+    "current_0_45_3_startup": "FAILED: installed comfy_aimdo 0.2.14 incompatible (TypeError init simple_vram_headroom; missing comfy_aimdo.storage)"
+  },
+  "prompt": "Chinese ink-wash landscape background, 3:2 horizontal composition, distant layered mountains in charcoal ink, soft drifting clouds and mist creating deep spatial recession, quiet negative space in the center for a later symbol overlay, subtle paper grain, restrained monochrome ink palette with a faint warm grey horizon, no text, no symbols, no seal, no card frame, no people",
+  "negative_prompt": "汉字，文字，书法，印章，卦象，六爻，八卦盘，卡片边框，标题，水印，签名，logo, text, letters, Chinese characters, seal, hexagram, bagua, card frame, watermark, signature",
+  "resolved_size": {
+    "latent": [
+      1152,
+      768
+    ],
+    "output": [
+      1536,
+      1024
+    ],
+    "crop": "disabled"
+  }
+}

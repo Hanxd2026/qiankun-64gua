@@ -1,0 +1,14 @@
+{
+  "UNETLoader": [
+    "qwen_image_2.1_int8_convrot.safetensors"
+  ],
+  "CLIPLoader": [
+    "qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+    "qwen3.5_9b_w4a8_gptq.safetensors",
+    "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "qwen3vl_8b_w4a8.safetensors"
+  ],
+  "VAELoader": [
+    "qwen_image_2.1_vae_bf16.safetensors"
+  ]
+}
