@@ -25,12 +25,14 @@ GOLD = "#D4AF37"
 MOON = "#F5F1E8"
 CINNABAR = "#C0392B"
 SERIF = "STSong, SimSun, Noto Serif CJK SC, serif"
+TITLE_FONT = "STKaiti, KaiTi, Kaiti SC, STSong, SimSun, serif"
 
 
-def _text(x, y, value, size, fill=MOON, anchor="middle", weight="400", spacing=0, opacity=1.0, extra=""):
+def _text(x, y, value, size, fill=MOON, anchor="middle", weight="400", spacing=0, opacity=1.0, extra="", font=None):
+    family = font or SERIF
     return (
         f'<text x="{x:.2f}" y="{y:.2f}" fill="{fill}" font-size="{size}" '
-        f'font-family="{SERIF}" text-anchor="{anchor}" font-weight="{weight}" '
+        f'font-family="{family}" text-anchor="{anchor}" font-weight="{weight}" '
         f'letter-spacing="{spacing}" opacity="{opacity:.2f}" {extra}>'
         f"{escape(value)}</text>"
     )
@@ -41,10 +43,15 @@ def vertical_text(lines, x, top, size, gap, fill=MOON, line_gap=0.0):
     out = []
     for col, line in enumerate(lines):
         cx = x - col * (size + line_gap)
-        for i, ch in enumerate(line):
+        y = top
+        for ch in line:
+            if ch == "\n":
+                y += size * 0.62
+                continue
             if ch.isspace():
                 continue
-            out.append(_text(cx, top + i * (size + 6), ch, size, fill=fill))
+            out.append(_text(cx, y, ch, size, fill=fill))
+            y += size + 5
     return "".join(out)
 
 
@@ -71,6 +78,9 @@ def background() -> str:
     <path d="M20,215 C80,180 120,195 155,170 C185,148 225,150 252,170"/>
     <path d="M1030,120 C1080,80 1130,95 1170,70 C1205,48 1250,62 1280,88"/>
     <path d="M1020,155 C1070,120 1110,132 1150,110 C1185,90 1225,100 1255,125"/>
+    <path d="M10,270 C70,235 120,250 165,225 C205,205 245,215 275,240"/>
+    <path d="M210,45 C250,20 300,30 340,15 C375,5 405,15 430,35"/>
+    <path d="M1080,240 C1125,205 1175,220 1215,195 C1250,175 1285,185 1315,210"/>
   </g>
   <g opacity="0.9">
     <path d="M0,845 L90,735 L160,795 L245,700 L330,780 L420,730 L515,820 L615,755 L715,825 L825,735 L930,815 L1030,770 L1125,835 L1125,1024 L0,1024 Z" fill="url(#mountain)" stroke="#8E6B2C" stroke-width="1.1"/>
@@ -86,6 +96,8 @@ def background() -> str:
       <path d="M760,900 C820,870 880,880 930,850 C980,820 1040,830 1090,860"/>
     </g>
   </g>
+  <rect x="40" y="40" width="1040" height="940" filter="url(#grain)" opacity="0.22" style="mix-blend-mode:overlay"/>
+  <rect width="1536" height="1024" fill="url(#vignette)" opacity="0.55"/>
   <g opacity="0.28" fill="none" stroke="{GOLD}" stroke-width="1">
     <path d="M70,880 C150,820 210,840 260,800 C300,770 350,780 390,805"/>
     <path d="M820,900 C880,850 940,865 985,830 C1025,800 1070,810 1105,835"/>
@@ -112,25 +124,30 @@ def title(content: dict) -> str:
     cx = 560
     return f"""<g id="layer-title">
   <g filter="url(#softGlow)">
-  {_text(cx-165, 168, content["title_left"], 142, fill="url(#goldGrad)", weight="600")}
-  {_text(cx+165, 168, content["title_right"], 142, fill="url(#goldGrad)", weight="600")}
+  {_text(cx-165, 168, content["title_left"], 148, fill="url(#goldGrad)", weight="500", font=TITLE_FONT)}
+  {_text(cx+165, 168, content["title_right"], 148, fill="url(#goldGrad)", weight="500", font=TITLE_FONT)}
   {render_trigram(content["trigram"], cx, 126, width=132, height=12, gap=12, fill="url(#goldGrad)")}
   </g>
   {_text(cx, 228, content["subtitle"], 34, fill=GOLD, spacing=6)}
   <line x1="360" y1="248" x2="760" y2="248" stroke="{GOLD}" stroke-width="1" opacity="0.55"/>
+  <path d="M560,252 l7,7 l-7,7 l-7,-7 z" fill="{GOLD}" opacity="0.9"/>
 </g>"""
 
 
 def side_text(content: dict) -> str:
+    left = "\n".join(content["left_lines"])
+    right = "\n".join(content["right_lines"])
     return f"""<g id="layer-side-text">
-  {vertical_text(content["left_lines"], 166, 385, 33, 0, line_gap=9)}
-  {vertical_text(content["right_lines"], 900, 385, 33, 0, line_gap=9)}
-  <rect x="132" y="350" width="120" height="405" fill="none" stroke="{GOLD}" stroke-width="1" opacity="0.65"/>
-  <rect x="868" y="350" width="120" height="405" fill="none" stroke="{GOLD}" stroke-width="1" opacity="0.65"/>
-  <path d="M132,350 h-18 v-18" fill="none" stroke="{GOLD}" stroke-width="1.2" opacity="0.8"/>
-  <path d="M252,350 h18 v-18" fill="none" stroke="{GOLD}" stroke-width="1.2" opacity="0.8"/>
-  <path d="M868,350 h-18 v-18" fill="none" stroke="{GOLD}" stroke-width="1.2" opacity="0.8"/>
-  <path d="M988,350 h18 v-18" fill="none" stroke="{GOLD}" stroke-width="1.2" opacity="0.8"/>
+  {vertical_text([left], 186, 375, 32, 0, line_gap=0)}
+  {vertical_text([right], 938, 375, 32, 0, line_gap=0)}
+  <rect x="132" y="350" width="108" height="405" fill="none" stroke="{GOLD}" stroke-width="1.1" opacity="0.7"/>
+  <rect x="884" y="350" width="108" height="405" fill="none" stroke="{GOLD}" stroke-width="1.1" opacity="0.7"/>
+  <g fill="none" stroke="{GOLD}" stroke-width="1.2" opacity="0.85">
+    <path d="M132,350 h-18 v18"/><path d="M240,350 h18 v18"/>
+    <path d="M132,755 h-18 v-18"/><path d="M240,755 h18 v-18"/>
+    <path d="M884,350 h-18 v18"/><path d="M992,350 h18 v18"/>
+    <path d="M884,755 h-18 v-18"/><path d="M992,755 h18 v-18"/>
+  </g>
 </g>"""
 
 
@@ -155,9 +172,11 @@ def seal(content: dict) -> str:
 
 def hexagram_panel(content: dict) -> str:
     return f"""<g id="layer-hexagram">
-  {_text(80, 390, "六爻", 18, fill=GOLD, spacing=2)}
-  {render_hexagram(content["lines"], 80, 495, width=66, height=10, gap=12, fill=GOLD)}
-  <line x1="38" y1="565" x2="122" y2="565" stroke="{GOLD}" stroke-width="1" opacity="0.5"/>
+  <rect x="42" y="345" width="78" height="390" fill="#070709" opacity="0.55" stroke="{GOLD}" stroke-width="1" />
+  {_text(81, 382, "六爻", 17, fill=GOLD, spacing=2)}
+  <line x1="52" y1="396" x2="110" y2="396" stroke="{GOLD}" stroke-width="1" opacity="0.55"/>
+  {render_hexagram(content["lines"], 81, 505, width=56, height=9, gap=12, fill=GOLD)}
+  <line x1="52" y1="690" x2="110" y2="690" stroke="{GOLD}" stroke-width="1" opacity="0.55"/>
 </g>"""
 
 
@@ -209,6 +228,11 @@ def render_svg(content: dict) -> str:
     <stop offset="0" stop-color="#2B2417"/>
     <stop offset="1" stop-color="#050505"/>
   </linearGradient>
+  <radialGradient id="vignette" cx="50%" cy="50%" r="62%">
+    <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="0.72" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+  </radialGradient>
   <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
     <feGaussianBlur stdDeviation="2.2" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -216,6 +240,11 @@ def render_svg(content: dict) -> str:
   <filter id="softGlow" x="-15%" y="-15%" width="130%" height="130%">
     <feGaussianBlur stdDeviation="2.4" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="17" result="n"/>
+    <feColorMatrix in="n" type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
   </filter>
 </defs>
 {background()}

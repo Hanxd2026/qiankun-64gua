@@ -62,12 +62,12 @@ def render_lines(
     for row, value in enumerate(reversed(values)):
         y = -total_h / 2 + row * (height + gap)
         if value == 1:
-            parts.append(_rect(-width / 2, y, width, height, fill, height / 2))
+            parts.append(_rect(-width / 2, y, width, height, fill, min(height * 0.18, 2.0)))
         else:
             gap_w = width * yin_ratio
             seg = (width - gap_w) / 2
-            parts.append(_rect(-width / 2, y, seg, height, fill, height / 2))
-            parts.append(_rect(gap_w / 2, y, seg, height, fill, height / 2))
+            parts.append(_rect(-width / 2, y, seg, height, fill, min(height * 0.18, 2.0)))
+            parts.append(_rect(gap_w / 2, y, seg, height, fill, min(height * 0.18, 2.0)))
     parts.append("</g>")
     return "".join(parts)
 

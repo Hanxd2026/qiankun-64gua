@@ -36,14 +36,14 @@
     {
       "name": "qian_png_1536x1024",
       "ok": true,
-      "sha256": "46a3b4797dd339d4deacc778eac8b8dcd8c48cffdd5baa207002e770d22828ba",
-      "bytes": 406479
+      "sha256": "b15d19c1eea4a3ac90e23bcd7fc3674f3f9e4f555cdd807828780dadc0a5b08a",
+      "bytes": 725337
     },
     {
       "name": "kun_png_1536x1024",
       "ok": true,
-      "sha256": "8110c8ff88edc64eaec9ba93b4d6f9613788380366d4abe2d034ff2607c4c272",
-      "bytes": 414484
+      "sha256": "b57727925aeed094cc6aeebdba99d64ecfd5e92d57e8dbd7ddc646f52cc88fe3",
+      "bytes": 733356
     }
   ],
   "ok": true
