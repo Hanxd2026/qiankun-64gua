@@ -1,0 +1,42 @@
+{
+  "A/A_hero_3072x2048.png": {
+    "bytes": 7718475,
+    "sha256": "cc8a7b09585af41beb6c14e72284ce5e5734eaf92c152ec8abdf00c5459459c0"
+  },
+  "A/A_mobile_1080x1920.png": {
+    "bytes": 2292339,
+    "sha256": "d4bd8a1d5ccda68d7080d651056ecd71b3412f31bc8ebd1c71e58479bd374b76"
+  },
+  "A/STATEMENT.md": {
+    "bytes": 1465,
+    "sha256": "c377d6168c4b49276ff6bcbf07a14361c3e5ff6d9319d062e99d9d5ab0dc4b73"
+  },
+  "B/B_hero_3072x2048.png": {
+    "bytes": 815629,
+    "sha256": "fe6ba5759b10c4b9932a410a5a39526bf010c0162c3cb6cf42d7b270adaca836"
+  },
+  "B/B_mobile_1080x1920.png": {
+    "bytes": 2210606,
+    "sha256": "e90cb77c215f20da62dee4b3f265c7e396afc0935e93149250038ce9c75096c3"
+  },
+  "B/STATEMENT.md": {
+    "bytes": 1473,
+    "sha256": "aa5910f41469b2d6610db6f1e97038475a5c0e71462aae49f536bfa4806d4603"
+  },
+  "comparison/A_B_hero_comparison.png": {
+    "bytes": 2287150,
+    "sha256": "22c3a8ed9861d785446125b33cd89da6269bc129974d1fb6450fbce150d8eed8"
+  },
+  "HEXAGRAM_CHECK.json": {
+    "bytes": 2551,
+    "sha256": "7a2980c326088228e38ad4b597490dbb6db0f607ed58c2e89fbe1a1357f0e754"
+  },
+  "README.md": {
+    "bytes": 2901,
+    "sha256": "cfa4b26b4c22bd3d435a8bd483b6e1ba9538d43cddd47c4fc2cea66d3fb95beb"
+  },
+  "SELF_REVIEW.md": {
+    "bytes": 3435,
+    "sha256": "46cd11ae04c152ef2178463f0404918dec581b1fb88849db02687acdc5823034"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "A_hero": {
+    "path": "A/A_hero_3072x2048.png",
+    "region": [
+      430,
+      760,
+      1130,
+      1130
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        2,
+        33
+      ],
+      [
+        66,
+        97
+      ],
+      [
+        130,
+        161
+      ],
+      [
+        194,
+        225
+      ],
+      [
+        258,
+        289
+      ],
+      [
+        322,
+        353
+      ]
+    ],
+    "all_full_width": true,
+    "all_solid": true,
+    "yin_gap": 0,
+    "six_lines_verified": true
+  },
+  "A_mobile": {
+    "path": "A/A_mobile_1080x1920.png",
+    "region": [
+      200,
+      940,
+      880,
+      1260
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        2,
+        29
+      ],
+      [
+        56,
+        83
+      ],
+      [
+        110,
+        137
+      ],
+      [
+        164,
+        191
+      ],
+      [
+        218,
+        245
+      ],
+      [
+        272,
+        299
+      ]
+    ],
+    "all_full_width": true,
+    "all_solid": true,
+    "yin_gap": 0,
+    "six_lines_verified": true
+  },
+  "B_hero": {
+    "path": "B/B_hero_3072x2048.png",
+    "region": [
+      760,
+      680,
+      2360,
+      1240
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        5,
+        51
+      ],
+      [
+        101,
+        147
+      ],
+      [
+        197,
+        243
+      ],
+      [
+        293,
+        339
+      ],
+      [
+        389,
+        435
+      ],
+      [
+        485,
+        531
+      ]
+    ],
+    "all_full_width": true,
+    "all_solid": true,
+    "yin_gap": 0,
+    "six_lines_verified": true
+  },
+  "B_mobile": {
+    "path": "B/B_mobile_1080x1920.png",
+    "region": [
+      160,
+      830,
+      920,
+      1210
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        3,
+        29
+      ],
+      [
+        57,
+        83
+      ],
+      [
+        111,
+        137
+      ],
+      [
+        165,
+        191
+      ],
+      [
+        219,
+        245
+      ],
+      [
+        273,
+        299
+      ]
+    ],
+    "all_full_width": true,
+    "all_solid": true,
+    "yin_gap": 0,
+    "six_lines_verified": true
+  },
+  "expected": {
+    "name": "乾",
+    "symbol": "☰",
+    "line_values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "direction": "bottom-up",
+    "yin_gap": 0
+  },
+  "note": "Bars measured from rendered PNG rows; 6 solid bands each; no broken/yin bands."
+}
