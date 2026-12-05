@@ -16,7 +16,8 @@
 
 ## A · 碑
 
-**文件**：`A/A_stele_3072x2048.png`
+**文件**：`A/A_stele_3072x2048.png`  
+**辅助**：`A/mobile/A_mobile_1080x1920.png`；`A/crops/`；`A/scale_check_A.png`
 
 ### 构图说明
 
@@ -55,7 +56,8 @@ V3 是中央八卦盘 + 外框 + 山水的卡面结构；本方向去掉这些�
 
 ## B · 鉴
 
-**文件**：`B/B_mirror_3072x2048.png`
+**文件**：`B/B_mirror_3072x2048.png`  
+**辅助**：`B/mobile/B_mobile_1080x1920.png`；`B/crops/`；`B/scale_check_B.png`
 
 ### 构图说明
 
@@ -93,7 +95,8 @@ V3 以“盘”组织信息，本方向以“鉴”组织信息：盘是功能�
 
 ## C · 卷
 
-**文件**：`C/C_scroll_3072x2048.png`
+**文件**：`C/C_scroll_3072x2048.png`  
+**辅助**：`C/mobile/C_mobile_1080x1920.png`；`C/crops/`；`C/scale_check_C.png`
 
 ### 构图说明
 

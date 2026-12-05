@@ -1,5 +1,7 @@
 # QY-ART-001 · 乾卦视觉重构 · 三个方向
 
+**状态：`GPT_REVIEW_PENDING`**
+
 > 本轮只做审美验证：三张完整视觉作品 + 构图/色彩/字体/焦点说明。  
 > 不开发前端、不覆盖 V3、不批量制作 64 卦。
 
@@ -14,7 +16,15 @@
 对照：`comparison/three_directions.png`  
 构图/色彩/字体/焦点说明：`DIRECTIONS.md`  
 乾卦检测：`HEXAGRAM_CHECK.json`  
-文件清单：`MANIFEST.json`
+可读性：`READABILITY.md`  
+文件清单：`MANIFEST.json` / `SHA256SUMS.txt`
+
+每个方向还包含：
+
+- `mobile/`：1080×1920 独立竖屏重排版
+- `crops/`：文字、六爻、材质、边缘细节 100% 裁切
+- `scale_check_*.png`：1536 / 768 / 375 / 192 / 125px 缩放下可读性检查
+
 
 ## 三方向不是同图换色
 

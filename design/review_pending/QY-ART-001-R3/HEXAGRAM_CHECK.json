@@ -124,5 +124,116 @@
     "direction": "bottom-up",
     "yin_gap": 0
   },
-  "note": "Measured gold bands from rendered PNG; six contiguous solid bands per direction; no broken/yin band."
+  "note": "Measured gold bands from rendered PNG; six contiguous solid bands per direction; no broken/yin band.",
+  "A_mobile": {
+    "path": "A/mobile/A_mobile_1080x1920.png",
+    "region": [
+      285,
+      990,
+      795,
+      1290
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        14,
+        39
+      ],
+      [
+        64,
+        89
+      ],
+      [
+        114,
+        139
+      ],
+      [
+        164,
+        189
+      ],
+      [
+        214,
+        239
+      ],
+      [
+        264,
+        289
+      ]
+    ],
+    "six_lines_verified": true
+  },
+  "B_mobile": {
+    "path": "B/mobile/B_mobile_1080x1920.png",
+    "region": [
+      185,
+      915,
+      895,
+      1295
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        10,
+        40
+      ],
+      [
+        71,
+        102
+      ],
+      [
+        133,
+        164
+      ],
+      [
+        195,
+        226
+      ],
+      [
+        258,
+        288
+      ],
+      [
+        319,
+        350
+      ]
+    ],
+    "six_lines_verified": true
+  },
+  "C_mobile": {
+    "path": "C/mobile/C_mobile_1080x1920.png",
+    "region": [
+      185,
+      680,
+      900,
+      1040
+    ],
+    "detected_bands": 6,
+    "bands": [
+      [
+        0,
+        5
+      ],
+      [
+        58,
+        67
+      ],
+      [
+        120,
+        129
+      ],
+      [
+        182,
+        191
+      ],
+      [
+        244,
+        253
+      ],
+      [
+        306,
+        315
+      ]
+    ],
+    "six_lines_verified": true
+  }
 }
