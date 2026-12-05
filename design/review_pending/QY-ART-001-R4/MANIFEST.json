@@ -8,8 +8,8 @@
     "sha256": "ff2373c10c43978efb5a7c37df6bea404edb354e265cc8220b4d301248db5517"
   },
   "B_FROZEN.md": {
-    "bytes": 447,
-    "sha256": "3f428ca037a67ec22fc5eee60d78778090e5c8f74d19a21470ed298e9fdc20ab"
+    "bytes": 458,
+    "sha256": "688d32e9db5b128fcbda38dbb0aa06d90a73bdffb3890916b29333dfdc8e89db"
   },
   "C/C_mobile_R4_1080x1920.png": {
     "bytes": 2207102,
@@ -48,7 +48,7 @@
     "sha256": "5e071abe533f8fc215c01127858469b6ffbbf61768cd6a4b6bde00301b15822b"
   },
   "VALIDATION_METHOD.md": {
-    "bytes": 2120,
-    "sha256": "11732f709b2046a4777584fcb9b320376cd376808a27c93f4a093f3addc17c70"
+    "bytes": 2172,
+    "sha256": "24cc341740b9d18efdb1989abbc4c896760da99aa32779f7316aa3fef2ae3458"
   }
 }
