@@ -1,0 +1,36 @@
+{
+  "branch": "main",
+  "gpt_trigger": "NOT_IMPLEMENTED",
+  "last_check_at": "2026-12-05T11:43:01.495615+08:00",
+  "last_commit": {
+    "committed_at": "2026-12-05T02:30:27Z",
+    "files": [
+      {
+        "additions": 2,
+        "deletions": 2,
+        "filename": "design/review_pending/QY-ART-001-R3/MANIFEST.json",
+        "status": "modified"
+      },
+      {
+        "additions": 1,
+        "deletions": 1,
+        "filename": "design/review_pending/QY-ART-001-R3/SHA256SUMS.txt",
+        "status": "modified"
+      }
+    ],
+    "files_truncated": false,
+    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/75966b360804fe451cc337e9505abecabf2f7f68",
+    "message": "docs: 修正交付清单哈希",
+    "parent_shas": [
+      "b66f03e3440dc33826d7d9c7e4457b70eb2bd15f"
+    ],
+    "sha": "75966b360804fe451cc337e9505abecabf2f7f68"
+  },
+  "last_processed_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
+  "last_result": "NEW_COMMIT",
+  "last_seen_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
+  "pending_review_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
+  "pending_review_status": "GPT_REVIEW_PENDING",
+  "repo": "Hanxd2026/qiankun-64gua",
+  "schema_version": 1
+}

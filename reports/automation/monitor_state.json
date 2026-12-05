@@ -1,35 +1,35 @@
 {
   "branch": "main",
   "gpt_trigger": "NOT_IMPLEMENTED",
-  "last_check_at": "2026-12-05T11:43:01.495615+08:00",
+  "last_check_at": "2026-12-05T18:18:41+08:00",
   "last_commit": {
-    "committed_at": "2026-12-05T02:30:27Z",
+    "committed_at": "2026-12-05T06:12:38Z",
     "files": [
       {
-        "additions": 2,
-        "deletions": 2,
-        "filename": "design/review_pending/QY-ART-001-R3/MANIFEST.json",
+        "additions": 4,
+        "deletions": 4,
+        "filename": "design/review_pending/QY-ART-001-R4/MANIFEST.json",
         "status": "modified"
       },
       {
-        "additions": 1,
-        "deletions": 1,
-        "filename": "design/review_pending/QY-ART-001-R3/SHA256SUMS.txt",
+        "additions": 2,
+        "deletions": 2,
+        "filename": "design/review_pending/QY-ART-001-R4/SHA256SUMS.txt",
         "status": "modified"
       }
     ],
     "files_truncated": false,
-    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/75966b360804fe451cc337e9505abecabf2f7f68",
-    "message": "docs: 修正交付清单哈希",
+    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/d12e714f59ad99f7a6caeceb6d4d79bc9cdeccf9",
+    "message": "docs: 修正R4完整性清单哈希",
     "parent_shas": [
-      "b66f03e3440dc33826d7d9c7e4457b70eb2bd15f"
+      "8b4f05e3264cd0ee1cc96eb778dfa6f3a6e40845"
     ],
-    "sha": "75966b360804fe451cc337e9505abecabf2f7f68"
+    "sha": "d12e714f59ad99f7a6caeceb6d4d79bc9cdeccf9"
   },
-  "last_processed_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
+  "last_processed_sha": "d12e714f59ad99f7a6caeceb6d4d79bc9cdeccf9",
   "last_result": "NEW_COMMIT",
-  "last_seen_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
-  "pending_review_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
+  "last_seen_sha": "d12e714f59ad99f7a6caeceb6d4d79bc9cdeccf9",
+  "pending_review_sha": "d12e714f59ad99f7a6caeceb6d4d79bc9cdeccf9",
   "pending_review_status": "GPT_REVIEW_PENDING",
   "repo": "Hanxd2026/qiankun-64gua",
   "schema_version": 1
