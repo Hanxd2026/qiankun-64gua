@@ -134,11 +134,21 @@ state_changed: false
 
 且 `pending_review_sha` 保持 `d12e714`、状态保持 `GPT_REVIEW_PENDING`。
 
-### 6.5 完整性
+### 6.5 GitHub Actions 实际 dispatch 验证
+
+- Workflow：`repository-monitor.yml`，手动 dispatch 当前 main。
+- Run：https://github.com/Hanxd2026/qiankun-64gua/actions/runs/47508808421
+- 结果：`NO_UPDATE`（SHA 未变）
+- `latest non-bot SHA`：`d12e714f59ad99f7a6caeceb6d4d79bc9cdeccf9`
+- `last_processed_sha`：`d12e714f59ad99f7a6caeceb6d4d79bc9cdeccf9`
+- `state_changed: false`；未生成新的 monitor 状态提交。
+
+### 6.6 完整性
 
 - `monitor_state.json` 可被 JSON 解析。
 - 修改前文件备份存在且 hash 与修改前一致。
 - 未修改任何 `design/review_pending/QY-ART-001-*` 文件。
+- 本次状态修正/审计提交带 `[skip-monitor]`，不会成为新的评审候选。
 
 ## 7. 残余风险
 
@@ -153,3 +163,11 @@ state_changed: false
 - 未修改 workflow。
 - 未把 `1e251ac` 当作评审锚点。
 - 未宣布 GPT 评审完成。
+
+## 9. 本次提交与状态
+
+- 状态修正/审计提交：`8dd9ee85da95878588b6087e199b1f4e4eea070d`（commit message 带 `[skip-monitor]`）
+- R4 正式评审锚点：`d12e714f59ad99f7a6caeceb6d4d79bc9cdeccf9`
+- 状态文件：`reports/automation/monitor_state.json`
+- 状态：`GPT_REVIEW_PENDING`，且 `gpt_trigger=NOT_IMPLEMENTED`
+- 这只是状态修正，**不是 GPT 完成评审**。
