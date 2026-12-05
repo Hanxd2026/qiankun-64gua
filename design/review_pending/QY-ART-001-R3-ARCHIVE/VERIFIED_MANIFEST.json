@@ -1,0 +1,314 @@
+{
+  "_note": "WorkBuddy 归档实测清单。github_lf_* 为从 raw 地址下载的字节流口径；dsh_manifest_* 为 DSH 登记值。文本文件差异为 Windows CRLF 与 git LF 规范化所致，按 CRLF 还原后哈希一致，非篡改。",
+  "verifier": "WorkBuddy",
+  "verified_at": "2026-12-05T10:30:00+08:00",
+  "source_dir": "design/review_pending/QY-ART-001-R3/",
+  "baseline_commit": "75966b360804fe451cc337e9505abecabf2f7f68",
+  "task_status": "GPT_REVIEW_PENDING",
+  "files": {
+    "A/A_stele_3072x2048.png": {
+      "github_lf_bytes": 6979474,
+      "github_lf_sha256": "f4b8fc1137f88d5aba4559e35aa577f36efffe49c907dbe01f8260ef3fe134a4",
+      "dsh_manifest_bytes": 6979474,
+      "dsh_manifest_sha256": "f4b8fc1137f88d5aba4559e35aa577f36efffe49c907dbe01f8260ef3fe134a4",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        3072,
+        2048
+      ]
+    },
+    "A/crops/edge_detail.png": {
+      "github_lf_bytes": 143341,
+      "github_lf_sha256": "36866d58692a4e8c7eafdadbdb5876823ec8e207ec198c11b8b0f82cc549afb8",
+      "dsh_manifest_bytes": 143341,
+      "dsh_manifest_sha256": "36866d58692a4e8c7eafdadbdb5876823ec8e207ec198c11b8b0f82cc549afb8",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        180,
+        850
+      ]
+    },
+    "A/crops/hexagram_detail.png": {
+      "github_lf_bytes": 285762,
+      "github_lf_sha256": "f82e9b996291048912e849f749113bbd4de1119699047ba31c11766376260f4a",
+      "dsh_manifest_bytes": 285762,
+      "dsh_manifest_sha256": "f82e9b996291048912e849f749113bbd4de1119699047ba31c11766376260f4a",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        800,
+        430
+      ]
+    },
+    "A/crops/material_detail.png": {
+      "github_lf_bytes": 154193,
+      "github_lf_sha256": "80a1060a24917338d775aa0cebe417b7efa58e8e71fe5158c908f723c55721e6",
+      "dsh_manifest_bytes": 154193,
+      "dsh_manifest_sha256": "80a1060a24917338d775aa0cebe417b7efa58e8e71fe5158c908f723c55721e6",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        560,
+        430
+      ]
+    },
+    "A/crops/text_detail.png": {
+      "github_lf_bytes": 589012,
+      "github_lf_sha256": "b90ee379eb853d4dbdf221bb3d838579fb33ff2bb2dd0f68a914699328acf06f",
+      "dsh_manifest_bytes": 589012,
+      "dsh_manifest_sha256": "b90ee379eb853d4dbdf221bb3d838579fb33ff2bb2dd0f68a914699328acf06f",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1000,
+        880
+      ]
+    },
+    "A/mobile/A_mobile_1080x1920.png": {
+      "github_lf_bytes": 2146790,
+      "github_lf_sha256": "8da7058f812ed7f9e0237855ad9999d68dcc0b632b62d11e6aa5e3f60fadd385",
+      "dsh_manifest_bytes": 2146790,
+      "dsh_manifest_sha256": "8da7058f812ed7f9e0237855ad9999d68dcc0b632b62d11e6aa5e3f60fadd385",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1080,
+        1920
+      ]
+    },
+    "A/scale_check_A.png": {
+      "github_lf_bytes": 2229043,
+      "github_lf_sha256": "08056e19cdf0fbe99e8bfd8628d89b207d910d5d2f88f21cbd110a54a89c83b7",
+      "dsh_manifest_bytes": 2229043,
+      "dsh_manifest_sha256": "08056e19cdf0fbe99e8bfd8628d89b207d910d5d2f88f21cbd110a54a89c83b7",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1600,
+        2307
+      ]
+    },
+    "B/B_mirror_3072x2048.png": {
+      "github_lf_bytes": 5626367,
+      "github_lf_sha256": "b70a59bc9a51e97161ae88166f30d99d50f9726fbf13543a10e41cae17f9eda3",
+      "dsh_manifest_bytes": 5626367,
+      "dsh_manifest_sha256": "b70a59bc9a51e97161ae88166f30d99d50f9726fbf13543a10e41cae17f9eda3",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        3072,
+        2048
+      ]
+    },
+    "B/crops/edge_detail.png": {
+      "github_lf_bytes": 175390,
+      "github_lf_sha256": "0166a094098b8fd4293a93aee29afc90433400c4a8e9c738f8bc371c8382cc42",
+      "dsh_manifest_bytes": 175390,
+      "dsh_manifest_sha256": "0166a094098b8fd4293a93aee29afc90433400c4a8e9c738f8bc371c8382cc42",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        220,
+        1040
+      ]
+    },
+    "B/crops/hexagram_detail.png": {
+      "github_lf_bytes": 495217,
+      "github_lf_sha256": "e8fdb13555e51f00d2aac2c4a262b8386a2712e9d5e4dadb6a963ba1003af209",
+      "dsh_manifest_bytes": 495217,
+      "dsh_manifest_sha256": "e8fdb13555e51f00d2aac2c4a262b8386a2712e9d5e4dadb6a963ba1003af209",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1200,
+        520
+      ]
+    },
+    "B/crops/material_detail.png": {
+      "github_lf_bytes": 171809,
+      "github_lf_sha256": "86f97908b65fd8f4f236f79b6840abe9ae37aead8e3f120225b977077e14a558",
+      "dsh_manifest_bytes": 171809,
+      "dsh_manifest_sha256": "86f97908b65fd8f4f236f79b6840abe9ae37aead8e3f120225b977077e14a558",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        450,
+        480
+      ]
+    },
+    "B/crops/text_detail.png": {
+      "github_lf_bytes": 168009,
+      "github_lf_sha256": "bd815d711f5fcaa5d256cc478ee9c9e8cd98c3a7be99ce0f76d08124de734783",
+      "dsh_manifest_bytes": 168009,
+      "dsh_manifest_sha256": "bd815d711f5fcaa5d256cc478ee9c9e8cd98c3a7be99ce0f76d08124de734783",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        720,
+        650
+      ]
+    },
+    "B/mobile/B_mobile_1080x1920.png": {
+      "github_lf_bytes": 1830876,
+      "github_lf_sha256": "ea44ca5c50ebe3f7eac8f4cd447bc1f29e9f39817ab825fab19091544999922c",
+      "dsh_manifest_bytes": 1830876,
+      "dsh_manifest_sha256": "ea44ca5c50ebe3f7eac8f4cd447bc1f29e9f39817ab825fab19091544999922c",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1080,
+        1920
+      ]
+    },
+    "B/scale_check_B.png": {
+      "github_lf_bytes": 1995550,
+      "github_lf_sha256": "b95fd9d4b2b2ac27d2413f283d3d4ce9f06a6a50750a287d5a13400d9a8dbfc0",
+      "dsh_manifest_bytes": 1995550,
+      "dsh_manifest_sha256": "b95fd9d4b2b2ac27d2413f283d3d4ce9f06a6a50750a287d5a13400d9a8dbfc0",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1600,
+        2307
+      ]
+    },
+    "C/C_scroll_3072x2048.png": {
+      "github_lf_bytes": 6771122,
+      "github_lf_sha256": "e351b8b735806baa063a5bf74acd4fdb593589ff21e4f61a24585f53abcc9b0f",
+      "dsh_manifest_bytes": 6771122,
+      "dsh_manifest_sha256": "e351b8b735806baa063a5bf74acd4fdb593589ff21e4f61a24585f53abcc9b0f",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        3072,
+        2048
+      ]
+    },
+    "C/crops/edge_detail.png": {
+      "github_lf_bytes": 109514,
+      "github_lf_sha256": "b5efefed6bd91bf705ece0750b4d5c724feaea682a1cae7bc58edb554166db78",
+      "dsh_manifest_bytes": 109514,
+      "dsh_manifest_sha256": "b5efefed6bd91bf705ece0750b4d5c724feaea682a1cae7bc58edb554166db78",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        220,
+        550
+      ]
+    },
+    "C/crops/hexagram_detail.png": {
+      "github_lf_bytes": 611630,
+      "github_lf_sha256": "ed0a8ea35d54aaa41e64f630565b7708c1b945bc772b491070295a1f8696ac50",
+      "dsh_manifest_bytes": 611630,
+      "dsh_manifest_sha256": "ed0a8ea35d54aaa41e64f630565b7708c1b945bc772b491070295a1f8696ac50",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1450,
+        500
+      ]
+    },
+    "C/crops/material_detail.png": {
+      "github_lf_bytes": 170079,
+      "github_lf_sha256": "c77ce7795e643c0a2223cd592fdcea5172573c842a63199ef4fcf569f7dbe047",
+      "dsh_manifest_bytes": 170079,
+      "dsh_manifest_sha256": "c77ce7795e643c0a2223cd592fdcea5172573c842a63199ef4fcf569f7dbe047",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        400,
+        450
+      ]
+    },
+    "C/crops/text_detail.png": {
+      "github_lf_bytes": 999480,
+      "github_lf_sha256": "765996e50fd18184acda36f0f53b59cf98895fc0123bbf99ef6a1b1d4cccf9b8",
+      "dsh_manifest_bytes": 999480,
+      "dsh_manifest_sha256": "765996e50fd18184acda36f0f53b59cf98895fc0123bbf99ef6a1b1d4cccf9b8",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1300,
+        860
+      ]
+    },
+    "C/mobile/C_mobile_1080x1920.png": {
+      "github_lf_bytes": 2236512,
+      "github_lf_sha256": "ce476f09e33da461df51ca080c00448401c4aa3003b13beba17ce27c2b5401fe",
+      "dsh_manifest_bytes": 2236512,
+      "dsh_manifest_sha256": "ce476f09e33da461df51ca080c00448401c4aa3003b13beba17ce27c2b5401fe",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1080,
+        1920
+      ]
+    },
+    "C/scale_check_C.png": {
+      "github_lf_bytes": 2025550,
+      "github_lf_sha256": "2eb6ecd17ed6bc31ca2a380df9a218a6bf72ff5205c4214b8fb13327f92df521",
+      "dsh_manifest_bytes": 2025550,
+      "dsh_manifest_sha256": "2eb6ecd17ed6bc31ca2a380df9a218a6bf72ff5205c4214b8fb13327f92df521",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        1600,
+        2307
+      ]
+    },
+    "comparison/three_directions.png": {
+      "github_lf_bytes": 1984929,
+      "github_lf_sha256": "6bd16cea94f6cb33d283948653b78fa81d7a032547cad3eb8ca2e02cecc3f61f",
+      "dsh_manifest_bytes": 1984929,
+      "dsh_manifest_sha256": "6bd16cea94f6cb33d283948653b78fa81d7a032547cad3eb8ca2e02cecc3f61f",
+      "dsh_hash_verified": true,
+      "note": "byte-identical to DSH manifest",
+      "image_size": [
+        3072,
+        820
+      ]
+    },
+    "DIRECTIONS.md": {
+      "github_lf_bytes": 5852,
+      "github_lf_sha256": "f98392d63378d29bf34b98e1a7e34349ceea71ca8d0cb99821ad311831e9884e",
+      "dsh_manifest_bytes": 5997,
+      "dsh_manifest_sha256": "7a9c2c50d12d556cb0e3e3347c73aeca8f54e83a4e981ed5367321a2644894c0",
+      "dsh_hash_verified": true,
+      "note": "CRLF->LF normalized by git; CRLF hash matches DSH manifest"
+    },
+    "HEXAGRAM_CHECK.json": {
+      "github_lf_bytes": 3044,
+      "github_lf_sha256": "adcfbb684283293ca142bd5826f4c0f562fbae76c4240c267d774f787fca3c0b",
+      "dsh_manifest_bytes": 3282,
+      "dsh_manifest_sha256": "fba0e810ee94364d67b3316d385e5d114fdefbff60e2f8263e5828bc4498fbc4",
+      "dsh_hash_verified": true,
+      "note": "CRLF->LF normalized by git; CRLF hash matches DSH manifest"
+    },
+    "READABILITY.md": {
+      "github_lf_bytes": 1814,
+      "github_lf_sha256": "df8d6988636d796c19c9fe8aed02f01b8893aa648501ffd8d7b22382ea2acd61",
+      "dsh_manifest_bytes": 1844,
+      "dsh_manifest_sha256": "0a8b1cb1fa65fe11cecc464b0b41788f2ba152bca9970ebdbb020afb0934cbcb",
+      "dsh_hash_verified": true,
+      "note": "CRLF->LF normalized by git; CRLF hash matches DSH manifest"
+    },
+    "README.md": {
+      "github_lf_bytes": 1917,
+      "github_lf_sha256": "55258a3984bbe40e0d9d78ce3a923b0f363572d4d708a8e217de0b80894e255a",
+      "dsh_manifest_bytes": 1968,
+      "dsh_manifest_sha256": "d503325b4bd6d4822fd7f9b81e8ccd78b87d2d60bc3920c06522c04e4cc5e274",
+      "dsh_hash_verified": true,
+      "note": "CRLF->LF normalized by git; CRLF hash matches DSH manifest"
+    }
+  },
+  "summary": {
+    "total_files": 26,
+    "png": 22,
+    "dsh_manifest_total_bytes": 37912740,
+    "github_lf_total_bytes": 37912276,
+    "all_dsh_hashes_verified": true,
+    "text_crlf_diff_explained": true
+  }
+}
