@@ -1,0 +1,390 @@
+{
+  "rule": "Gold bar detection on rendered PNG; detection region starts 20px above line 1; per-line continuity, center-core occlusion and text-overlap checks; desktop and mobile separate.",
+  "cases": {
+    "desktop_A": {
+      "path": "A/A_stele_R4_3072x2048.png",
+      "size": [
+        3072,
+        2048
+      ],
+      "detection_region": [
+        1770,
+        960,
+        2420,
+        1366
+      ],
+      "expected_bands": 6,
+      "detected_bands": 6,
+      "lines": [
+        {
+          "line": 1,
+          "detected": true,
+          "y": [
+            985,
+            1017
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 2,
+          "detected": true,
+          "y": [
+            1051,
+            1083
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 3,
+          "detected": true,
+          "y": [
+            1117,
+            1149
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 4,
+          "detected": true,
+          "y": [
+            1183,
+            1215
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 5,
+          "detected": true,
+          "y": [
+            1249,
+            1281
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 6,
+          "detected": true,
+          "y": [
+            1315,
+            1347
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "mobile_A": {
+      "path": "A/A_mobile_R4_1080x1920.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "detection_region": [
+        290,
+        980,
+        790,
+        1298
+      ],
+      "expected_bands": 6,
+      "detected_bands": 6,
+      "lines": [
+        {
+          "line": 1,
+          "detected": true,
+          "y": [
+            1004,
+            1029
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 2,
+          "detected": true,
+          "y": [
+            1054,
+            1079
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 3,
+          "detected": true,
+          "y": [
+            1104,
+            1129
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 4,
+          "detected": true,
+          "y": [
+            1154,
+            1179
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 5,
+          "detected": true,
+          "y": [
+            1204,
+            1229
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 6,
+          "detected": true,
+          "y": [
+            1254,
+            1279
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "desktop_C": {
+      "path": "C/C_scroll_R4_3072x2048.png",
+      "size": [
+        3072,
+        2048
+      ],
+      "detection_region": [
+        430,
+        910,
+        2650,
+        1346
+      ],
+      "expected_bands": 6,
+      "detected_bands": 6,
+      "lines": [
+        {
+          "line": 1,
+          "detected": true,
+          "y": [
+            923,
+            939
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 2,
+          "detected": true,
+          "y": [
+            999,
+            1015
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 3,
+          "detected": true,
+          "y": [
+            1075,
+            1091
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 4,
+          "detected": true,
+          "y": [
+            1151,
+            1167
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 5,
+          "detected": true,
+          "y": [
+            1227,
+            1243
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 6,
+          "detected": true,
+          "y": [
+            1303,
+            1319
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "mobile_C": {
+      "path": "C/C_mobile_R4_1080x1920.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "detection_region": [
+        190,
+        930,
+        890,
+        1304
+      ],
+      "expected_bands": 6,
+      "detected_bands": 6,
+      "lines": [
+        {
+          "line": 1,
+          "detected": true,
+          "y": [
+            944,
+            958
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 2,
+          "detected": true,
+          "y": [
+            1008,
+            1022
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 3,
+          "detected": true,
+          "y": [
+            1072,
+            1086
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 4,
+          "detected": true,
+          "y": [
+            1136,
+            1150
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 5,
+          "detected": true,
+          "y": [
+            1200,
+            1214
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        },
+        {
+          "line": 6,
+          "detected": true,
+          "y": [
+            1264,
+            1278
+          ],
+          "max_gap_px": 0,
+          "coverage": 1.0,
+          "center_core_occlusion": 0.0,
+          "text_overlap_px2": 0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
