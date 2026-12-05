@@ -1,71 +1,35 @@
 {
   "branch": "main",
   "gpt_trigger": "NOT_IMPLEMENTED",
-  "last_check_at": "2026-12-04T22:10:20.978894+08:00",
+  "last_check_at": "2026-12-05T11:43:01.495615+08:00",
   "last_commit": {
-    "committed_at": "2026-12-04T08:50:46Z",
+    "committed_at": "2026-12-05T02:30:27Z",
     "files": [
       {
-        "additions": 0,
-        "deletions": 0,
-        "filename": "design/review_pending/QY-ART-001-R3/A/A_stele_3072x2048.png",
-        "status": "added"
-      },
-      {
-        "additions": 0,
-        "deletions": 0,
-        "filename": "design/review_pending/QY-ART-001-R3/B/B_mirror_3072x2048.png",
-        "status": "added"
-      },
-      {
-        "additions": 0,
-        "deletions": 0,
-        "filename": "design/review_pending/QY-ART-001-R3/C/C_scroll_3072x2048.png",
-        "status": "added"
-      },
-      {
-        "additions": 142,
-        "deletions": 0,
-        "filename": "design/review_pending/QY-ART-001-R3/DIRECTIONS.md",
-        "status": "added"
-      },
-      {
-        "additions": 128,
-        "deletions": 0,
-        "filename": "design/review_pending/QY-ART-001-R3/HEXAGRAM_CHECK.json",
-        "status": "added"
-      },
-      {
-        "additions": 30,
-        "deletions": 0,
+        "additions": 2,
+        "deletions": 2,
         "filename": "design/review_pending/QY-ART-001-R3/MANIFEST.json",
-        "status": "added"
+        "status": "modified"
       },
       {
-        "additions": 41,
-        "deletions": 0,
-        "filename": "design/review_pending/QY-ART-001-R3/README.md",
-        "status": "added"
-      },
-      {
-        "additions": 0,
-        "deletions": 0,
-        "filename": "design/review_pending/QY-ART-001-R3/comparison/three_directions.png",
-        "status": "added"
+        "additions": 1,
+        "deletions": 1,
+        "filename": "design/review_pending/QY-ART-001-R3/SHA256SUMS.txt",
+        "status": "modified"
       }
     ],
     "files_truncated": false,
-    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/a7e8f6636093db3d8a42609fd6c2addc75b6c405",
-    "message": "art: 提交乾卦三方向视觉重构",
+    "html_url": "https://github.com/Hanxd2026/qiankun-64gua/commit/75966b360804fe451cc337e9505abecabf2f7f68",
+    "message": "docs: 修正交付清单哈希",
     "parent_shas": [
-      "dc4b8a03cf4cf4eb42b089d5c0b89ce104a9786d"
+      "b66f03e3440dc33826d7d9c7e4457b70eb2bd15f"
     ],
-    "sha": "a7e8f6636093db3d8a42609fd6c2addc75b6c405"
+    "sha": "75966b360804fe451cc337e9505abecabf2f7f68"
   },
-  "last_processed_sha": "a7e8f6636093db3d8a42609fd6c2addc75b6c405",
+  "last_processed_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
   "last_result": "NEW_COMMIT",
-  "last_seen_sha": "a7e8f6636093db3d8a42609fd6c2addc75b6c405",
-  "pending_review_sha": "a7e8f6636093db3d8a42609fd6c2addc75b6c405",
+  "last_seen_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
+  "pending_review_sha": "75966b360804fe451cc337e9505abecabf2f7f68",
   "pending_review_status": "GPT_REVIEW_PENDING",
   "repo": "Hanxd2026/qiankun-64gua",
   "schema_version": 1
